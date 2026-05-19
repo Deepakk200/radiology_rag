@@ -1,0 +1,235 @@
+{
+  "summary": "No pleural effusion, pneumothorax, or lung consolidation is identified. The heart size and mediastinal contours are normal. The lungs are hyperinflated but clear. Scoliosis is noted.",
+  "structured_output": {
+    "impression": "No pleural effusion, pneumothorax, or lung consolidation is identified. The heart size and mediastinal contours are normal. The lungs are hyperinflated but clear. Scoliosis is noted.",
+    "plain_english": "We didn't find any signs of fluid in the space between the lungs and chest wall, or air in the space between the lungs and chest wall. The heart and the area around it look normal. The lungs are inflated and clear, but they are a bit larger than usual. We also noticed that the spine is curved, which is a condition called scoliosis.",
+    "key_findings": [
+      "No pleural effusion",
+      "No pneumothorax",
+      "No lung consolidation",
+      "Normal heart size",
+      "Normal mediastinal contours",
+      "Hyperinflated lungs",
+      "Scoliosis"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5324,
+    "entity_overlap_score": 0.9475,
+    "combined_score": 0.6984,
+    "sentence_results": [
+      {
+        "sentence": "No pleural effusion, pneumothorax, or lung consolidation is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.621
+      },
+      {
+        "sentence": "The heart size and mediastinal contours are normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4748
+      },
+      {
+        "sentence": "The lungs are hyperinflated but clear",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.576
+      },
+      {
+        "sentence": "Scoliosis is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5834
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. scoliosis.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette. There is evidence of previous granulomatous disease. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and lung volumes. No pleural effusion.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. Biapical scarring noted. No pleural effusions or pneumothoraces.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Thoracic spondylosis. Bilateral breast prostheses with XXXX calcification.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrate healed, remote bilateral rib fractures without acute abnormality."
+    ],
+    "retrieved_image_ids": [
+      "3478_IM-1690-1001.dcm",
+      "136_IM-0233-1001.dcm",
+      "2105_IM-0736-1001.dcm",
+      "23_IM-0879-1001.dcm",
+      "858_IM-2379-1001.dcm",
+      "3487_IM-1696-1001.dcm",
+      "639_IM-2218-1001.dcm",
+      "2393_IM-0944-1001.dcm",
+      "1246_IM-0167-1001.dcm",
+      "2116_IM-0745-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "Bilateral breast prostheses with XXXX calcification",
+      "Heart size and pulmonary vascularity within normal limits",
+      "The lungs and pleural spaces show no acute abnormality",
+      "Pulmonary vascularity is normal",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette",
+      "The lungs are otherwise clear",
+      "Lungs are hyperexpanded but clear",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "Visualized osseous structures of the thorax demonstrate healed, remote bilateral rib fractures without acute abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9513214826583862,
+      0.941741943359375,
+      0.9358925819396973,
+      0.9336103200912476,
+      0.9327844381332397,
+      0.9310430288314819,
+      0.930539608001709,
+      0.9295697212219238,
+      0.9273586869239807,
+      0.9269154071807861
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is normal in cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally. No XXXX consolidations. No pleural effusion. No pneumothorax. XXXX and soft tissues are unremarkable. Lungs are hyperinflated.",
+      "The lungs and pleural spaces show no acute abnormality. Lungs are mildly hyperexpanded. Heart size and pulmonary vascularity within normal limits.",
+      "Normal cardiac contour. Clear hyperexpanded lungs bilaterally with no pneumothorax or pleural effusion.",
+      "Lungs are hyperexpanded. No infiltrates or masses in the lungs. Heart size normal.",
+      "The lungs are clear. There is hyperinflation of the lungs. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is hyperexpansion of the lungs suggesting underlying emphysema. The heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Normal heart size and mediastinal contours. The lungs are hyperinflated but clear. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The lungs remain hyperexpanded. No masses or infiltrates in the lungs. No pleural or mediastinal air collections. Heart size normal.",
+      "Heart size and vascularity normal. Lungs are hyperexpanded but clear. Mediastinal contour normal. No pleural effusions or pneumothoraces.",
+      "The lungs and pleural spaces show no acute abnormality. Nodular densities projecting over the posterior 9th ribs bilaterally are consistent with nipple shadows. Lungs are hyperexpanded. Heart size and pulmonary vascularity within normal limits.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are hyperexpanded. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "There is a calcified granuloma in the left upper lung zone. The lungs are otherwise clear. There is hyperinflation. The heart and mediastinum are normal. The skeletal structures and soft tissues are normal for age.",
+      "The heart and mediastinum are unremarkable. The lungs are hyperexpanded. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are hyperexpanded. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The lungs remain hyperexpanded. No XXXX infiltrates or masses. Heart and mediastinum are normal.",
+      "There is hyperexpansion with mild flattening of diaphragm. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal. Contrast retained within the renal collecting XXXX.",
+      "The lungs are clear. There is hyperinflation of the lungs. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. mild arthritic changes of the spine are present.",
+      "Lungs are hyperexpanded. No infiltrates or masses in the lungs. Heart size normal. No change calcified left hilar XXXX and left small granuloma.",
+      "Lungs are hyperexpanded bilaterally, with no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated, without evidence of focal airspace disease, pneumothorax, or pleural effusion. Incidental note is XXXX of an azygos fissure. There are no acute bony findings."
+    ],
+    "reranked_reports": [
+      "Normal heart size and mediastinal contours. The lungs are hyperinflated but clear. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "Heart size is normal in cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally. No XXXX consolidations. No pleural effusion. No pneumothorax. XXXX and soft tissues are unremarkable. Lungs are hyperinflated.",
+      "Heart size and vascularity normal. Lungs are hyperexpanded but clear. Mediastinal contour normal. No pleural effusions or pneumothoraces.",
+      "The lungs are clear. There is hyperinflation of the lungs. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is hyperinflation of the lungs. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. mild arthritic changes of the spine are present."
+    ],
+    "key_findings": [
+      "XXXX and soft tissues are unremarkable",
+      "The lungs are hyperinflated but clear",
+      "No pneumothorax or pleural effusion",
+      "mild arthritic changes of the spine are present",
+      "There is hyperinflation of the lungs",
+      "No acute bony abnormalities",
+      "Normal heart size and mediastinal contours",
+      "The lungs are clear bilaterally",
+      "There is no pleural effusion or pneumothorax",
+      "The skeletal structures are normal"
+    ],
+    "reranker_scores": [
+      8.627506256103516,
+      8.456926345825195,
+      8.034591674804688,
+      7.117380142211914,
+      6.829177379608154
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiac silhouette",
+      "thorax",
+      "pleural effusion",
+      "spine",
+      "pleural spaces",
+      "visualized osseous structures",
+      "remote",
+      "mild",
+      "arthritic changes",
+      "bilaterally",
+      "no pneumothorax",
+      "bilateral breast prostheses",
+      "pulmonary vascularity",
+      "calcification",
+      "rib fractures"
+    ],
+    "matched_concepts": [
+      "vascular",
+      "Thorax",
+      "Pneumothorax",
+      "anatomical line of pleural cavity",
+      "Barton fracture",
+      "cardiac blur sign",
+      "breast surgery",
+      "mild",
+      "Pleuritis",
+      "calcified",
+      "port",
+      "Spinecho",
+      "Arthritis",
+      "bilateral",
+      "Osteolyse"
+    ],
+    "related_terms": [
+      "medial region of left breast",
+      "Modifikator Arthritis",
+      "intraarticular fracture",
+      "Komplikation Pneumothorax",
+      "PROPELLER",
+      "female thorax",
+      "interstitial lung disease",
+      "H vertebra",
+      "medial region of breast",
+      "posterior rib"
+    ],
+    "similarity_scores": {
+      "cardiac blur sign": 0.6262970566749573,
+      "Thorax": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "Spinecho": 0.7487227916717529,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "Osteolyse": 0.5629610419273376,
+      "port": 0.4277105927467346,
+      "mild": 1.0,
+      "Arthritis": 0.5911880731582642,
+      "bilateral": 0.9176393151283264,
+      "Pneumothorax": 0.9076151847839355,
+      "breast surgery": 0.6748300194740295,
+      "vascular": 0.6716591119766235,
+      "calcified": 0.8877142667770386,
+      "Barton fracture": 0.6430230736732483
+    }
+  },
+  "run_id": "c5dae3af",
+  "time_taken": 12.27,
+  "agent_times": {
+    "agents_1_2_parallel": 0.3,
+    "agent3": 0.57,
+    "agent4": 11.11
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

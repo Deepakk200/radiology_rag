@@ -1,0 +1,231 @@
+{
+  "summary": "No focal areas of consolidation are seen. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. Small T-spine osteophytes and calcified granulomata are present.",
+  "structured_output": {
+    "impression": "No focal areas of consolidation are seen. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. Small T-spine osteophytes and calcified granulomata are present.",
+    "plain_english": "The lungs look normal and there are no signs of pneumonia or infection. The heart and surrounding area look normal too. However, we can see some small bone growths in the spine and some old granulomas in the lungs, which are likely from a past infection.",
+    "key_findings": [
+      "No focal areas of consolidation",
+      "Normal cardiomediastinal silhouette",
+      "Normal pulmonary vasculature",
+      "No pneumothorax or pleural effusion",
+      "Small T-spine osteophytes",
+      "Calcified granulomata"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6452,
+    "entity_overlap_score": 0.9396,
+    "combined_score": 0.763,
+    "sentence_results": [
+      {
+        "sentence": "No focal areas of consolidation are seen",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8837
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9444
+      },
+      {
+        "sentence": "There is no pneumothorax or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8934
+      },
+      {
+        "sentence": "Small T-spine osteophytes and calcified granulomata are present",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9157
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The lungs are clear. No pleural effusion is seen. The heart and mediastinum are normal. Arthritic changes of the spine are present.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact. Small hiatal hernia.",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and lung volumes. No pleural effusion. There are right upper quadrant surgical clips, perhaps from cholecystectomy.",
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, large pleural effusion, or pneumothorax is identified. Minimal thoracic spondylosis.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no evidence of pneumothorax.",
+      "Low lung volumes. The trachea is midline. Negative for pneumothorax, pleural effusion or focal airspace consolidation. The heart size is normal. Mild degenerate change of the thoracic spine. Stable cholecystectomy clips in the right upper quadrant."
+    ],
+    "retrieved_image_ids": [
+      "977_IM-2465-1001.dcm",
+      "3284_IM-1565-20001.dcm",
+      "1318_IM-0205-1001.dcm",
+      "299_IM-1377-1001.dcm",
+      "1883_IM-0572-1001.dcm",
+      "2868_IM-1275-1001.dcm",
+      "2563_IM-1066-1001.dcm",
+      "577_IM-2175-1001.dcm",
+      "1023_IM-0018-1001.dcm",
+      "3777_IM-1894-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "The trachea is midline",
+      "There is no evidence of pneumothorax",
+      "Arthritic changes of the spine are present",
+      "The visualized osseous structures and upper abdomen are unremarkable",
+      "Negative for pneumothorax, pleural effusion or focal airspace consolidation",
+      "The lungs are clear, without evidence of infiltrate",
+      "No focal consolidation, large pleural effusion, or pneumothorax is identified",
+      "There are no acute bony findings",
+      "The cardiomediastinal contours are within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9762686491012573,
+      0.9744687676429749,
+      0.9735704660415649,
+      0.9704387784004211,
+      0.9691014289855957,
+      0.9688938856124878,
+      0.9686731696128845,
+      0.9686405658721924,
+      0.9682297706604004,
+      0.9672220945358276
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is mild biapical pleural thickening which is smooth. There is evidence of previous anterior cervical spine fusion. There are degenerative changes of the spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are small calcified granulomata in the right lateral lung.",
+      "There are T-spine osteophytes. Small nodule projecting near the left heart XXXX is unchanged from XXXX and appears calcified. This XXXX represents a calcified granuloma. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is slight wedge XXXX deformity of the mid to lower thoracic vertebral body unchanged from the comparison study.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is an 8mm nodule identified within the left lateral midlung partially overlying the posterior left 7th rib. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is no pulmonary nodule identified. There is a left humerus prosthesis partly demonstrated.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a small stable XXXX foreign body noted over the left chest. There are vascular calcifications over the aortic XXXX. There are mild degenerative changes of the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are calcifications projecting of the left midlung, unchanged from prior, this is is XXXX sequela of prior granulomatous disease. There are small T-spine osteophytes.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is an old healed fracture through the right 8th rib.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a calcified granuloma in the left lung base."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are calcifications projecting of the left midlung, unchanged from prior, this is is XXXX sequela of prior granulomatous disease. There are small T-spine osteophytes.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are small calcified granulomata in the right lateral lung.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation."
+    ],
+    "key_findings": [
+      "There are small T-spine osteophytes",
+      "XXXX calcified granuloma in the right apex",
+      "There are calcifications projecting of the left midlung, unchanged from prior, this is is XXXX sequela of prior granulomatous disease",
+      "There are small calcified granulomata in the right lateral lung",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+      "There are T-spine osteophytes",
+      "There are no focal areas of consolidation",
+      "Small T-spine osteophytes",
+      "There is no pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      9.499856948852539,
+      9.372434616088867,
+      9.36970043182373,
+      9.320133209228516,
+      8.919486999511719
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "osteophytes",
+      "calcified granulomata",
+      "pleural effusion",
+      "prior",
+      "granulomatous disease",
+      "spine",
+      "osseous structures",
+      "unchanged",
+      "focal areas",
+      "no focal consolidation",
+      "small",
+      "visualized",
+      "negative",
+      "t-spine",
+      "trachea"
+    ],
+    "matched_concepts": [
+      "posterior",
+      "focal",
+      "Vena trachealis",
+      "imaging visualization device",
+      "unchanged",
+      "negative",
+      "Pleuritis",
+      "osseous",
+      "calcified",
+      "focal enhancement",
+      "too small to characterize",
+      "Granulomatosis with polyangiitis",
+      "Osteophyt",
+      "Spinecho"
+    ],
+    "related_terms": [
+      "subjective focal-spot size",
+      "medium",
+      "H vertebra",
+      "previous",
+      "focal",
+      "Vena spinalis",
+      "lumbosacral spine",
+      "focal enhancement",
+      "Periostaler Osteophyt",
+      "positive"
+    ],
+    "similarity_scores": {
+      "Osteophyt": 0.8726527094841003,
+      "calcified": 0.6605603694915771,
+      "Pleuritis": 0.7759748697280884,
+      "posterior": 0.5809527039527893,
+      "Granulomatosis with polyangiitis": 0.8170756101608276,
+      "Spinecho": 0.657123863697052,
+      "osseous": 0.6697268486022949,
+      "unchanged": 1.0000001192092896,
+      "focal": 0.7657748460769653,
+      "focal enhancement": 0.5852034091949463,
+      "too small to characterize": 0.6694967746734619,
+      "imaging visualization device": 0.5424134731292725,
+      "negative": 1.0000001192092896,
+      "Vena trachealis": 0.817867636680603
+    }
+  },
+  "run_id": "12b6f1cf",
+  "time_taken": 12.83,
+  "agent_times": {
+    "agents_1_2_parallel": 0.31,
+    "agent3": 0.67,
+    "agent4": 11.59
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

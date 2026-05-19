@@ -1,0 +1,225 @@
+{
+  "summary": "The lungs are clear with hyperinflation and no pleural effusion or pneumothorax. The heart and mediastinum are normal. Mild arthritic changes of the spine are present. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+  "structured_output": {
+    "impression": "The lungs are clear with hyperinflation and no pleural effusion or pneumothorax. The heart and mediastinum are normal. Mild arthritic changes of the spine are present. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+    "key_findings": [
+      "Clear lungs",
+      "Hyperinflation of the lungs",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Normal heart and mediastinum",
+      "Mild arthritic changes of the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9423,
+    "entity_overlap_score": 0.9473,
+    "combined_score": 0.9443,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are clear with hyperinflation and no pleural effusion or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9378
+      },
+      {
+        "sentence": "The heart and mediastinum are normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.899
+      },
+      {
+        "sentence": "Mild arthritic changes of the spine are present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9517
+      },
+      {
+        "sentence": "Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8924
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The lungs are clear. There is hyperinflation of the lungs. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. mild arthritic changes of the spine are present.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal. Old rib fractures, healed. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Right apical pleural retraction. Hyperexpansion, flattening of diaphragms, and increased AP diameter consistent with history of COPD. Degenerative disease of the thoracic spine is present.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. Stable calcified granuloma in the left upper lung. No acute bony abnormality is identified.",
+      "",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "Heart size is normal. Mediastinal contour and pulmonary vascularity within normal limits. No focal airspace consolidation, pneumothorax, or pleural effusion. No acute bony abnormality.",
+      "",
+      "Normal heart. Calcified right hilar granulomas. No focal infiltrate. Midline trachea.",
+      "There are low lung volumes. The cardiac silhouette, upper mediastinum pulmonary vasculature are within normal limits. There is no acute pulmonary consolidation, pleural effusion or pneumothorax."
+    ],
+    "retrieved_image_ids": [
+      "3177_IM-1497-1001.dcm",
+      "520_IM-2131-1001.dcm",
+      "1876_IM-0567-1001.dcm",
+      "2560_IM-1064-1001.dcm",
+      "2143_IM-0765-1001.dcm",
+      "3234_IM-1531-1001.dcm",
+      "1885_IM-0574-1001.dcm",
+      "2266_IM-0855-1001.dcm",
+      "516_IM-2130-1001.dcm",
+      "2803_IM-1234-1001.dcm"
+    ],
+    "findings": [
+      "There is no pleural effusion or pneumothorax",
+      "The cardiac silhouette, upper mediastinum pulmonary vasculature are within normal limits",
+      "Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination",
+      "The cardiomediastinal contours are within normal limits",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "Degenerative disease of the thoracic spine is present",
+      "Right apical pleural retraction",
+      "There are low lung volumes",
+      "There is hyperinflation of the lungs",
+      "The cardiomediastinal silhouette is within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9570353031158447,
+      0.9448516368865967,
+      0.9430794715881348,
+      0.9426926374435425,
+      0.9420928955078125,
+      0.9420747756958008,
+      0.9418965578079224,
+      0.9410855770111084,
+      0.9392483234405518,
+      0.9390472173690796
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, large pleural effusion, or pneumothorax is identified. Visualized osseous structures appear intact.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal air space opacity, pleural effusion, or pneumothorax. Osseous structures are intact.",
+      "Heart size and mediastinal contours are normal in appearance. No consolidative airspace opacities. No radiographic evidence of pleural effusion or pneumothorax. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours are normal in appearance. No consolidative airspace opacities. No radiographic evidence of pleural effusion or pneumothorax. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours are normal in appearance. No consolidative airspace opacities. No radiographic evidence of pleural effusion or pneumothorax. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact."
+    ],
+    "reranked_reports": [
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact."
+    ],
+    "key_findings": [
+      "Heart size and mediastinal contours appear within normal limits",
+      "Pulmonary vascularity is within normal limits",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion",
+      "Visualized osseous structures appear intact"
+    ],
+    "reranker_scores": [
+      7.799313068389893,
+      7.799313068389893,
+      7.799313068389893,
+      7.799313068389893,
+      7.799313068389893
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiomediastinal silhouettes",
+      "mediastinum pulmonary vasculature",
+      "upper",
+      "suspicious",
+      "right apical",
+      "heart size",
+      "pneumothorax",
+      "density",
+      "pleural effusion",
+      "cardiomediastinal silhouette",
+      "xxxx examination",
+      "degenerative disease",
+      "cardiomediastinal contours",
+      "intact",
+      "pulmonary opacity"
+    ],
+    "matched_concepts": [
+      "lower",
+      "Pneumothorax",
+      "degenerative brain disorder",
+      "segment of central retinal vein",
+      "suspicious",
+      "posterior wall of cardia of stomach",
+      "intact",
+      "chest mass",
+      "Pleuritis",
+      "ExamExported",
+      "apical",
+      "density",
+      "lung imaging observation",
+      "Anteriores Mediastinum"
+    ],
+    "related_terms": [
+      "ventricular volume",
+      "high",
+      "lung clearance",
+      "Pleuraraum",
+      "Komplikation Pneumothorax",
+      "degenerative Polyarthrose",
+      "Mediastinum",
+      "cardiac blur sign",
+      "Spannungspneumothorax",
+      "Mediastinalemphysem"
+    ],
+    "similarity_scores": {
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Anteriores Mediastinum": 0.6129921078681946,
+      "lower": 0.6409934759140015,
+      "suspicious": 1.0000001192092896,
+      "apical": 0.8611699342727661,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "density": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "ExamExported": 0.5399044156074524,
+      "degenerative brain disorder": 0.8618134260177612,
+      "segment of central retinal vein": 0.5810155868530273,
+      "intact": 1.0000001192092896,
+      "lung imaging observation": 0.5244271755218506
+    }
+  },
+  "run_id": "9c24cf0f",
+  "time_taken": 10.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.12,
+    "agent3": 0.24,
+    "agent4": 9.98
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "summary": "No Pleural Effusion or Pneumothorax is identified. The lungs are clear and expanded. The heart and mediastinum are normal.",
+  "structured_output": {
+    "impression": "No Pleural Effusion or Pneumothorax is identified. The lungs are clear and expanded. The heart and mediastinum are normal.",
+    "key_findings": [
+      "No Pleural Effusion",
+      "No Pneumothorax",
+      "Clear and expanded lungs",
+      "Normal heart and mediastinum"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.9431,
+    "entity_overlap_score": 0.9276,
+    "combined_score": 0.9369,
+    "sentence_results": [
+      {
+        "sentence": "No Pleural Effusion or Pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8487
+      },
+      {
+        "sentence": "The lungs are clear and expanded",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9203
+      },
+      {
+        "sentence": "The heart and mediastinum are normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7151
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion.",
+      "Normal cardiomediastinal silhouette. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no pneumothorax. There is no acute bony abnormality seen. Probable old lateral right rib fractures.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable mild XXXX deformity of the lower thoracic vertebral body.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no abnormalities.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is no definite evidence of acute fracture.",
+      "Hyperaerated lungs with flattened hemidiaphragms. Normal heart size. Increased retrosternal airspace. No focal infiltrate. No pneumothorax or pleural effusion.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "Normal cardiomediastinal silhouette. No airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No acute bony abnormality."
+    ],
+    "retrieved_image_ids": [
+      "3254_IM-1543-1001.dcm",
+      "1530_IM-0344-1001.dcm",
+      "788_IM-2328-1001.dcm",
+      "3876_IM-1967-1001.dcm",
+      "2097_IM-0727-1001-0001.dcm",
+      "429_IM-2070-1001.dcm",
+      "511_IM-2127-1001.dcm",
+      "3473_IM-1688-2002.dcm",
+      "1748_IM-0490-1001.dcm",
+      "756_IM-2307-3001.dcm"
+    ],
+    "findings": [
+      "The visualized bony structures reveal no abnormalities",
+      "The trachea is midline",
+      "There is no pleural effusion, pneumothorax, or focal airspace disease",
+      "No pleural effusion or pneumothorax is seen",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+      "Normal cardiomediastinal silhouette",
+      "No acute bony abnormality",
+      "The heart size and mediastinal silhouette are within normal limits for contour",
+      "There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion",
+      "There are no XXXX of a large pleural effusion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9617891907691956,
+      0.9592483043670654,
+      0.9585387706756592,
+      0.956384539604187,
+      0.9525805711746216,
+      0.9515341520309448,
+      0.9513311386108398,
+      0.9512965679168701,
+      0.9509432315826416,
+      0.9501578211784363
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "key_findings": [
+      "Both lungs are clear and expanded",
+      "Heart and mediastinum normal"
+    ],
+    "reranker_scores": [
+      8.605430603027344,
+      8.605430603027344,
+      8.605430603027344,
+      8.605430603027344,
+      8.605430603027344
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinal silhouette",
+      "pleural line",
+      "lungs",
+      "mediastinum normal",
+      "heart",
+      "blunting",
+      "pulmonary vasculature",
+      "normal cardiomediastinal silhouette",
+      "cardiomediastinal silhouette",
+      "pleural effusion",
+      "midline",
+      "trachea",
+      "contour",
+      "visualized bony structures",
+      "costophrenic xxxx"
+    ],
+    "matched_concepts": [
+      "anatomical line of pleural cavity",
+      "Mediastinum",
+      "mid-level",
+      "posterior wall of cardia of stomach",
+      "Vena trachealis",
+      "Silhouettenzeichen",
+      "Isovue-200",
+      "cut down",
+      "Pleuritis",
+      "anatomical line of lung",
+      "bony structure of thorax",
+      "white lung",
+      "double contour sign",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "B line",
+      "pulmonary nodule",
+      "posterior surface of cardia of stomach",
+      "Mediastinum",
+      "anatomical structure",
+      "thickened",
+      "Lungenfissur",
+      "cardiac blur sign",
+      "Tracheobronchialbaum",
+      "Tracheostomietubus"
+    ],
+    "similarity_scores": {
+      "Silhouettenzeichen": 0.6053991317749023,
+      "anatomical line of pleural cavity": 0.7827128171920776,
+      "white lung": 0.7236806154251099,
+      "Mediastinum": 0.7641913890838623,
+      "wall of heart": 0.6370670795440674,
+      "cut down": 0.4863409399986267,
+      "anatomical line of lung": 0.5925896167755127,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Pleuritis": 0.7759748697280884,
+      "mid-level": 0.6091389060020447,
+      "Vena trachealis": 0.817867636680603,
+      "double contour sign": 0.7162997722625732,
+      "bony structure of thorax": 0.6450297832489014,
+      "Isovue-200": 0.4891289472579956
+    }
+  },
+  "run_id": "c1761fed",
+  "time_taken": 7.91,
+  "agent_times": {
+    "agents_1_2_parallel": 0.24,
+    "agent3": 0.41,
+    "agent4": 7.04
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

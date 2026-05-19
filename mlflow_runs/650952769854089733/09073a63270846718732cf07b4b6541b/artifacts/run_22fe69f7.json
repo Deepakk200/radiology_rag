@@ -1,0 +1,225 @@
+{
+  "summary": "Pleural Effusion is present on the left side, as evidenced by basilar streaky opacity and elevation of the left hemidiaphragm. No pneumothorax is identified. Additionally, a small calcified granuloma is noted adjacent to the right diaphragm. The cardiac contours and lungs are otherwise clear.",
+  "structured_output": {
+    "impression": "Pleural Effusion is present on the left side, as evidenced by basilar streaky opacity and elevation of the left hemidiaphragm. No pneumothorax is identified. Additionally, a small calcified granuloma is noted adjacent to the right diaphragm. The cardiac contours and lungs are otherwise clear.",
+    "key_findings": [
+      "Pleural Effusion",
+      "Basilar streaky opacity",
+      "Elevation of the left hemidiaphragm",
+      "Small calcified granuloma adjacent to the right diaphragm"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.7758,
+    "entity_overlap_score": 0.9376,
+    "combined_score": 0.8405,
+    "sentence_results": [
+      {
+        "sentence": "Pleural Effusion is present on the left side, as evidenced by basilar streaky opacity and elevation of the left hemidiaphragm",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5671
+      },
+      {
+        "sentence": "No pneumothorax is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5866
+      },
+      {
+        "sentence": "Additionally, a small calcified granuloma is noted adjacent to the right diaphragm",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8592
+      },
+      {
+        "sentence": "The cardiac contours and lungs are otherwise clear",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5476
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No acute osseous abnormalities. Left midlung, and basilar streaky opacity. There is elevation of the left hemidiaphragm. No pneumothorax. Small calcified 8 cm granuloma adjacent to the right diaphragm within the right chest. Cardiomediastinal silhouette is within normal limits.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Fracture deformity proximal right humerus. Hyperinflation lungs. No pulmonary consolidation. XXXX opacity left base compatible XXXX atelectasis or XXXX scarring. The cardiomediastinal silhouette appears unremarkable. Mild atherosclerotic calcification aorta. Prior chest surgery. Costophrenic XXXX clear. Visualized spine vertebrae appear normal in XXXX and alignment.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. There is eventration of the right hemidiaphragm. Degenerative changes are present in the spine.",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Trachea is midline.",
+      "",
+      "Cardiomediastinal silhouette is within normal limits in size and appearance. Pulmonary vascularity is unremarkable. There are prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, seen only on the frontal XXXX, XXXX atelectasis. Negative for focal airspace disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX are grossly intact.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "retrieved_image_ids": [
+      "3988_IM-2041-1001.dcm",
+      "3389_IM-1634-1001.dcm",
+      "1929_IM-0600-1001.dcm",
+      "857_IM-2378-1001.dcm",
+      "1672_IM-0443-4001.dcm",
+      "464_IM-2092-12012.dcm",
+      "3461_IM-1682-1001.dcm",
+      "1395_IM-0251-1001.dcm",
+      "776_IM-2319-1001.dcm",
+      "1590_IM-0383-4001.dcm"
+    ],
+    "findings": [
+      "There is eventration of the right hemidiaphragm",
+      "Limited evaluation reveals the XXXX XXXX are grossly intact",
+      "Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion",
+      "Left midlung, and basilar streaky opacity",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pulmonary consolidation",
+      "No pleural effusion or pneumothorax is seen",
+      "Pulmonary vascularity is unremarkable",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Both lungs are clear and expanded"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.974187433719635,
+      0.9705716371536255,
+      0.969795823097229,
+      0.9692187905311584,
+      0.9683787226676941,
+      0.9673662781715393,
+      0.9671342372894287,
+      0.9670593738555908,
+      0.9669310450553894,
+      0.9668947458267212
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Prior cholecystectomy",
+      "The cardiac contours are normal. Prominent pulmonary arteries. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. XXXX scarring left base. The lungs are clear. Thoracic spondylosis.",
+      "The lungs are clear. There is no pleural effusion. The heart is normal. There are atherosclerotic changes of the aorta. Senescent changes of the spine are seen.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction."
+    ],
+    "reranked_reports": [
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction.",
+      "The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis."
+    ],
+    "key_findings": [
+      "Prior granulomatous disease",
+      "The cardiac contours are normal",
+      "Lower cervical degenerative arthritis",
+      "Partial fusion of 2 vertebral bodies near the thoracolumbar junction"
+    ],
+    "reranker_scores": [
+      7.049593925476074,
+      6.998855113983154,
+      6.983639717102051,
+      6.921970844268799,
+      6.921970844268799
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "limited",
+      "intact",
+      "vertebral bodies",
+      "thoracolumbar junction",
+      "lungs",
+      "eventration",
+      "thorax",
+      "evaluation",
+      "basilar streaky",
+      "pleural effusion",
+      "left midlung",
+      "near",
+      "focal consolidation",
+      "acute abnormality",
+      "granulomatous disease"
+    ],
+    "matched_concepts": [
+      "intact",
+      "central",
+      "Thorax",
+      "Eventration",
+      "Pleuritis",
+      "thoracolumbar junction",
+      "left side of midbrain",
+      "L2 vertebral body",
+      "complete evaluation",
+      "white lung",
+      "abnormal",
+      "focal enhancement",
+      "Granulomatosis with polyangiitis",
+      "basilar view",
+      "Maximum"
+    ],
+    "related_terms": [
+      "constricted",
+      "cervicothoracic junction",
+      "Lymphomatoide Granulomatose",
+      "satisfactory",
+      "improved",
+      "left hemiliver",
+      "focal",
+      "L3 vertebral body",
+      "acute abdomen",
+      "thoraco-abdominal junction"
+    ],
+    "similarity_scores": {
+      "Maximum": 0.5896521210670471,
+      "intact": 1.0000001192092896,
+      "L2 vertebral body": 0.8340246677398682,
+      "thoracolumbar junction": 1.0,
+      "white lung": 0.7236806154251099,
+      "Eventration": 1.0,
+      "Thorax": 1.0,
+      "complete evaluation": 0.8203222751617432,
+      "basilar view": 0.6110883355140686,
+      "Pleuritis": 0.7759748697280884,
+      "left side of midbrain": 0.6378123760223389,
+      "central": 0.5607866048812866,
+      "focal enhancement": 0.6507872343063354,
+      "abnormal": 0.6981486082077026,
+      "Granulomatosis with polyangiitis": 0.8170756101608276
+    }
+  },
+  "run_id": "22fe69f7",
+  "time_taken": 9.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.12,
+    "agent3": 0.33,
+    "agent4": 8.81
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "summary": "No focal airspace consolidation, pneumothorax, or definite pleural effusion is identified. The heart size and pulmonary vascularity are within normal limits. The visualized osseous structures appear intact.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation, pneumothorax, or definite pleural effusion is identified. The heart size and pulmonary vascularity are within normal limits. The visualized osseous structures appear intact.",
+    "plain_english": "There are no signs of pneumonia or infection in the lungs. We also didn't see any air leaks or fluid buildup in the lungs. The heart is normal size and the blood vessels in the lungs are also normal. The bones in the chest appear to be intact.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No pneumothorax",
+      "No definite pleural effusion",
+      "Normal heart size",
+      "Normal pulmonary vascularity",
+      "Intact osseous structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.7626,
+    "entity_overlap_score": 0.9387,
+    "combined_score": 0.833,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation, pneumothorax, or definite pleural effusion is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6591
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity are within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.685
+      },
+      {
+        "sentence": "The visualized osseous structures appear intact",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6957
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Chronic-appearing XXXX opacities are unchanged and represent emphysema. Heart size is normal. No large pleural effusions. No pneumothorax. No focal airspace opacities.",
+      "Heart size is normal. Cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally without pleural effusion or pneumothorax. No pulmonary nodules. Bony structures are intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "There are bilateral pulmonary nodules whose appearances suggest metastatic disease to lungs. In the right lung, there is a 1.9 x 2.1 cm nodule overlying the posterior right 6th rib. There is a 1.0 x 1.2 cm nodule XXXX above this in the interspace between the posterior 5th and 6th ribs on the right. There is a 1.0 x 1.1 cm nodule projecting through the left 9th and 10th interspaces on the PA view. If not already performed, contrast-enhanced XXXX would be XXXX suited to evaluate these findings. There are no focal airspace opacities to suggest pneumonia. To the stomach contours appear grossly clear. Heart size and pulmonary XXXX appear normal. There are left-sided axillary clips. There is a right internal jugular central catheter, the distal tip in right atrium.",
+      "",
+      "There is a moderate right-sided pneumothorax measuring approximately 3.3 cm in the right apex. There is a minimally displaced right lateral 8th rib fracture and probable nondisplaced right lateral 7th rib fracture. Cardiomediastinal silhouette is within normal limits. Left lung is clear.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures identified.",
+      "Stable position of right central venous catheter. Interval removal of nasogastric tube. Heart size is normal. Persistent prominent interstitial markings of the right upper lobe. There are no XXXX focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Normal pulmonary vascularity.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. No displaced rib fracture."
+    ],
+    "retrieved_image_ids": [
+      "2286_IM-0871-1001.dcm",
+      "1378_IM-0242-1001.dcm",
+      "1535_IM-0346-1001.dcm",
+      "992_IM-2477-0001-0002.dcm",
+      "3596_IM-1774-1001.dcm",
+      "3378_IM-1627-1001.dcm",
+      "1729_IM-0480-1001.dcm",
+      "2541_IM-1053-3001.dcm",
+      "955_IM-2449-1001.dcm",
+      "3073_IM-1434-1001.dcm"
+    ],
+    "findings": [
+      "The lungs are clear bilaterally without pleural effusion or pneumothorax",
+      "3 cm in the right apex",
+      "Chronic-appearing XXXX opacities are unchanged and represent emphysema",
+      "Heart size and mediastinal contours appear within normal limits",
+      "In the right lung, there is a 1",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion",
+      "Stable position of right central venous catheter",
+      "No focal airspace opacities",
+      "No pneumothorax or pleural effusions",
+      "Cardiomediastinal silhouette is normal in contour"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9594042897224426,
+      0.9568232297897339,
+      0.9567554593086243,
+      0.9521583914756775,
+      0.9518413543701172,
+      0.9504437446594238,
+      0.9499730467796326,
+      0.9462301135063171,
+      0.9460287094116211,
+      0.9457591772079468
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, large pleural effusion, or pneumothorax is identified. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact."
+    ],
+    "reranked_reports": [
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact."
+    ],
+    "key_findings": [
+      "Pulmonary vascularity is within normal limits",
+      "Visualized osseous structures appear intact",
+      "Heart size and mediastinal contours appear within normal limits",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion",
+      "Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact"
+    ],
+    "reranker_scores": [
+      9.198251724243164,
+      9.198251724243164,
+      8.977286338806152,
+      8.977286338806152,
+      8.977286338806152
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "pleural effusion",
+      "osseous structures",
+      "unchanged",
+      "bilaterally",
+      "right lung",
+      "intact",
+      "pleural effusions",
+      "pulmonary vascularity",
+      "focal airspace",
+      "pulmonary opacity",
+      "right central venous catheter",
+      "pneumothorax heart size",
+      "suspicious",
+      "focal consolidation",
+      "heart size"
+    ],
+    "matched_concepts": [
+      "suspicious",
+      "unchanged",
+      "non-tunneled central venous catheter",
+      "horizontal fissure of right lung",
+      "osseous",
+      "Pleuritis",
+      "focal enhancement",
+      "lung imaging observation",
+      "chest mass",
+      "airspace",
+      "intact",
+      "Pneumothorax",
+      "bilateral",
+      "vascular"
+    ],
+    "related_terms": [
+      "Komplikation Pneumothorax",
+      "interstitial lung disease",
+      "ventricular volume",
+      "left side of chest",
+      "focal",
+      "pulmonary nodule",
+      "focal bulge",
+      "tunneled central venous catheter",
+      "distended",
+      "Osteomeatale Einheit"
+    ],
+    "similarity_scores": {
+      "Pleuritis": 0.7654919624328613,
+      "osseous": 0.6697268486022949,
+      "unchanged": 1.0000001192092896,
+      "bilateral": 0.9176393151283264,
+      "horizontal fissure of right lung": 0.7088298797607422,
+      "intact": 1.0000001192092896,
+      "vascular": 0.6716591119766235,
+      "airspace": 0.7190420627593994,
+      "lung imaging observation": 0.5244271755218506,
+      "non-tunneled central venous catheter": 0.8051574230194092,
+      "Pneumothorax": 0.7082245349884033,
+      "suspicious": 1.0000001192092896,
+      "focal enhancement": 0.6507872343063354,
+      "chest mass": 0.6114511489868164
+    }
+  },
+  "run_id": "fd2b56fe",
+  "time_taken": 12.47,
+  "agent_times": {
+    "agents_1_2_parallel": 0.28,
+    "agent3": 0.44,
+    "agent4": 11.53
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "summary": "No focal airspace consolidation is identified. No pleural effusion or pneumothorax is seen. The heart size is within normal limits.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation is identified. No pleural effusion or pneumothorax is seen. The heart size is within normal limits.",
+    "plain_english": "There are no signs of pneumonia or infection in the lungs. There is no fluid buildup in the space between the lungs and the chest wall, and no air leak outside the lungs. The size of the heart is normal.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Normal heart size"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9329,
+    "entity_overlap_score": 0.8789,
+    "combined_score": 0.9113,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9105
+      },
+      {
+        "sentence": "No pleural effusion or pneumothorax is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9314
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8842
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size is within normal limits.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. The heart size and cardiomediastinal silhouette are grossly unremarkable.",
+      "",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No nodules or adenopathy is identified.",
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax or pleural effusion. No suspicious focal air space opacity."
+    ],
+    "retrieved_image_ids": [
+      "2229_IM-0831-1001.dcm",
+      "367_IM-1826-1001.dcm",
+      "933_IM-2431-1001.dcm",
+      "3240_IM-1534-1001.dcm",
+      "1456_IM-0294-1001.dcm",
+      "2134_IM-0756-1001.dcm",
+      "2804_IM-1235-1001.dcm",
+      "2826_IM-1246-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "317_IM-1493-1001.dcm"
+    ],
+    "findings": [
+      "Surgical clips are seen the right upper quadrant",
+      "The heart size and cardiomediastinal silhouette are grossly unremarkable",
+      "Both lungs are clear and expanded",
+      "No visible pleural fluid",
+      "The lungs are free of any focal infiltrates",
+      "There is no visible free intraperitoneal air under the diaphragm",
+      "No visible pneumothorax",
+      "Heart and pulmonary XXXX are normal",
+      "No pneumothorax or pleural effusion",
+      "No pleural effusion or pneumothorax is seen"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9680864810943604,
+      0.9658186435699463,
+      0.9628759026527405,
+      0.9621229767799377,
+      0.9601216316223145,
+      0.9592368006706238,
+      0.9587897062301636,
+      0.9587388038635254,
+      0.9581878781318665,
+      0.9580236077308655
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is a small calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is redemonstration of a calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. There is calcified granuloma in the left lingula. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Mild degenerative change is seen within the midthoracic spine. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. There are multiple calcified granulomas within the left lower lobe. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Heart and mediastinal contours are unremarkable. The pulmonary vasculature is normal in appearance. The lung parenchyma is clear, without focal infiltrate. There are no pleural effusions, and there is no pneumothorax. The visualized bony structures are grossly unremarkable. No displaced rib fractures. Right nipple ring noted.",
+      "Three images are available for review. The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Three images are available for review. The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Surgical clips within the right upper quadrant. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable."
+    ],
+    "reranked_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is redemonstration of a calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is a small calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "Three images are available for review. The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Three images are available for review. The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm."
+    ],
+    "key_findings": [
+      "The XXXX are grossly normal",
+      "Surgical clips are seen the right upper quadrant",
+      "There are no nodules or masses",
+      "Three images are available for review",
+      "There is a small calcified granuloma within the left upper lobe",
+      "The heart size is normal",
+      "No visible pleural fluid",
+      "The lungs are free of any focal infiltrates",
+      "There is no visible free intraperitoneal air under the diaphragm",
+      "There is redemonstration of a calcified granuloma within the left upper lobe"
+    ],
+    "reranker_scores": [
+      7.29962158203125,
+      7.242475509643555,
+      7.199316501617432,
+      7.188203811645508,
+      7.188203811645508
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "no visible",
+      "masses",
+      "focal infiltrates",
+      "surgical clips",
+      "right upper quadrant",
+      "intraperitoneal",
+      "redemonstration",
+      "review",
+      "cardiomediastinal silhouette",
+      "pulmonary",
+      "pleural fluid",
+      "heart size",
+      "images",
+      "pneumothorax",
+      "left upper lobe no visible pneumothorax"
+    ],
+    "matched_concepts": [
+      "intraperitoneal",
+      "rechter Hippocampus",
+      "preoperative",
+      "obscured",
+      "posterior wall of cardia of stomach",
+      "chest mass",
+      "Masse",
+      "pulmonary nodule",
+      "focal",
+      "Quadrant",
+      "complete evaluation",
+      "Pneumothorax",
+      "Pleuritis",
+      "FirstImage"
+    ],
+    "related_terms": [
+      "rechter Precuneus",
+      "round mass",
+      "Lungenhilus",
+      "Lunge",
+      "percutaneous intraperitoneal",
+      "Abdomineller Quadrant",
+      "Pleuraraum",
+      "extraperitoneal",
+      "satisfactory",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "obscured": 0.547279953956604,
+      "Masse": 0.6663259267807007,
+      "focal": 0.7220609188079834,
+      "preoperative": 0.5164439678192139,
+      "Quadrant": 0.8554658889770508,
+      "intraperitoneal": 1.0000001192092896,
+      "rechter Hippocampus": 0.47457700967788696,
+      "complete evaluation": 0.44197267293930054,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "pulmonary nodule": 0.6749094128608704,
+      "Pleuritis": 0.8084579706192017,
+      "chest mass": 0.6114511489868164,
+      "FirstImage": 0.6184706091880798,
+      "Pneumothorax": 0.7695204019546509
+    }
+  },
+  "run_id": "c93e45c2",
+  "time_taken": 8.69,
+  "agent_times": {
+    "agents_1_2_parallel": 2.73,
+    "agent3": 1.22,
+    "agent4": 1.77
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

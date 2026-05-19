@@ -1,0 +1,231 @@
+{
+  "summary": "No focal airspace consolidation, pleural effusion, or pneumothorax is identified. The heart size and mediastinal contours appear within normal limits. A stable small right basilar calcified granuloma is noted. No acute bony abnormalities are detected.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation, pleural effusion, or pneumothorax is identified. The heart size and mediastinal contours appear within normal limits. A stable small right basilar calcified granuloma is noted. No acute bony abnormalities are detected.",
+    "plain_english": "We found no signs of pneumonia or infection in the lungs. The size of your heart and the area around it look normal. There is a small, harmless calcified spot in the lower right part of your lung. We also didn't see any signs of broken bones or other acute problems.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Heart size and mediastinal contours within normal limits",
+      "Small right basilar calcified granuloma"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.4844,
+    "entity_overlap_score": 0.9432,
+    "combined_score": 0.6679,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation, pleural effusion, or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5676
+      },
+      {
+        "sentence": "The heart size and mediastinal contours appear within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6419
+      },
+      {
+        "sentence": "A stable small right basilar calcified granuloma is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4993
+      },
+      {
+        "sentence": "No acute bony abnormalities are detected",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.566
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The trachea is midline. The cardiomediastinal silhouette is normal and unchanged compared to prior examination. Lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "No interval change is found in the bony thorax. The heart size remains normal with an ectatic tortuous aorta. The pulmonary vasculature is not engorged. Lungs are free of infiltrate and there is no pleural effusion. The fullness to the right hilum is again noted but this is unchanged suggesting no progression of the retrohilar nodule XXXX on the CT scan. No XXXX pulmonary nodule is found.",
+      "Normal heart. Clear lungs. No pneumothorax. No pleural effusion.",
+      "Normal heart size mediastinal contours. No focal airspace consolidation. No pneumothorax or pleural effusion. Stable, mild dextro curvature of the spine.",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable.",
+      "The heart is normal in size. Stable appearance of coronary stent. XXXX sternotomy changes are present. No focal consolidation, pneumothorax or pleural effusion. Mild degenerative changes of the thoracic spine.",
+      "2 images. Heart size and pulmonary vascular engorgement appear within limits of normal. Mediastinal contour is unremarkable. No focal consolidation, pleural effusion, or pneumothorax identified. No convincing acute bony findings.",
+      "The mediastinal and hilar lymph XXXX are less prominent than previously. Heart size remains normal. Lungs are clear.",
+      "Normal heart size. Mild unfolding of the thoracic aorta. No focal airspace opacity. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "Sternotomy XXXX mediastinal clips noted. Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. There is XXXX deformity of T6, XXXX since X-XXXX thoracic spine XXXX, XXXX. Mild XXXX deformity of T12, stable. Prior cholecystectomy."
+    ],
+    "retrieved_image_ids": [
+      "2471_IM-1002-1001.dcm",
+      "2783_IM-1220-1001.dcm",
+      "1560_IM-0366-1001.dcm",
+      "3027_IM-1402-1001.dcm",
+      "1922_IM-0598-1001.dcm",
+      "1465_IM-0302-1001.dcm",
+      "539_IM-2145-1001.dcm",
+      "2597_IM-1087-1001.dcm",
+      "3531_IM-1726-1001.dcm",
+      "293_IM-1332-1001.dcm"
+    ],
+    "findings": [
+      "The trachea is midline",
+      "No pneumothorax or pleural effusion",
+      "Normal heart size mediastinal contours",
+      "The fullness to the right hilum is again noted but this is unchanged suggesting no progression of the retrohilar nodule XXXX on the CT scan",
+      "Stable appearance of coronary stent",
+      "Sternotomy XXXX mediastinal clips noted",
+      "Mild unfolding of the thoracic aorta",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable",
+      "The visualized bony structures reveal no acute abnormalities",
+      "No XXXX pulmonary nodule is found"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9563384652137756,
+      0.9563364386558533,
+      0.9531210660934448,
+      0.9520545601844788,
+      0.9501896500587463,
+      0.9501197338104248,
+      0.9499717950820923,
+      0.9482203125953674,
+      0.9477328658103943,
+      0.9466687440872192
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. The visualized bony structures appear intact. There is a XXXX radiodensity overlying the right shoulder which is XXXX external to the patient however clinical correlation recommended. Scattered calcified granulomas.",
+      "The lungs are clear bilaterally without focal consolidation, pneumothorax, or effusion. Calcified granuloma noted in the right midlung. The heart size is within normal limits. No acute bony abnormality is identified.",
+      "The cardiomediastinal silhouette is within normal limits. Calcified right lower lobe granuloma. No focal airspace consolidation.. No visualized pneumothorax or large pleural effusion. No acute bony abnormalities.",
+      "Heart size is within normal limits. 8mm calcified granuloma in the right base. No focal airspace consolidations. No pneumothorax or effusion.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Calcified granuloma, right base. Normal XXXX.",
+      "No focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette unremarkable. Stable bilateral calcified granulomas/lymph XXXX. A bullet is present in the posterior soft tissues of the left chest wall, stable compared to prior examination.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. Calcified granuloma within the right lung base.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax, pleural effusion or suspicious focal air space opacity. Prior granulomatous disease appears stable.",
+      "Calcified lymph XXXX in both XXXX. XXXX amount of focal atelectasis posterior to the left heart. The trachea is midline. Negative for pneumothorax, pleural effusion or large focal airspace consolidation. The heart size is normal.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Calcific granulomas are present in the right upper lobe. The XXXX are unremarkable.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Calcific granulomas are present in the right upper lobe. The XXXX are unremarkable.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Right basilar calcified granuloma noted. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma is identified.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Stable small right basilar calcified granuloma. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "The heart size and mediastinal contours appear within normal limits. Calcified granuloma in the left midlung. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable. Calcified left hilar XXXX.",
+      "Heart size and mediastinal contour within normal limits. Calcified granuloma in the left lung base. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Stable calcified granulomas. Bony thorax is unremarkable.",
+      "Heart size and mediastinal contour within normal limits. Multiple calcified granulomas in the bilateral XXXX and lung parenchyma. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality."
+    ],
+    "reranked_reports": [
+      "Calcified lymph XXXX in both XXXX. XXXX amount of focal atelectasis posterior to the left heart. The trachea is midline. Negative for pneumothorax, pleural effusion or large focal airspace consolidation. The heart size is normal.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Stable small right basilar calcified granuloma. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The heart size and mediastinal contours appear within normal limits. Calcified granuloma in the left midlung. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "No focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette unremarkable. Stable bilateral calcified granulomas/lymph XXXX. A bullet is present in the posterior soft tissues of the left chest wall, stable compared to prior examination."
+    ],
+    "key_findings": [
+      "XXXX amount of focal atelectasis posterior to the left heart",
+      "The trachea is midline",
+      "Cardiomediastinal silhouette unremarkable",
+      "Calcified lymph XXXX in both XXXX",
+      "Stable calcified granuloma in the left lung",
+      "A bullet is present in the posterior soft tissues of the left chest wall, stable compared to prior examination",
+      "No pneumothorax or pleural effusions",
+      "Calcified granuloma in the left midlung",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Cardio mediastinal silhouette is unremarkable"
+    ],
+    "reranker_scores": [
+      5.583427906036377,
+      2.798344850540161,
+      2.6422486305236816,
+      2.4620542526245117,
+      2.4426581859588623
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "thorax",
+      "mediastinal clips",
+      "appearance",
+      "pleural effusion",
+      "acute abnormalities",
+      "mediastinum",
+      "cardio mediastinal",
+      "unchanged",
+      "visualized osseous structures",
+      "mild",
+      "left lung a",
+      "fullness",
+      "no pneumothorax",
+      "trachea",
+      "bony structures"
+    ],
+    "matched_concepts": [
+      "full-term",
+      "Thorax",
+      "appearance",
+      "Mediastinum",
+      "Mediastinaldrainage",
+      "Vena trachealis",
+      "bony structure of thorax",
+      "unchanged",
+      "mild",
+      "Pleuritis",
+      "horizontal fissure of right lung",
+      "Pneumothorax",
+      "Osteolyse",
+      "acute abdomen"
+    ],
+    "related_terms": [
+      "thickened",
+      "Vena cardiaca media",
+      "Spannungspneumothorax",
+      "Komplikation Pneumothorax",
+      "female thorax",
+      "Mediastinalemphysem",
+      "left side of chest",
+      "impression",
+      "partially solid",
+      "anatomical structure"
+    ],
+    "similarity_scores": {
+      "Thorax": 1.0,
+      "Mediastinum": 1.0,
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "acute abdomen": 0.6703261137008667,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "unchanged": 1.0000001192092896,
+      "Osteolyse": 0.5629610419273376,
+      "mild": 1.0,
+      "horizontal fissure of right lung": 0.6338332891464233,
+      "full-term": 0.6011660099029541,
+      "Pneumothorax": 0.9076151847839355,
+      "Vena trachealis": 0.817867636680603,
+      "bony structure of thorax": 0.7584715485572815
+    }
+  },
+  "run_id": "0846d04c",
+  "time_taken": 13.59,
+  "agent_times": {
+    "agents_1_2_parallel": 0.3,
+    "agent3": 0.54,
+    "agent4": 12.51
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

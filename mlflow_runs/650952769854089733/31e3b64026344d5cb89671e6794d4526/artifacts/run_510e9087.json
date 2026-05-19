@@ -1,0 +1,233 @@
+{
+  "summary": "The presence of thoracic spondylosis and mild thoracolumbar junction curvature is noted. The lungs are clear with no pleural effusion or pneumothorax. The heart and mediastinum are normal. XXXX scarring is observed in the lingula. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX.",
+  "structured_output": {
+    "impression": "The presence of thoracic spondylosis and mild thoracolumbar junction curvature is noted. The lungs are clear with no pleural effusion or pneumothorax. The heart and mediastinum are normal. XXXX scarring is observed in the lingula. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX.",
+    "key_findings": [
+      "Thoracic spondylosis",
+      "Mild thoracolumbar junction curvature",
+      "Clear lungs",
+      "No pleural effusion or pneumothorax",
+      "Normal heart and mediastinum",
+      "XXXX scarring in the lingula"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8158,
+    "entity_overlap_score": 0.9502,
+    "combined_score": 0.8696,
+    "sentence_results": [
+      {
+        "sentence": "The presence of thoracic spondylosis and mild thoracolumbar junction curvature is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.673
+      },
+      {
+        "sentence": "The lungs are clear with no pleural effusion or pneumothorax",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5574
+      },
+      {
+        "sentence": "The heart and mediastinum are normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6762
+      },
+      {
+        "sentence": "XXXX scarring is observed in the lingula",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7802
+      },
+      {
+        "sentence": "Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6144
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. XXXX scarring is noted in the lingula. The lungs are clear.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Mild XXXX XXXX curvature thoracolumbar junction.",
+      "The lungs appear clear. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. Pleural spaces are clear.",
+      "The lungs and pleural spaces show no acute abnormality. Nodular densities projecting over the posterior 9th ribs bilaterally are consistent with nipple shadows. Lungs are hyperexpanded. Heart size and pulmonary vascularity within normal limits.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left subclavian central catheter tip in distal SVC. No pneumothorax. The lungs are clear.",
+      "The cardiomediastinal silhouette is normal in size and contour. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "",
+      "There is hyperinflation of the lungs appear to be clear. There is no pleural effusion or The heart is normal. There are atherosclerotic changes of the aorta. The skeletal structures are normal.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2982_IM-1371-1001.dcm",
+      "2297_IM-0877-1001.dcm",
+      "752_IM-2305-1001.dcm",
+      "1722_IM-0476-1001.dcm",
+      "1231_IM-0155-1001.dcm",
+      "3012_IM-1390-1001.dcm",
+      "1368_IM-0237-1001.dcm",
+      "3640_IM-1804-1001.dcm",
+      "1229_IM-0152-1001.dcm",
+      "339_IM-1635-1001.dcm"
+    ],
+    "findings": [
+      "Mediastinal contours are normal",
+      "Mild XXXX XXXX curvature thoracolumbar junction",
+      "Left subclavian central catheter tip in distal SVC",
+      "The skeletal structures are normal",
+      "Pleural spaces are clear",
+      "Nodular densities projecting over the posterior 9th ribs bilaterally are consistent with nipple shadows",
+      "The cardiomediastinal silhouette is normal in size and contour",
+      "The cardiac contours are normal",
+      "Heart size and pulmonary vascularity within normal limits",
+      "Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9665442705154419,
+      0.9596570134162903,
+      0.9590139389038086,
+      0.9588698148727417,
+      0.9558894038200378,
+      0.9549009799957275,
+      0.9539981484413147,
+      0.9535312652587891,
+      0.9534692764282227,
+      0.951882004737854
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "Lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal . The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. The skeletal structures and soft tissues have a normal appearance.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal as are the skeletal structures and soft tissues.",
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion.",
+      "Normal heart size and mediastinal contours. The lungs are clear. There is no pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal."
+    ],
+    "reranked_reports": [
+      "Lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal."
+    ],
+    "key_findings": [
+      "The skeletal structures and soft tissues are normal",
+      "There is no pleural effusion or pneumothorax",
+      "The heart and mediastinum are normal",
+      "The skeletal structures are normal"
+    ],
+    "reranker_scores": [
+      9.272852897644043,
+      9.155082702636719,
+      9.155082702636719,
+      9.155082702636719,
+      9.155082702636719
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart",
+      "heart size",
+      "posterior 9th ribs",
+      "pneumothorax left subclavian",
+      "skeletal structures",
+      "pleural effusion",
+      "size",
+      "mediastinal lymph xxxx",
+      "cardiomediastinal silhouette",
+      "contour",
+      "densities",
+      "nodular",
+      "soft tissues",
+      "scattered",
+      "distal"
+    ],
+    "matched_concepts": [
+      "scattered",
+      "distal",
+      "mediastinal lymph node",
+      "Pneumothorax",
+      "double contour sign",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "wall of heart",
+      "posterior rib",
+      "nodular",
+      "anatomical structure",
+      "chest mass",
+      "density",
+      "Pleuritis",
+      "breast tissue"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "distal part of ascending colon",
+      "soft",
+      "ventricular volume",
+      "Pleuraraum",
+      "Segment des Cingulums",
+      "Komplikation Pneumothorax",
+      "posterior ends of ribs",
+      "posterior ends of upper ribs",
+      "posterior surface of cardia of stomach"
+    ],
+    "similarity_scores": {
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "posterior rib": 0.8260560035705566,
+      "Pneumothorax": 0.7544375658035278,
+      "anatomical structure": 0.6661139726638794,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "mediastinal lymph node": 0.8533507585525513,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "double contour sign": 0.7162997722625732,
+      "density": 0.8733077049255371,
+      "nodular": 1.0000001192092896,
+      "breast tissue": 0.7073448896408081,
+      "scattered": 0.9999999403953552,
+      "distal": 1.0
+    }
+  },
+  "run_id": "510e9087",
+  "time_taken": 10.08,
+  "agent_times": {
+    "agents_1_2_parallel": 0.21,
+    "agent3": 0.52,
+    "agent4": 9.15
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

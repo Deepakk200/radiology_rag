@@ -1,0 +1,232 @@
+{
+  "summary": "Low lung volumes with streaky bibasilar opacities, right greater than left, are noted. Bronchovascular crowding and indistinct central vascular margination are present. No findings to suggest pleural effusion or pneumothorax are identified. Heart size is within normal limits.",
+  "structured_output": {
+    "impression": "Low lung volumes with streaky bibasilar opacities, right greater than left, are noted. Bronchovascular crowding and indistinct central vascular margination are present. No findings to suggest pleural effusion or pneumothorax are identified. Heart size is within normal limits.",
+    "key_findings": [
+      "Low lung volumes",
+      "Bibasilar opacities",
+      "Bronchovascular crowding",
+      "Indistinct central vascular margination",
+      "Normal heart size"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5256,
+    "entity_overlap_score": 0.9441,
+    "combined_score": 0.693,
+    "sentence_results": [
+      {
+        "sentence": "Low lung volumes with streaky bibasilar opacities, right greater than left, are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5157
+      },
+      {
+        "sentence": "Bronchovascular crowding and indistinct central vascular margination are present",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.343
+      },
+      {
+        "sentence": "No findings to suggest pleural effusion or pneumothorax are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5188
+      },
+      {
+        "sentence": "Heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6784
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "Low lung volumes with streaky bibasilar opacities, right greater than left. Bronchovascular crowding, indistinct central vascular margination. No findings to suggest pleural effusion. Accounting for technical factors heart size XXXX within normal limits.",
+      "PA and lateral views the chest were obtained. Heart size is upper limits normal or mildly enlarged. The thoracic aorta is mildly tortuous. Pulmonary XXXX are within normal limits. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Normal XXXX. XXXX cholecystectomy.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute osseus abnormality.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute osseus abnormality. Large hiatal hernia.",
+      "Stable calcified hilar XXXX and granulomas. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Sequelae of old granulomatous disease is again noted. Lungs are clear without focal air space disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The heart is normal in size. The mediastinum is stable. Granulomatous sequela are noted. The previously visualized nodular density in the right upper lobe is not well-seen on today's study. There is no acute infiltrate or pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "2801_IM-1233-3003.dcm",
+      "1355_IM-0230-1001.dcm",
+      "1204_IM-0138-1001.dcm",
+      "1388_IM-0246-1001.dcm",
+      "735_IM-2294-3001.dcm",
+      "1684_IM-0449-1001.dcm",
+      "1543_IM-0353-1001.dcm",
+      "2144_IM-0765-1001.dcm",
+      "1376_IM-0242-1001.dcm",
+      "1839_IM-0543-12013.dcm"
+    ],
+    "findings": [
+      "Sequelae of old granulomatous disease is again noted",
+      "Low lung volumes with streaky bibasilar opacities, right greater than left",
+      "Heart size is upper limits normal or mildly enlarged",
+      "PA and lateral views the chest were obtained",
+      "The mediastinum is stable",
+      "The heart is normal in size",
+      "Accounting for technical factors heart size XXXX within normal limits",
+      "XXXX are unremarkable",
+      "No pleural effusions or pneumothoraces",
+      "There is no focal consolidation, pleural effusion, or pneumothoraces"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.978440523147583,
+      0.9692363142967224,
+      0.9684877395629883,
+      0.9670804738998413,
+      0.9657323360443115,
+      0.9648635387420654,
+      0.9639186859130859,
+      0.9637859463691711,
+      0.9622461795806885,
+      0.9621975421905518
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is normal. Lungs are clear. Low lung volumes. There is no pneumothorax or large pleural effusion.",
+      "Lung volumes are low. No infiltrates. Heart and mediastinum are normal.",
+      "Lung volumes are low. No infiltrates. Heart and mediastinum are normal.",
+      "Lung volumes are low. No focal infiltrates. Heart size normal. Mediastinum normal.",
+      "Lung volumes are low. No focal infiltrates. Heart size normal.",
+      "Lung volumes remain low. No infiltrates. Heart and pulmonary XXXX are normal.",
+      "Low lung volumes. Normal heart size. The trachea is midline. Lungs are clear. No pneumothorax. No pleural effusion.",
+      "Lung volumes remain low. No infiltrates. Heart and pulmonary XXXX remain normal.",
+      "Heart size is within normal limits. Low lung volumes. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "There are low lung volumes. The cardiac silhouette, upper mediastinum pulmonary vasculature are within normal limits. There is no acute pulmonary consolidation, pleural effusion or pneumothorax.",
+      "Lung lines remain low. However, no focal infiltrates are identified. Heart and pulmonary XXXX are normal.",
+      "The lungs appear clear. Lung volumes are low. The heart and pulmonary XXXX appear normal. Pleural spaces are clear.",
+      "The heart is normal in size and contour. The lung volumes are low with bronchovascular crowding. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Cardiomediastinal silhouettes are within normal limits. Low lung volumes. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are low lung volumes.",
+      "There are mildly diminished lung volumes. Cardiac silhouette is normal in size. Normal mediastinal contour and pulmonary vasculature. The lungs are without focal airspace consolidation, large pleural effusion, or pneumothoraces.",
+      "Cardiac silhouette and mediastinal contours are within normal limits. There are low lung volumes. There is no focal opacities. No pneumothorax. No large pleural effusion.",
+      "There are low lung volumes. Cardiac silhouette and mediastinal contours are within normal limits. There is no focal opacity. There is no large pleural effusion. There is no pneumothorax.",
+      "The cardiac silhouette and mediastinal contours are within normal limits. There are low lung volumes with bronchovascular crowding. Otherwise the lungs are clear. There is no pneumothorax. No large pleural effusion.",
+      "Cardio mediastinal silhouette, pulmonary vascular pattern are within normal limits. Mildly low lung volumes. No focal infiltrate, pleural effusion or pulmonary edema. No pneumothorax."
+    ],
+    "reranked_reports": [
+      "Heart size is normal. Lungs are clear. Low lung volumes. There is no pneumothorax or large pleural effusion.",
+      "Low lung volumes. Normal heart size. The trachea is midline. Lungs are clear. No pneumothorax. No pleural effusion.",
+      "The heart is normal in size and contour. The lung volumes are low with bronchovascular crowding. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The cardiac silhouette and mediastinal contours are within normal limits. There are low lung volumes with bronchovascular crowding. Otherwise the lungs are clear. There is no pneumothorax. No large pleural effusion.",
+      "Heart size is within normal limits. Low lung volumes. No focal airspace consolidations. No pneumothorax or pleural effusion."
+    ],
+    "key_findings": [
+      "There is no pneumothorax",
+      "There is no pneumothorax or effusion",
+      "The trachea is midline",
+      "The heart is normal in size and contour",
+      "Heart size is within normal limits",
+      "The lungs are clear, without evidence of infiltrate",
+      "The cardiac silhouette and mediastinal contours are within normal limits",
+      "Otherwise the lungs are clear",
+      "No large pleural effusion",
+      "No pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      8.22237491607666,
+      7.889528751373291,
+      7.579144477844238,
+      7.247681617736816,
+      6.723438739776611
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "lateral views",
+      "xxxx",
+      "heart size",
+      "midline",
+      "infiltrate",
+      "focal consolidation",
+      "trachea",
+      "contour",
+      "effusion",
+      "left",
+      "mediastinal contours",
+      "cardiac silhouette",
+      "mediastinum",
+      "pneumothoraces",
+      "volumes"
+    ],
+    "matched_concepts": [
+      "cardiac blur sign",
+      "Pneumothorax",
+      "Invasion",
+      "material extrusion",
+      "double contour sign",
+      "left",
+      "mid-level",
+      "focal enhancement",
+      "Mediastinum",
+      "Xanthom",
+      "Segment des anterioren Mediastinums",
+      "lateral view",
+      "chest mass",
+      "Vena trachealis",
+      "Volumen"
+    ],
+    "related_terms": [
+      "excision",
+      "XR-RF",
+      "Xenetix",
+      "Volumenbildgebung",
+      "hinteres Mediastinum",
+      "Infiltrationsweg",
+      "Mediastinaldrainage",
+      "volume quantification",
+      "Tracheobronchialbaum",
+      "left side"
+    ],
+    "similarity_scores": {
+      "lateral view": 0.9709856510162354,
+      "Xanthom": 0.47614017128944397,
+      "chest mass": 0.6114511489868164,
+      "mid-level": 0.6091389060020447,
+      "Invasion": 0.5937312841415405,
+      "focal enhancement": 0.6507872343063354,
+      "Vena trachealis": 0.817867636680603,
+      "double contour sign": 0.7162997722625732,
+      "material extrusion": 0.5952214002609253,
+      "left": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "cardiac blur sign": 0.6262970566749573,
+      "Mediastinum": 1.0,
+      "Pneumothorax": 0.899139404296875,
+      "Volumen": 0.737457275390625
+    }
+  },
+  "run_id": "851a7d33",
+  "time_taken": 9.37,
+  "agent_times": {
+    "agents_1_2_parallel": 0.12,
+    "agent3": 0.27,
+    "agent4": 8.89
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

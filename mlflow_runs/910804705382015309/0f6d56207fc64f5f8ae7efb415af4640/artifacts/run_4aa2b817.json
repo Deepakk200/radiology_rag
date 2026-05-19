@@ -1,0 +1,182 @@
+{
+  "summary": "Atelectasis and airspace disease are present in the right lower lobe, suggestive of a chest infection. Cardiomegaly is stable. No pneumothorax or pleural effusion is identified. Consolidation is not seen.",
+  "structured_output": {
+    "impression": "Atelectasis and airspace disease are present in the right lower lobe, suggestive of a chest infection. Cardiomegaly is stable. No pneumothorax or pleural effusion is identified. Consolidation is not seen.",
+    "plain_english": "The lungs appear to have some areas that are not fully inflated, which could be a sign of a chest infection. The heart is slightly larger than normal, but this hasn't changed since the last time it was checked. There is no air leak outside the lungs or fluid buildup in the chest cavity. There are no signs of pneumonia or infection in the lungs.",
+    "key_findings": [
+      "Atelectasis in the right lower lobe",
+      "Airspace disease in the right lower lobe",
+      "Stable cardiomegaly",
+      "No pneumothorax",
+      "No pleural effusion"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.4774,
+    "entity_overlap_score": 0.9468,
+    "combined_score": 0.6652,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis and airspace disease are present in the right lower lobe, suggestive of a chest infection",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4905
+      },
+      {
+        "sentence": "Cardiomegaly is stable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5574
+      },
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6113
+      },
+      {
+        "sentence": "Consolidation is not seen",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.6319
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lung volumes remain XXXX. XXXX opacities are present in both lower lobes. Old rib fractures and pleural thickening are present on the right. Heart and pulmonary XXXX are normal.",
+      "Lung volumes are XXXX. XXXX opacities are present in the angulate. No focal infiltrates. Heart size normal.",
+      "Lung volumes are XXXX. XXXX opacities are present in both lung bases. A hiatal hernia is present. Heart and pulmonary XXXX are normal.",
+      "Normal and stable cardiomediastinal contours. Interval removal of left-sided intravenous catheter. No pneumothorax. XXXX XXXX opacities obscuring the hemidiaphragms, slightly improved from prior exam.. Right-sided rib fractures again noted.",
+      "Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal.",
+      "Consolidation and costophrenic XXXX blunting persists in both lower lobes. Heart and pulmonary XXXX remain normal. No XXXX infiltrates.",
+      "Soft tissue neck. The airway is XXXX. No laryngeal edema. Laryngeal XXXX intact. Cervical spine intact. Chest. The heart is large. Diffuse parahilar and alveolar consolidations are present. Bilateral costophrenic XXXX blunting is present.",
+      "The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.",
+      "Chest. The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Left knee. The right total knee prosthesis remains in XXXX. The medial compartment is markedly narrow. Large osteophytes are present on the left femur and tibial lateral plateaus.",
+      "The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged in the interval. No XXXX infiltrates. Heart size remains large. Tracheostomy tube remains in the trachea. A right central line has its tip at the superior XXXX XXXX.",
+      "Lungs are XXXX. XXXX opacities are present in the left lung base. Heart size normal. Mediastinum normal.",
+      "The heart is large. Lung volumes are XXXX. XXXX opacity persists in the right midlung. No focal infiltrates.",
+      "Cardiomediastinal silhouette within normal limits. No acute bony abnormality. There are XXXX XXXX opacities, atelectasis versus airspace disease. No large effusion or pneumothorax.",
+      "Lung volumes are low. No infiltrates in the lungs. No pleural air collections. Sternotomy sutures and bypass graft markers are present. Heart size normal.",
+      "Lung volumes are low. Bibasilar consolidation and bilateral costophrenic XXXX blunting are present. Heart size normal. Pulmonary XXXX normal. Shunt tubing traverses the entire image from top to XXXX.",
+      "This radiograph was XXXX available for my interpretation at XXXX hours XXXX/XXXX. There are low lung volumes with associated bronchovascular crowding and basilar subsegmental atelectasis. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "Lung volumes remain XXXX. XXXX opacity is present in the right middle lobe. No focal infiltrates. Heart size normal.",
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection. Stable cardiomegaly and features of CABG. Interval XXXX removal of left PICC line, no pneumothorax.",
+      "Redemonstration of colonic interposition overlying the mediastinum. There are increased bibasilar airspace opacities, left greater than right. No pneumothorax or large pleural effusion.",
+      "Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions."
+    ],
+    "reranked_reports": [
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection. Stable cardiomegaly and features of CABG. Interval XXXX removal of left PICC line, no pneumothorax.",
+      "This radiograph was XXXX available for my interpretation at XXXX hours XXXX/XXXX. There are low lung volumes with associated bronchovascular crowding and basilar subsegmental atelectasis. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal.",
+      "Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions.",
+      "Soft tissue neck. The airway is XXXX. No laryngeal edema. Laryngeal XXXX intact. Cervical spine intact. Chest. The heart is large. Diffuse parahilar and alveolar consolidations are present. Bilateral costophrenic XXXX blunting is present."
+    ],
+    "key_findings": [
+      "Laryngeal XXXX intact",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+      "There are low lung volumes with associated bronchovascular crowding and basilar subsegmental atelectasis",
+      "Diffuse parahilar and alveolar consolidations are present",
+      "Bilateral costophrenic XXXX blunting is present",
+      "Moderate cardiomegaly",
+      "There is no pneumothorax or pleural effusion",
+      "Cervical spine intact",
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection",
+      "In the left lower lobe a patchy infiltrate is present"
+    ],
+    "reranker_scores": [
+      -10.971417427062988,
+      -11.013994216918945,
+      -11.106287002563477,
+      -11.11864185333252,
+      -11.13025188446045
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "laryngeal",
+      "infiltrate",
+      "parahilar",
+      "effusion",
+      "cervical spine intact onset right basal atelectasis",
+      "diffuse",
+      "basilar subsegmental atelectasis",
+      "left lower lobe",
+      "airspace disease",
+      "costophrenic blunting",
+      "intact",
+      "alveolar consolidations",
+      "moderate cardiomegaly",
+      "pulmonary vasculature",
+      "chest infection"
+    ],
+    "matched_concepts": [
+      "material extrusion",
+      "laryngeal",
+      "Cutting Balloon",
+      "subgyral segment of temporal lobe",
+      "left parietal lobe",
+      "mid myocardium",
+      "intact",
+      "preganglionic segment of posterior root of first cervical spinal nerve",
+      "chest radiology",
+      "Alveolarbogen",
+      "Invasion",
+      "Paralyse",
+      "Diffuse Intimaverdickung",
+      "airspace",
+      "anatomical line of lung"
+    ],
+    "related_terms": [
+      "cardiovascular complication",
+      "pulmonary nodule",
+      "Larynxmuskel",
+      "bacterial infectious disease",
+      "Perforation",
+      "left parietal lobe proper",
+      "excision",
+      "postganglionic segment of posterior root of right first cervical spinal nerve",
+      "Flanke",
+      "fractured"
+    ],
+    "similarity_scores": {
+      "laryngeal": 1.0,
+      "Invasion": 0.5937312841415405,
+      "Paralyse": 0.6198239326477051,
+      "material extrusion": 0.5952214002609253,
+      "preganglionic segment of posterior root of first cervical spinal nerve": 0.589320719242096,
+      "Diffuse Intimaverdickung": 0.7316114902496338,
+      "subgyral segment of temporal lobe": 0.5512673854827881,
+      "left parietal lobe": 0.8651268482208252,
+      "airspace": 0.7624688744544983,
+      "Cutting Balloon": 0.36696857213974,
+      "intact": 1.0000001192092896,
+      "Alveolarbogen": 0.568725049495697,
+      "mid myocardium": 0.5636554956436157,
+      "anatomical line of lung": 0.5925896167755127,
+      "chest radiology": 0.6327111721038818
+    }
+  },
+  "run_id": "4aa2b817",
+  "time_taken": 4.37,
+  "agent_times": {
+    "agents_1_2_parallel": 0.82,
+    "agent3": 0.64,
+    "agent4": 1.28
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

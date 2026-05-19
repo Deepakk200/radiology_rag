@@ -1,0 +1,230 @@
+{
+  "summary": "The presence of a granulomatous nodule in the left midlung is noted. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. The heart and mediastinum are normal.",
+  "structured_output": {
+    "impression": "The presence of a granulomatous nodule in the left midlung is noted. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. The heart and mediastinum are normal.",
+    "key_findings": [
+      "Granulomatous nodule in the left midlung",
+      "Normal heart size",
+      "Normal pulmonary vascularity",
+      "No pleural effusion",
+      "No pneumothorax"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5868,
+    "entity_overlap_score": 0.9531,
+    "combined_score": 0.7333,
+    "sentence_results": [
+      {
+        "sentence": "The presence of a granulomatous nodule in the left midlung is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8557
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7569
+      },
+      {
+        "sentence": "The lungs are free of focal airspace disease",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8724
+      },
+      {
+        "sentence": "No pleural effusion or pneumothorax is seen",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9203
+      },
+      {
+        "sentence": "The heart and mediastinum are normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8649
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are hyperexpanded. No focal airspace disease. No large pleural effusion or pneumothorax. Exaggerated kyphosis.",
+      "Heart size and mediastinal contours are within normal limits. There is no pneumothorax, pleural effusion, focal airspace consolidation.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "Normal heart size. Aortic calcification. Granulomatous nodule left midlung, stable. No acute pulmonary abnormalities. Thoracic spondylosis."
+    ],
+    "retrieved_image_ids": [
+      "339_IM-1635-1001.dcm",
+      "2967_IM-1360-1001.dcm",
+      "2617_IM-1106-1001.dcm",
+      "1671_IM-0442-1001.dcm",
+      "474_IM-2101-1001.dcm",
+      "3_IM-1384-1001.dcm",
+      "298_IM-1369-1001.dcm",
+      "2491_IM-1017-1001.dcm",
+      "1263_IM-0179-1001.dcm",
+      "1500_IM-0326-9001.dcm"
+    ],
+    "findings": [
+      "There is no pleural effusion or pneumothorax",
+      "The skeletal structures are normal",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "Granulomatous nodule left midlung, stable",
+      "The heart is normal in size and contour",
+      "No acute pulmonary abnormalities",
+      "No focal airspace disease",
+      "The lungs are free of focal airspace disease"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9728199243545532,
+      0.9700948596000671,
+      0.966045618057251,
+      0.9658837914466858,
+      0.965606689453125,
+      0.9649085402488708,
+      0.9638149738311768,
+      0.9635055661201477,
+      0.9628698825836182,
+      0.9628312587738037
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "key_findings": [
+      "The heart is normal in size",
+      "The mediastinum is unremarkable"
+    ],
+    "reranker_scores": [
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "pulmonary vascularity",
+      "pleural effusion",
+      "granulomatous nodule left midlung",
+      "contour no acute pulmonary abnormalities",
+      "stable",
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "mediastinum",
+      "bony structures",
+      "skeletal structures",
+      "cardiac",
+      "intact",
+      "lungs",
+      "mediastinal contours"
+    ],
+    "matched_concepts": [
+      "cardiac radiology",
+      "incomplete border sign of lung",
+      "Pneumothorax",
+      "white lung",
+      "bony structure of thorax",
+      "Granulomatosis with polyangiitis",
+      "stable",
+      "intact",
+      "wall of heart",
+      "chest mass",
+      "Pleuritis",
+      "Mediastinum",
+      "anatomical structure",
+      "vascular",
+      "Segment des anterioren Mediastinums"
+    ],
+    "related_terms": [
+      "ventricular volume",
+      "Segment der Arteria rectalis media",
+      "Lungenhilus",
+      "Pleuraraum",
+      "interstitial lung disease",
+      "Komplikation Pneumothorax",
+      "Mediastinaldrainage",
+      "uncertain",
+      "Mediastinum testis",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "vascular": 0.6716591119766235,
+      "Pleuritis": 0.7759748697280884,
+      "Granulomatosis with polyangiitis": 0.6490221619606018,
+      "incomplete border sign of lung": 0.6418271064758301,
+      "stable": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "Mediastinum": 1.0,
+      "bony structure of thorax": 0.7584715485572815,
+      "anatomical structure": 0.6661139726638794,
+      "cardiac radiology": 0.7298696041107178,
+      "intact": 1.0000001192092896,
+      "white lung": 0.7236806154251099,
+      "Segment des anterioren Mediastinums": 0.5980044603347778
+    }
+  },
+  "run_id": "67cd3a86",
+  "time_taken": 8.45,
+  "agent_times": {
+    "agents_1_2_parallel": 0.09,
+    "agent3": 0.23,
+    "agent4": 8.03
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

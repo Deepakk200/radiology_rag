@@ -1,0 +1,224 @@
+{
+  "summary": "No pneumothorax or pleural effusion is identified. The lungs are clear bilaterally. No acute bony abnormality is detected, but chronic left-sided rib fractures are noted. Consolidation is not identified.",
+  "structured_output": {
+    "impression": "No pneumothorax or pleural effusion is identified. The lungs are clear bilaterally. No acute bony abnormality is detected, but chronic left-sided rib fractures are noted. Consolidation is not identified.",
+    "key_findings": [
+      "No pneumothorax or pleural effusion",
+      "Clear lungs bilaterally",
+      "Chronic left-sided rib fractures",
+      "No acute bony abnormality"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8995,
+    "entity_overlap_score": 0.9381,
+    "combined_score": 0.9149,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5707
+      },
+      {
+        "sentence": "The lungs are clear bilaterally",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.943
+      },
+      {
+        "sentence": "No acute bony abnormality is detected, but chronic left-sided rib fractures are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9545
+      },
+      {
+        "sentence": "Consolidation is not identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7656
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrates stable mild multilevel degenerative disc disease of the thoracolumbar spine as well as chronic left-sided rib fractures without acute abnormality.",
+      "Normal heart size. Clear lungs. No pneumothorax or pleural effusion.",
+      "Heart size mediastinal contours are normal in appearance. No focal airspace consolidation. No pleural effusion or pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "The lungs are without focal air space opacity. There is no pneumothorax or large pleural effusion. The cardiomediastinal silhouette is normal in size and contour.",
+      "2 images. Heart size and pulmonary vascular engorgement appear within limits of normal. Mediastinal contour is unremarkable. No focal consolidation, pleural effusion, or pneumothorax identified. No convincing acute bony findings.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Low left paraspinal/retrocrural adenopathy is present. This appears unchanged.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion. There are degenerative changes of the midthoracic spine.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Heart size and pulmonary vasculature appear within normal limits. XXXX XXXX are intact."
+    ],
+    "retrieved_image_ids": [
+      "168_IM-0448-1001.dcm",
+      "3439_IM-1664-1001.dcm",
+      "1781_IM-0509-1001.dcm",
+      "881_IM-2396-1001.dcm",
+      "2584_IM-1081-1001.dcm",
+      "993_IM-2478-1001.dcm",
+      "3077_IM-1438-1001.dcm",
+      "3857_IM-1952-1001.dcm",
+      "3375_IM-1624-1001.dcm",
+      "492_IM-2112-2002.dcm"
+    ],
+    "findings": [
+      "No convincing acute bony findings",
+      "Low left paraspinal/retrocrural adenopathy is present",
+      "Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "No pleural effusion or pneumothorax is seen",
+      "No pneumothorax, pleural effusion or airspace consolidation",
+      "No pleural effusion or pneumothorax",
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses",
+      "Visualized osseous structures of the thorax demonstrates stable mild multilevel degenerative disc disease of the thoracolumbar spine as well as chronic left-sided rib fractures without acute abnormality",
+      "Heart size is within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9619665145874023,
+      0.9597539901733398,
+      0.9592278003692627,
+      0.9584035873413086,
+      0.9579585194587708,
+      0.9578409790992737,
+      0.9577035903930664,
+      0.9570695161819458,
+      0.9570537805557251,
+      0.9566965699195862
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "Lungs are clear. No pneumothorax or pleural effusion. Normal heart and mediastinal contours. Normal pulmonary vasculature. Bony thorax intact.",
+      "Lungs are clear. No pneumothorax or pleural effusion. Normal heart and mediastinal contours. Normal pulmonary vasculature. Bony thorax intact."
+    ],
+    "reranked_reports": [
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality."
+    ],
+    "key_findings": [
+      "No acute bony abnormality",
+      "No pneumothorax or pleural effusion",
+      "Cardiac and mediastinal silhouettes are normal",
+      "Lungs are clear bilaterally",
+      "Pulmonary vasculature is normal"
+    ],
+    "reranker_scores": [
+      9.331117630004883,
+      9.331117630004883,
+      9.331117630004883,
+      9.331117630004883,
+      9.331117630004883
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mild",
+      "no pneumothorax",
+      "mediastinal silhouettes",
+      "bilaterally",
+      "nodules",
+      "lungs",
+      "paraspinal/retrocrural adenopathy",
+      "thorax",
+      "pneumothorax cardiac",
+      "masses",
+      "pulmonary vasculature",
+      "thoracolumbar spine",
+      "pleural effusion",
+      "focal consolidation",
+      "airspace consolidation"
+    ],
+    "matched_concepts": [
+      "thoracolumbar vertebral column",
+      "nodular",
+      "mild",
+      "Mediastinum",
+      "Pneumothorax",
+      "Thorax",
+      "Rechte Paraspinallinie",
+      "Masse",
+      "Pleuritis",
+      "airspace",
+      "white lung",
+      "focal enhancement",
+      "bilateral",
+      "anatomical line of lung"
+    ],
+    "related_terms": [
+      "paraspinal",
+      "pulmonary nodule",
+      "contralateral",
+      "focal",
+      "Nodulus",
+      "round mass",
+      "benign",
+      "decubitus bilateral position",
+      "Lungenfissur",
+      "pericardial pleura"
+    ],
+    "similarity_scores": {
+      "mild": 1.0,
+      "Pneumothorax": 0.8523997068405151,
+      "Mediastinum": 0.5448936820030212,
+      "bilateral": 0.9176393151283264,
+      "nodular": 0.7479239702224731,
+      "white lung": 0.7236806154251099,
+      "Rechte Paraspinallinie": 0.6222502589225769,
+      "Thorax": 1.0,
+      "Masse": 0.6663259267807007,
+      "anatomical line of lung": 0.5925896167755127,
+      "thoracolumbar vertebral column": 0.8196040391921997,
+      "Pleuritis": 0.7759748697280884,
+      "focal enhancement": 0.6507872343063354,
+      "airspace": 0.662738561630249
+    }
+  },
+  "run_id": "13df640f",
+  "time_taken": 10.47,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.88,
+    "agent4": 9.12
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

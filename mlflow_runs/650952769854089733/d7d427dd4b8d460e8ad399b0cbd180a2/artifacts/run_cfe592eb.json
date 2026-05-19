@@ -1,0 +1,233 @@
+{
+  "summary": "No focal airspace disease, pleural effusion, or pneumothorax is identified. The heart size is mildly enlarged. Mild degenerative changes of the spine are noted. No other significant abnormalities are detected.",
+  "structured_output": {
+    "impression": "No focal airspace disease, pleural effusion, or pneumothorax is identified. The heart size is mildly enlarged. Mild degenerative changes of the spine are noted. No other significant abnormalities are detected.",
+    "plain_english": "The lungs and pleural spaces look normal. There are no signs of pneumonia or infection in the lungs. The heart is slightly larger than normal, but this is not unusual. There are some age-related changes in the spine, but nothing to be concerned about.",
+    "key_findings": [
+      "No focal airspace disease",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Mildly enlarged heart",
+      "Mild degenerative changes of the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6366,
+    "entity_overlap_score": 0.9226,
+    "combined_score": 0.751,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace disease, pleural effusion, or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6289
+      },
+      {
+        "sentence": "The heart size is mildly enlarged",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6953
+      },
+      {
+        "sentence": "Mild degenerative changes of the spine are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8773
+      },
+      {
+        "sentence": "No other significant abnormalities are detected",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6796
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Sequelae of old granulomatous disease is again noted. Lungs are clear without focal air space disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "Normal heart. Clear lungs. No pneumothorax. No pleural effusion.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Stable right lower lung granuloma. Interval to right clavicle XXXX procedure. Heart size and pulmonary vasculature appear within normal limits. XXXX XXXX are intact.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "Heart size is normal lungs are clear. No edema or effusions.",
+      "Low lung volumes. XXXX normal heart size. No pneumothorax. No large effusion. No focal infiltrate.",
+      "Lungs are hyperinflated but clear. No focal infiltrate or effusion. Heart and mediastinal contours within normal limits. Calcified mediastinal XXXX identified.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality."
+    ],
+    "retrieved_image_ids": [
+      "1376_IM-0242-1001.dcm",
+      "3679_IM-1831-1001.dcm",
+      "1962_IM-0628-2002.dcm",
+      "3059_IM-1425-1001.dcm",
+      "1684_IM-0449-1001.dcm",
+      "2806_IM-1236-1001.dcm",
+      "3717_IM-1856-1001.dcm",
+      "2336_IM-0903-1001.dcm",
+      "3446_IM-1669-1001.dcm",
+      "1000_IM-0003-1001.dcm"
+    ],
+    "findings": [
+      "Interval to right clavicle XXXX procedure",
+      "Lungs are hyperinflated but clear",
+      "XXXX are unremarkable",
+      "The pulmonary vascularity is within normal limits in appearance",
+      "Heart and mediastinal contours within normal limits",
+      "Heart size is normal lungs are clear",
+      "XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease",
+      "There is no focal consolidation, pleural effusion, or pneumothoraces",
+      "Calcified mediastinal XXXX identified",
+      "Lungs are clear bilaterally"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9467395544052124,
+      0.9404680132865906,
+      0.9377388954162598,
+      0.9368259906768799,
+      0.9351949095726013,
+      0.9339332580566406,
+      0.933376669883728,
+      0.9333395957946777,
+      0.9333298206329346,
+      0.932567834854126
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is enlarged but stable. Stable sequela prior granulomatous disease. Stable XXXX sternotomy XXXX with fracture of the superior-most sternotomy XXXX.. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Degenerative endplate changes of the spine.",
+      "There are postoperative changes of sternotomy. There is cardiomegaly. The contour of the ascending aorta is prominent, consistent with known ascending aortic aneurysm. The lungs appear clear. No focal airspace consolidation. No pleural effusion or pneumothorax. There are minimal degenerative changes of the spine.",
+      "The lungs and pleural spaces show no acute abnormality. Calcified right hilar lymph XXXX. Heart size is enlarged, pulmonary vascularity within normal limits. XXXX sternotomy XXXX and prosthetic aortic valve noted.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine.",
+      "There has been interval sternotomy with intact midline sternotomy XXXX. The heart is near top normal in size with unfolding of the aorta. The lungs are grossly clear with no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are grossly normal.",
+      "Heart size remains slightly large. Aorta remains tortuous. Pulmonary XXXX remain normal. No infiltrates or masses in the lungs.",
+      "The lungs and pleural spaces show no acute abnormality. Stable left upper lobe calcified granuloma. Heart size is mildly enlarged, pulmonary vascularity within normal limits. Mild tortuosity of the descending thoracic aorta.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size is mildly enlarged, pulmonary vascularity within normal limits. Atherosclerotic calcifications are present in the aortic XXXX.",
+      "Status post midline sternotomy with intact XXXX XXXX. Stable mild cardiomegaly. Normal lung vascularity. The lungs are clear.",
+      "There is stable cardiomegaly. The mediastinum is unremarkable. Atherosclerotic calcifications are present within the thoracic aorta. There is no pleural effusion, pneumothorax, or focal airspace disease. Chronic degenerative changes are present in the thoracic spine.",
+      "There is prominence of the right heart XXXX, consistent with right atrial enlargement. A XXXX density is demonstrated on the frontal view with exaggerated posterior projection of the cardiac silhouette, suggesting left atrial enlargement. The cardiac silhouette is overall enlarged. The mediastinal contours are otherwise within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. Mild pulmonary hyperexpansion. Mild left apical pleural thickening. Moderate degenerative changes of the thoracic spine. 19/33.",
+      "Stable mild cardiomegaly. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact. Right humeral head bone anchor.",
+      "Cardiomegaly is unchanged. Stable superior mediastinal contour with tortuous calcified aorta. Normal pulmonary vascularity. No focal air space consolidation, pleural effusion, or pneumothorax. No acute bony abnormality. Changes of prior right mastectomy.",
+      "There is stable mild cardiac enlargement. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is enlarged. The aorta is tortuous. The pulmonary vasculature appears normal. Lungs are otherwise clear bilaterally. No pleural effusions or pneumothorax. No bony abnormalities.",
+      "Heart size is mildly enlarged. Tortuous aorta. Lungs are normally inflated and clear. Mild degenerative changes of the spine.",
+      "There are no acute osseous abnormalities. Soft tissues are within normal limits. There is stable enlargement of the heart. Calcific aorta. Stable bilateral calcified granulomas. The lungs are clear bilaterally without focal area of consolidation, pleural effusion, or pneumothorax.",
+      "There is moderate cardiomegaly. No interstitial edema or pleural effusion. No focal airspace consolidation. No pneumothorax. There is mild degenerative disc disease of the thoracic spine.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with ectasia of the aorta. Heart size is upper limits of normal. Degenerative changes in the spine.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age.."
+    ],
+    "reranked_reports": [
+      "Heart size is enlarged but stable. Stable sequela prior granulomatous disease. Stable XXXX sternotomy XXXX with fracture of the superior-most sternotomy XXXX.. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Degenerative endplate changes of the spine.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine.",
+      "The lungs and pleural spaces show no acute abnormality. Stable left upper lobe calcified granuloma. Heart size is mildly enlarged, pulmonary vascularity within normal limits. Mild tortuosity of the descending thoracic aorta.",
+      "The lungs and pleural spaces show no acute abnormality. Calcified right hilar lymph XXXX. Heart size is enlarged, pulmonary vascularity within normal limits. XXXX sternotomy XXXX and prosthetic aortic valve noted.",
+      "There are no acute osseous abnormalities. Soft tissues are within normal limits. There is stable enlargement of the heart. Calcific aorta. Stable bilateral calcified granulomas. The lungs are clear bilaterally without focal area of consolidation, pleural effusion, or pneumothorax."
+    ],
+    "key_findings": [
+      "Stable left upper lobe calcified granuloma",
+      "Soft tissues are within normal limits",
+      "Stable bilateral calcified granulomas",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "Degenerative endplate changes of the spine",
+      "The patient is post aortic valve replacement",
+      "The lungs and pleural spaces show no acute abnormality",
+      "Heart size is mildly enlarged, pulmonary vascularity within normal limits",
+      "Heart size is enlarged, pulmonary vascularity within normal limits",
+      "There is stable enlargement of the heart"
+    ],
+    "reranker_scores": [
+      8.371223449707031,
+      0.4736384153366089,
+      -0.38842645287513733,
+      -1.5148451328277588,
+      -2.1812944412231445
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "right clavicle procedure",
+      "appearance",
+      "pleural effusion",
+      "spine",
+      "degenerative",
+      "pleural spaces",
+      "heart heart",
+      "bilaterally",
+      "mildly enlarged",
+      "identified",
+      "pulmonary vascularity",
+      "posterior left",
+      "changes",
+      "calcified mediastinal",
+      "focal airspace disease"
+    ],
+    "matched_concepts": [
+      "appearance",
+      "left clavicle",
+      "posterior",
+      "anatomical line of pleural cavity",
+      "change",
+      "Pleuritis",
+      "degenerative brain disorder",
+      "wall of heart",
+      "calcified",
+      "airspace",
+      "enlarged",
+      "male",
+      "Spinecho",
+      "bilateral",
+      "vascular"
+    ],
+    "related_terms": [
+      "female",
+      "clavicle",
+      "unchanged",
+      "present",
+      "Mediastinalraum",
+      "interstitial lung disease",
+      "H vertebra",
+      "Mediastinaldrainage",
+      "focal",
+      "Degeneration"
+    ],
+    "similarity_scores": {
+      "left clavicle": 0.8064319491386414,
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "Spinecho": 0.7487227916717529,
+      "degenerative brain disorder": 0.7844990491867065,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "wall of heart": 0.7163639068603516,
+      "bilateral": 0.9176393151283264,
+      "enlarged": 0.8601115345954895,
+      "male": 0.48393750190734863,
+      "vascular": 0.6716591119766235,
+      "posterior": 0.8525549173355103,
+      "change": 0.8480120897293091,
+      "calcified": 0.7711865305900574,
+      "airspace": 0.6171143054962158
+    }
+  },
+  "run_id": "cfe592eb",
+  "time_taken": 14.88,
+  "agent_times": {
+    "agents_1_2_parallel": 0.4,
+    "agent3": 0.54,
+    "agent4": 13.62
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

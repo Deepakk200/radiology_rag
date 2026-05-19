@@ -1,0 +1,181 @@
+{
+  "summary": "There is significant interval decrease in right middle and right lower lobe opacification. Persistent small right pleural effusion and atelectasis. Bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right. No pneumothorax.",
+  "structured_output": {
+    "impression": "There is significant interval decrease in right middle and right lower lobe opacification. Persistent small right pleural effusion and atelectasis. Bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right. No pneumothorax.",
+    "plain_english": "Over time, the lung opacities in the right middle and lower lobes have decreased. There is still a small amount of fluid in the right pleural space and the right lung is partially collapsed. There are signs of lung disease in both lungs, with more fluid in the left pleural space than the right. Fortunately, there is no air leak in the chest.",
+    "key_findings": [
+      "Significant interval decrease in right middle and right lower lobe opacification",
+      "Persistent small right pleural effusion",
+      "Atelectasis",
+      "Bilateral lower lung airspace disease",
+      "Small to moderate sized bilateral pleural effusions, left greater than right",
+      "No pneumothorax"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6383,
+    "entity_overlap_score": 0.9613,
+    "combined_score": 0.7675,
+    "sentence_results": [
+      {
+        "sentence": "There is significant interval decrease in right middle and right lower lobe opacification",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7684
+      },
+      {
+        "sentence": "Persistent small right pleural effusion and atelectasis",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7412
+      },
+      {
+        "sentence": "Bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7176
+      },
+      {
+        "sentence": "No pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6013
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Consolidation and costophrenic XXXX blunting persists in both lower lobes. Heart and pulmonary XXXX remain normal. No XXXX infiltrates.",
+      "Bilateral pleural effusions, left small, right moderate in size, abnormal opacities in the adjacent lung bases. Limited assessment of heart size due to obscured margins, stable mediastinal contours.",
+      "Heart size and pulmonary vascularity normal. There is a small right pleural effusion. There is infrahilar interstitial prominence which may represent bronchovascular crowding lung. Small left pleural effusion. No pneumothorax.",
+      "Lung volumes are low. Bibasilar consolidation and bilateral costophrenic XXXX blunting are present. Heart size normal. Pulmonary XXXX normal. Shunt tubing traverses the entire image from top to XXXX.",
+      "There is bilateral lower lung airspace disease. There are small to moderate sized bilateral pleural effusions, left greater than right. There is no pneumothorax. Mediastinal silhouette normal. Calcified left hilar lymph XXXX.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. Again seen is evidence of prior CABG. The cardiomediastinal contours are unchanged. XXXX XXXX right and XXXX left pleural effusions. There is XXXX right greater than left bibasilar atelectasis. XXXX B-lines seen at the lung bases. No consolidation or pneumothorax.",
+      "Low lung volumes. Stable ectasia of the thoracic aorta. Stable right upper mediastinal Bilateral small pleural effusions and bibasilar airspace opacities. The heart size and mediastinal silhouette are within normal limits for contour. No pneumothorax. Stable wedging of the anterior thoracic vertebral bodies.",
+      "Normal cardiomediastinal silhouette. Interval improvement in lung volumes bilaterally. Improved aeration of the right and left lung bases. Bilateral small pleural effusions and left base atelectatic change, with interval improvement. Visualized XXXX of the chest XXXX are within normal limits.",
+      "There is mild cardiomegaly. Mediastinal contours appear within normal limits. There are small bilateral pleural effusions, left greater than right with left basilar opacities. No pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "There is a moderate sized right pleural effusion. Severe slightly smaller than is compared to XXXX. There is a small left pleural effusion. This is unchanged as compared to the prior study. There is a right chest wall venous XXXX XXXX which appears accessed. No pneumothorax. Scaphoid abdomen.",
+      "There is a moderate layering left pleural effusion, grossly stable. There is a moderate right pleural effusion, which is partially loculated. There is some pleural fluid tracking along the right XXXX fissure. There is bibasilar airspace disease, possibly passive atelectasis. No pneumothorax is identified. Heart size is within normal limits. Right PICC tip is at the SVC. There are mild degenerative changes of the spine.",
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection. Stable cardiomegaly and features of CABG. Interval XXXX removal of left PICC line, no pneumothorax.",
+      "Consolidation and some atelectasis are present in the left lower lobe. Patchy interstitial infiltrates are also present in the right lower lobe. Bilateral costophrenic XXXX blunting is present. Heart and pulmonary XXXX are normal.",
+      "Heart is large. Pulmonary XXXX are engorged. Bibasilar interstitial infiltrates and bilateral costophrenic XXXX blunting are present.",
+      "There is stable cardiomegaly with XXXX pulmonary vascular congestion and probable mild interstitial edema. There are bilateral pleural effusions with bibasilar airspace disease, right greater than left. There is no pneumothorax. There are no acute bony findings.",
+      "Within the right lower lobes there are XXXX airspace opacities XXXX representing consolidation and atelectasis with blunting of the bilateral costophrenic XXXX. The cardiomediastinal silhouette is within normal limits. Bibasilar subsegmental atelectasis. No acute osseous abnormality.",
+      "The heart is within normal limits in size. Surgical suture material projects over the right lung apex. The lungs are hyperlucent and hyperinflated compatible with emphysema. There is left lower lobe airspace disease identified. There is moderate left pleural effusion and small right pleural effusion. No visualized pneumothorax.",
+      "There is significant interval decrease in right middle and right lower lobe opacification. Persistent small right pleural effusion and XXXX XXXX atelectasis. No pneumothorax. Stable appearance of the cardiomediastinal silhouette. No acute bone abnormality.",
+      "The heart is normal in size. The cardiomediastinal contours are stable. There are stable bilateral pleural effusions with partial right-sided loculation. Biapical scarring and pleural thickening appears stable. There is again right-sided superior hilar retraction and mild rightward XXXX deviation. No acute infiltrate is appreciated.",
+      "Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal."
+    ],
+    "reranked_reports": [
+      "There is significant interval decrease in right middle and right lower lobe opacification. Persistent small right pleural effusion and XXXX XXXX atelectasis. No pneumothorax. Stable appearance of the cardiomediastinal silhouette. No acute bone abnormality.",
+      "There is bilateral lower lung airspace disease. There are small to moderate sized bilateral pleural effusions, left greater than right. There is no pneumothorax. Mediastinal silhouette normal. Calcified left hilar lymph XXXX.",
+      "Bilateral pleural effusions, left small, right moderate in size, abnormal opacities in the adjacent lung bases. Limited assessment of heart size due to obscured margins, stable mediastinal contours.",
+      "The heart is within normal limits in size. Surgical suture material projects over the right lung apex. The lungs are hyperlucent and hyperinflated compatible with emphysema. There is left lower lobe airspace disease identified. There is moderate left pleural effusion and small right pleural effusion. No visualized pneumothorax.",
+      "The heart is normal in size. The cardiomediastinal contours are stable. There are stable bilateral pleural effusions with partial right-sided loculation. Biapical scarring and pleural thickening appears stable. There is again right-sided superior hilar retraction and mild rightward XXXX deviation. No acute infiltrate is appreciated."
+    ],
+    "key_findings": [
+      "There is no pneumothorax",
+      "Limited assessment of heart size due to obscured margins, stable mediastinal contours",
+      "Stable appearance of the cardiomediastinal silhouette",
+      "No visualized pneumothorax",
+      "There are small to moderate sized bilateral pleural effusions, left greater than right",
+      "Bilateral pleural effusions, left small, right moderate in size, abnormal opacities in the adjacent lung bases",
+      "Mediastinal silhouette normal",
+      "There are stable bilateral pleural effusions with partial right-sided loculation",
+      "Persistent small right pleural effusion and XXXX XXXX atelectasis",
+      "The heart is within normal limits in size"
+    ],
+    "reranker_scores": [
+      3.469020128250122,
+      3.1936192512512207,
+      2.708799362182617,
+      1.9660742282867432,
+      1.585594892501831
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "obscured margins",
+      "abnormal",
+      "left greater",
+      "appearance",
+      "opacities",
+      "heart",
+      "right bilateral",
+      "mediastinal contours",
+      "lung bases",
+      "bilateral",
+      "right-sided loculation",
+      "cardiomediastinal silhouette",
+      "stable",
+      "partial"
+    ],
+    "matched_concepts": [
+      "left",
+      "posterior wall of cardia of stomach",
+      "bilateral",
+      "Opisthion",
+      "left side",
+      "abnormal",
+      "partial",
+      "partially-ill defined margin",
+      "chest mass",
+      "stable",
+      "wall of heart",
+      "Segment des anterioren Mediastinums",
+      "appearance",
+      "Lung-RADS S"
+    ],
+    "related_terms": [
+      "moderately ill-defined margin",
+      "uncertain",
+      "left inferior semilunar lobule",
+      "contralateral",
+      "right anterior oblique view",
+      "left side",
+      "typically benign",
+      "Aorta",
+      "left greater trochanter",
+      "egg-on-its-side heart"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "partially-ill defined margin": 0.7190724611282349,
+      "abnormal": 1.000000238418579,
+      "left": 0.7125211954116821,
+      "appearance": 1.0,
+      "Opisthion": 0.6137495040893555,
+      "wall of heart": 0.6370670795440674,
+      "bilateral": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "Lung-RADS S": 0.6233946084976196,
+      "left side": 0.5241112112998962,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "stable": 1.0,
+      "partial": 1.0
+    }
+  },
+  "run_id": "ea91bdf4",
+  "time_taken": 4.22,
+  "agent_times": {
+    "agents_1_2_parallel": 0.61,
+    "agent3": 0.41,
+    "agent4": 2.16
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

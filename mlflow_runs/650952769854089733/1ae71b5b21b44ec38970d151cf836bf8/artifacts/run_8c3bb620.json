@@ -1,0 +1,237 @@
+{
+  "summary": "No pneumothorax or pleural effusion is identified. The lungs are clear bilaterally without evidence of focal airspace disease. A stable calcified granuloma is present within the right upper lung. The bony structures are intact. Again demonstrated are biapical bullous emphysematous changes.",
+  "structured_output": {
+    "impression": "No pneumothorax or pleural effusion is identified. The lungs are clear bilaterally without evidence of focal airspace disease. A stable calcified granuloma is present within the right upper lung. The bony structures are intact. Again demonstrated are biapical bullous emphysematous changes.",
+    "key_findings": [
+      "No pneumothorax or pleural effusion",
+      "Clear lungs bilaterally",
+      "Calcified granuloma in the right upper lung",
+      "Intact bony structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8239,
+    "entity_overlap_score": 0.9539,
+    "combined_score": 0.8759,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7502
+      },
+      {
+        "sentence": "The lungs are clear bilaterally without evidence of focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7104
+      },
+      {
+        "sentence": "A stable calcified granuloma is present within the right upper lung",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7556
+      },
+      {
+        "sentence": "The bony structures are intact",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6877
+      },
+      {
+        "sentence": "Again demonstrated are biapical bullous emphysematous changes",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7207
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No pneumothorax. No large pleural effusions. Heart size is normal. No acute focal space opacities.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no abnormalities.",
+      "Cardiomediastinal silhouette are normal in size and contour. Again demonstrated are biapical bullous emphysematous changes. No focal consolidation, pneumothorax, or pleural effusion. Mild multilevel degenerative changes of the thoracic spine.",
+      "The lungs remain hyperexpanded. No masses or infiltrates in the lungs. No pleural or mediastinal air collections. Heart size normal.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is redemonstration of a calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate increased interstitial markings probably COPD. There is calcified hilar lymph XXXX. There is no effusion or pneumothorax.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "retrieved_image_ids": [
+      "2041_IM-0685-1001.dcm",
+      "3827_IM-1932-1001.dcm",
+      "2097_IM-0727-1001-0001.dcm",
+      "2769_IM-1212-1001.dcm",
+      "3492_IM-1698-1001.dcm",
+      "1572_IM-0373-1001.dcm",
+      "1729_IM-0480-1001.dcm",
+      "2063_IM-0700-1001.dcm",
+      "1443_IM-0286-1001.dcm",
+      "622_IM-2204-1001.dcm"
+    ],
+    "findings": [
+      "No visible pneumothorax",
+      "The trachea is midline",
+      "No large pleural effusions",
+      "The lungs are free of any focal infiltrates",
+      "There is redemonstration of a calcified granuloma within the left upper lobe",
+      "No pleural or mediastinal air collections",
+      "Osseous structures are grossly intact",
+      "No focal consolidation, pneumothorax, or pleural effusion",
+      "There are no nodules or masses",
+      "Cardiomediastinal silhouette are normal in size and contour"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9773321151733398,
+      0.9746400713920593,
+      0.9706443548202515,
+      0.970486044883728,
+      0.9703810811042786,
+      0.9695411920547485,
+      0.9690569639205933,
+      0.9684895277023315,
+      0.9683933258056641,
+      0.9675325155258179
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size is normal. Cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally without pleural effusion or pneumothorax. No pulmonary nodules. Bony structures are intact.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable. There is evidence of granulomatous disease.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Heart size is normal and cardiomediastinal silhouette is normal. There are scattered calcified granulomas throughout both lung XXXX. Lungs are clear bilaterally otherwise. No bony or soft tissue abnormalities.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. There is a calcified density in the left mid lung, most XXXX a calcified granuloma. Lungs are otherwise clear, without evidence of acute infiltrate or effusion. Specifically, there is no evidence of tuberculous disease. There is no pneumothorax. The bony structures show no acute abnormalities.",
+      "The heart is normal in size and contour. Scattered calcifications are noted, compatible with prior granulomatous disease. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Surgical XXXX at the distal left clavicle. No acute osseous abnormality. Soft tissue structures are within normal limits. Stable normal cardio mediastinal silhouettes and hilar structures. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. .",
+      "The lungs appear clear. There are no suspicious pulmonary nodules or masses. The heart and pulmonary XXXX appear normal. Mediastinal contours appear normal. There's no pneumothorax.",
+      "No evidence of airspace opacity. No effusion or noncalcified nodules. No evidence of pneumothorax. Normal heart size and mediastinum. Visualized XXXX of the chest are within normal limits.",
+      "Normal heart size and mediastinal contours. Clear lungs besides scattered calcified granulomas. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There are calcified granulomas within the left lower lobe. There is no pneumothorax or effusion.",
+      "Normal heart size and hilar vascular markings. Evidence of prior granulomatous disease. The lungs are clear without focal area of consolidation, pleural effusion, or pneumothorax. There are no acute osseous abnormalities present. Mild degenerative changes of the thoracic spine. The soft tissues are within normal limits.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. there are residuals of prior granulomatous infection. Lungs otherwise clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "There is a calcified granuloma in the right midlung zone. Lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal. Surgical clips are present in the right upper quadrant."
+    ],
+    "reranked_reports": [
+      "Heart size is normal. Cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally without pleural effusion or pneumothorax. No pulmonary nodules. Bony structures are intact.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. There is a calcified density in the left mid lung, most XXXX a calcified granuloma. Lungs are otherwise clear, without evidence of acute infiltrate or effusion. Specifically, there is no evidence of tuberculous disease. There is no pneumothorax. The bony structures show no acute abnormalities.",
+      "Heart size is normal and cardiomediastinal silhouette is normal. There are scattered calcified granulomas throughout both lung XXXX. Lungs are clear bilaterally otherwise. No bony or soft tissue abnormalities.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable. There is evidence of granulomatous disease."
+    ],
+    "key_findings": [
+      "No focal air space opacities, pleural effusion, or pneumothorax",
+      "No acute bone abnormality",
+      "The trachea is midline",
+      "XXXX are grossly unremarkable",
+      "Pulmonary vascularity is within normal limits",
+      "Lungs are clear bilaterally otherwise",
+      "Cardiomediastinal silhouette is normal in contour",
+      "Bony structures are intact",
+      "The cardiomediastinal silhouette is within normal limits for size and contour",
+      "There is no pneumothorax"
+    ],
+    "reranker_scores": [
+      7.002236843109131,
+      6.680163383483887,
+      5.858345985412598,
+      5.505249500274658,
+      4.2292609214782715
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "pneumothorax",
+      "nodules",
+      "no focal consolidation",
+      "bony structures",
+      "masses",
+      "trachea",
+      "osseous",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "contour",
+      "focal infiltrates",
+      "calcified granuloma",
+      "intact"
+    ],
+    "matched_concepts": [
+      "focal enhancement",
+      "Pneumothorax",
+      "double contour sign",
+      "bony structure of thorax",
+      "Vena trachealis",
+      "focal",
+      "Granulomatose",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "osseous",
+      "intact",
+      "nodular",
+      "Pleuritis",
+      "mid-level",
+      "Masse"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "focal enhancement",
+      "irregular mass",
+      "Granulomatosis with polyangiitis",
+      "typically benign calcification",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "Segment des Cingulums",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "Pneumothorax": 1.0000001192092896,
+      "nodular": 0.7479239702224731,
+      "focal enhancement": 0.5852034091949463,
+      "bony structure of thorax": 0.7584715485572815,
+      "Masse": 0.6663259267807007,
+      "Vena trachealis": 0.817867636680603,
+      "osseous": 0.9999999403953552,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "double contour sign": 0.7162997722625732,
+      "focal": 0.7220609188079834,
+      "Granulomatose": 0.6522895097732544,
+      "intact": 1.0000001192092896
+    }
+  },
+  "run_id": "8c3bb620",
+  "time_taken": 9.18,
+  "agent_times": {
+    "agents_1_2_parallel": 0.28,
+    "agent3": 0.5,
+    "agent4": 8.18
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "summary": "The patient has a significant finding of Lung Opacity in the left basilar region. Additionally, there is evidence of Consolidation and Pleural Effusion. The Cardiomegaly and Pleural Other findings are noted but are not as critical as the Lung Opacity.",
+  "structured_output": {
+    "impression": "The patient has a significant finding of Lung Opacity in the left basilar region. Additionally, there is evidence of Consolidation and Pleural Effusion. The Cardiomegaly and Pleural Other findings are noted but are not as critical as the Lung Opacity.",
+    "key_findings": [
+      "Lung Opacity in the left basilar region",
+      "Consolidation",
+      "Pleural Effusion",
+      "Cardiomegaly",
+      "Pleural Other"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8806,
+    "entity_overlap_score": 0.9392,
+    "combined_score": 0.904,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a significant finding of Lung Opacity in the left basilar region",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8054
+      },
+      {
+        "sentence": "Additionally, there is evidence of Consolidation and Pleural Effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8505
+      },
+      {
+        "sentence": "The Cardiomegaly and Pleural Other findings are noted but are not as critical as the Lung Opacity",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9148
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications and mediastinum. The lungs are clear. Bony structures are intact.",
+      "KUB. Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3.7 cm in diameter. There is also an extremely dilated XXXX in the same region which measures 5.9 cm in diameter. There is extensive soft tissue pannus. Prior abdominal surgery. Chest. There is XXXX left basilar opacity. No visualized pneumothorax. The heart size is normal. There is mild elevation of the left hemidiaphragm. There are no large pleural effusions. There is thickening of the fissure.",
+      "Heart size is at the upper limits of normal. The pulmonary vascularity appears within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine. No non-calcified nodules are identified.",
+      "The heart is normal in size. The mediastinum is unremarkable. Small nodule seen in the left upper lung, possibly granuloma. The lungs are otherwise clear.",
+      "Normal and stable cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "The heart is normal in size and contour. There is a vague area of airspace disease identified within the right midlung on the PA view. This is not well-demonstrated on the lateral view. There is no pneumothorax or effusion.",
+      "Mild cardiomegaly is unchanged. Stable superior mediastinal contour appear normal pulmonary vascularity. No XXXX airspace opacity, pleural effusion, or pneumothorax. No acute bony abnormalities. Right upper quadrant surgical clips.",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Trachea is midline.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2700_IM-1169-1001.dcm",
+      "688_IM-2256-1001.dcm",
+      "3816_IM-1925-1001.dcm",
+      "2150_IM-0770-1001.dcm",
+      "309_IM-1444-1001.dcm",
+      "292_IM-1322-1001.dcm",
+      "3789_IM-1902-1001.dcm",
+      "3461_IM-1682-1001.dcm",
+      "920_IM-2423-1001.dcm",
+      "3164_IM-1489-0001-0002.dcm"
+    ],
+    "findings": [
+      "Prior abdominal surgery",
+      "The heart is normal in size and contour",
+      "Normal and stable cardiomediastinal contours",
+      "No pleural effusion or pneumothorax is seen",
+      "Heart size is at the upper limits of normal",
+      "No XXXX airspace opacity, pleural effusion, or pneumothorax",
+      "Mild cardiomegaly is unchanged",
+      "Bony structures are intact",
+      "There is a vague area of airspace disease identified within the right midlung on the PA view",
+      "Right upper quadrant surgical clips"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.974553108215332,
+      0.9738762378692627,
+      0.971599817276001,
+      0.9708342552185059,
+      0.9707847237586975,
+      0.9695538282394409,
+      0.9691060781478882,
+      0.9690662622451782,
+      0.9688501954078674,
+      0.9683938026428223
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "reranked_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "key_findings": [
+      "The lungs are free of focal airspace disease",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pleural effusion or pneumothorax is seen"
+    ],
+    "reranker_scores": [
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "prior",
+      "normal",
+      "mild cardiomegaly",
+      "stable cardiomediastinal contours",
+      "lungs",
+      "heart",
+      "surgical clips",
+      "pleural effusion",
+      "right upper quadrant",
+      "abdominal surgery",
+      "contour",
+      "pulmonary vascularity",
+      "right midlung",
+      "xxxx",
+      "focal airspace disease"
+    ],
+    "matched_concepts": [
+      "gastrointestinal surgery",
+      "posterior",
+      "segment of central retinal vein",
+      "mid myocardium",
+      "normal",
+      "Pleuritis",
+      "left side of midbrain",
+      "Xanthom",
+      "airspace",
+      "white lung",
+      "Quadrant",
+      "double contour sign",
+      "preoperative",
+      "vascular",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "previous",
+      "pulmonary nodule",
+      "typical",
+      "focal",
+      "abnormal",
+      "medial vein of lateral ventricle",
+      "rim sign of right upper quadrant",
+      "intrapericardial",
+      "XR-RF",
+      "focal bulge"
+    ],
+    "similarity_scores": {
+      "posterior": 0.5809527039527893,
+      "normal": 1.0,
+      "mid myocardium": 0.5998769998550415,
+      "segment of central retinal vein": 0.5637789964675903,
+      "white lung": 0.7236806154251099,
+      "wall of heart": 0.6370670795440674,
+      "preoperative": 0.5164439678192139,
+      "Pleuritis": 0.7759748697280884,
+      "Quadrant": 0.8554658889770508,
+      "gastrointestinal surgery": 0.7435107231140137,
+      "double contour sign": 0.7162997722625732,
+      "vascular": 0.6716591119766235,
+      "left side of midbrain": 0.5490831732749939,
+      "Xanthom": 0.47614017128944397,
+      "airspace": 0.6171143054962158
+    }
+  },
+  "run_id": "9e292cee",
+  "time_taken": 10.2,
+  "agent_times": {
+    "agents_1_2_parallel": 0.22,
+    "agent3": 0.43,
+    "agent4": 9.23
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

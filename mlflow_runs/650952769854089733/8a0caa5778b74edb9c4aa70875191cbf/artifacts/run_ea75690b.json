@@ -1,0 +1,223 @@
+{
+  "summary": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. The heart size is normal. The mediastinal contour is within normal limits. The redemonstration of a calcified granuloma within the left upper lobe is noted.",
+  "structured_output": {
+    "impression": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. The heart size is normal. The mediastinal contour is within normal limits. The redemonstration of a calcified granuloma within the left upper lobe is noted.",
+    "key_findings": [
+      "Hyperinflated lungs with mildly coarsened interstitial markings",
+      "Normal heart size",
+      "Normal mediastinal contour",
+      "Calcified granuloma within the left upper lobe"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.6288,
+    "entity_overlap_score": 0.9336,
+    "combined_score": 0.7507,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8579
+      },
+      {
+        "sentence": "The heart size is normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5893
+      },
+      {
+        "sentence": "The mediastinal contour is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6938
+      },
+      {
+        "sentence": "The redemonstration of a calcified granuloma within the left upper lobe is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5149
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is redemonstration of a calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. No focal consolidation, pneumothorax, or effusion identified. The mediastinal silhouette is stable and within normal limits for size. There is redemonstration without significant change in right hilar calcified lymph XXXX. The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a XXXX right humerus consistent with distal humeral amputation. No acute bony abnormality identified.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal. Bony overlap in the lung apices could obscure a small pulmonary nodule.",
+      "Normal cardiomediastinal silhouette. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no pneumothorax. There is no acute bony abnormality seen. Mild degenerative changes of the spine.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. No displaced rib fracture.",
+      "Heart size is normal. No focal consolidations. There are degenerative changes throughout the midlower thoracic spine. No pneumothorax or pleural effusion.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings."
+    ],
+    "retrieved_image_ids": [
+      "1572_IM-0373-1001.dcm",
+      "1589_IM-0382-1001.dcm",
+      "1774_IM-0507-2001.dcm",
+      "1030_IM-0024-1001.dcm",
+      "3073_IM-1434-1001.dcm",
+      "1248_IM-0168-1001.dcm",
+      "575_IM-2173-1001.dcm",
+      "1476_IM-0308-1001.dcm",
+      "3537_IM-1730-1001.dcm",
+      "2563_IM-1066-1001.dcm"
+    ],
+    "findings": [
+      "Normal cardiomediastinal silhouette",
+      "There is no pneumothorax",
+      "No visible pneumothorax",
+      "There is no visible free intraperitoneal air under the diaphragm",
+      "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease",
+      "Both lungs are clear and expanded",
+      "Bony overlap in the lung apices could obscure a small pulmonary nodule",
+      "Pleural spaces are clear",
+      "There are no XXXX of a large pleural effusion",
+      "No focal consolidations"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9784271121025085,
+      0.9772161245346069,
+      0.9770508408546448,
+      0.9746899604797363,
+      0.9739453792572021,
+      0.9737555980682373,
+      0.9733880758285522,
+      0.9733779430389404,
+      0.9733281135559082,
+      0.9728826880455017
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "key_findings": [
+      "The mediastinum is unremarkable",
+      "The heart is normal in size"
+    ],
+    "reranker_scores": [
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "xxxx",
+      "obscure",
+      "hyperinflated",
+      "no visible pneumothorax",
+      "normal cardiomediastinal silhouette",
+      "bony overlap",
+      "consistent with",
+      "pleural spaces",
+      "pulmonary nodule",
+      "mediastinum",
+      "chronic lung disease",
+      "pleural effusion",
+      "focal consolidations",
+      "size",
+      "mildly coarsened"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "Pleuritis",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "interstitial lung disease",
+      "prominent",
+      "focal enhancement",
+      "coarse",
+      "Mediastinum",
+      "pulmonary nodule",
+      "Xanthom",
+      "anatomical border of skull bone",
+      "hyperinflated",
+      "uncertain",
+      "anatomical line of pleural cavity"
+    ],
+    "related_terms": [
+      "cardiac blur sign",
+      "benign",
+      "XR-RF",
+      "persistent",
+      "hypoinflated",
+      "pulmonary nodule impression",
+      "Xenetix",
+      "anatomical line of bone",
+      "hinteres Mediastinum",
+      "Pleurapunktion"
+    ],
+    "similarity_scores": {
+      "Xanthom": 0.47614017128944397,
+      "prominent": 0.556121826171875,
+      "hyperinflated": 1.0,
+      "Pneumothorax": 0.8415985107421875,
+      "posterior wall of cardia of stomach": 0.5425577163696289,
+      "anatomical border of skull bone": 0.592517077922821,
+      "uncertain": 0.5093076229095459,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "pulmonary nodule": 1.0,
+      "Mediastinum": 1.0,
+      "interstitial lung disease": 0.6749140024185181,
+      "Pleuritis": 0.7759748697280884,
+      "focal enhancement": 0.6452624797821045,
+      "maximum size": 0.6791355013847351,
+      "coarse": 0.781074047088623
+    }
+  },
+  "run_id": "ea75690b",
+  "time_taken": 10.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.25,
+    "agent4": 9.98
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

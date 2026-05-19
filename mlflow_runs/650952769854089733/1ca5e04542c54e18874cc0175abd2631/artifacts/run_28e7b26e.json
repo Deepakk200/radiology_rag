@@ -1,0 +1,127 @@
+{
+  "summary": "The chest radiograph appears normal.",
+  "structured_output": {
+    "impression": "The chest radiograph appears normal.",
+    "key_findings": [
+      "The heart size and pulmonary vascularity appear within normal limits.",
+      "The lungs are free of focal airspace disease.",
+      "No pleural effusion or pneumothorax is seen."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9468,
+    "entity_overlap_score": 0.7832,
+    "combined_score": 0.8814,
+    "sentence_results": [
+      {
+        "sentence": "The chest radiograph appears normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8602
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "reranked_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "key_findings": [
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pleural effusion or pneumothorax is seen",
+      "The lungs are free of focal airspace disease"
+    ],
+    "reranker_scores": [
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "pulmonary vascularity",
+      "lungs",
+      "pneumothorax",
+      "focal airspace disease",
+      "pleural effusion"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "Pleuritis",
+      "airspace",
+      "white lung",
+      "vascular",
+      "chest mass"
+    ],
+    "related_terms": [
+      "Lungenhilus",
+      "pulmonary nodule",
+      "focal",
+      "ventricular volume",
+      "focal bulge",
+      "mid myocardium",
+      "interstitial lung disease",
+      "Lunge",
+      "Komplikation Pneumothorax",
+      "Pleuraraum"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "vascular": 0.6716591119766235,
+      "white lung": 0.7236806154251099,
+      "Pneumothorax": 1.0000001192092896,
+      "airspace": 0.6171143054962158,
+      "Pleuritis": 0.7759748697280884
+    }
+  },
+  "run_id": "28e7b26e",
+  "time_taken": 0.7,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.1,
+    "agent4": 0.38
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

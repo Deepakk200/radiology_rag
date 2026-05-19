@@ -1,0 +1,228 @@
+{
+  "summary": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is seen. The lungs are free of focal airspace disease. The heart size and pulmonary vascularity appear within normal limits. Calcified right hilar and infracarinal lymph nodes are noted.",
+  "structured_output": {
+    "impression": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is seen. The lungs are free of focal airspace disease. The heart size and pulmonary vascularity appear within normal limits. Calcified right hilar and infracarinal lymph nodes are noted.",
+    "plain_english": "The lungs look normal and there are no signs of pneumonia or infection. The heart is also normal and not enlarged. We can see some old, hardened lymph nodes in the right lung area, but this is not a cause for concern. Everything else looks fine.",
+    "key_findings": [
+      "No focal airspace disease",
+      "No consolidation",
+      "No edema",
+      "No pleural effusion",
+      "Normal heart size",
+      "Normal pulmonary vascularity",
+      "Calcified right hilar and infracarinal lymph nodes"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8384,
+    "entity_overlap_score": 0.9564,
+    "combined_score": 0.8856,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.839
+      },
+      {
+        "sentence": "The lungs are free of focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9486
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9161
+      },
+      {
+        "sentence": "Calcified right hilar and infracarinal lymph nodes are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9455
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The lungs are clear. No pleural effusion is seen. The heart is normal. Calcified right hilar and infracarinal lymph XXXX are seen. The skeletal structures are normal.",
+      "",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. The pleural spaces are clear.",
+      "Calcified granulomas. Calcified hilar XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Question large pulmonary arteries. Lung XXXX are hyperexpanded. Prominent substernal air space. Aortic calcifications. Degenerative changes thoracic spine.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion or pneumothorax. There is hyperexpansion of the lungs. Mild degenerative changes are present in the spine.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is surgical clips projected over the left lung apex, as well as, over the right upper quadrant of the abdomen.",
+      "Borderline heart size. Tortuous calcified aorta. No active pulmonary disease. Mild spondylosis.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Stable small right basilar calcified granuloma. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "143_IM-0276-1001.dcm",
+      "517_IM-2130-2002.dcm",
+      "2437_IM-0977-2002.dcm",
+      "1634_IM-0414-2002.dcm",
+      "1646_IM-0423-1001.dcm",
+      "732_IM-2292-1001-0002.dcm",
+      "3810_IM-1920-1001.dcm",
+      "2879_IM-1284-1001.dcm",
+      "400_IM-2050-1001.dcm",
+      "2202_IM-0811-1001.dcm"
+    ],
+    "findings": [
+      "There is hyperexpansion of the lungs",
+      "No active pulmonary disease",
+      "No evidence of pneumothorax",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Cardio mediastinal silhouette is unremarkable",
+      "The lungs are clear bilaterally",
+      "Mild degenerative changes are present in the spine",
+      "The pleural spaces are clear",
+      "Aortic calcifications",
+      "Stable small right basilar calcified granuloma"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9717482924461365,
+      0.9701187610626221,
+      0.9666978716850281,
+      0.9617493152618408,
+      0.9606622457504272,
+      0.9594748616218567,
+      0.9574214816093445,
+      0.9573588967323303,
+      0.9570221304893494,
+      0.9567221999168396
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "reranked_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "key_findings": [
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pleural effusion or pneumothorax is seen",
+      "The lungs are free of focal airspace disease"
+    ],
+    "reranker_scores": [
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102,
+      9.661615371704102
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "thorax",
+      "aortic calcifications",
+      "pleural effusion",
+      "spine",
+      "visualized osseous structures",
+      "pleural spaces",
+      "bilaterally",
+      "mild",
+      "stable small right basilar",
+      "pulmonary vascularity",
+      "no active",
+      "cardio mediastinal silhouette",
+      "focal airspace disease",
+      "heart size"
+    ],
+    "matched_concepts": [
+      "vascular",
+      "Thorax",
+      "anatomical line of pleural cavity",
+      "bilateral",
+      "left basilic vein",
+      "oblique muscle layer of cardia of stomach",
+      "mild",
+      "Pleuritis",
+      "vascular calcification",
+      "active expiration",
+      "chest mass",
+      "airspace",
+      "degenerative brain disorder",
+      "Spinecho",
+      "Osteolyse"
+    ],
+    "related_terms": [
+      "basilic vein",
+      "female thorax",
+      "interstitial lung disease",
+      "ventricular volume",
+      "H vertebra",
+      "sporadic",
+      "basilar view",
+      "focal",
+      "Aortitis",
+      "posterior surface of cardia of stomach"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "Thorax": 1.0,
+      "vascular calcification": 0.6900724172592163,
+      "Pleuritis": 0.7759748697280884,
+      "Spinecho": 0.7487227916717529,
+      "Osteolyse": 0.5629610419273376,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "bilateral": 0.9176393151283264,
+      "mild": 1.0,
+      "left basilic vein": 0.5794001817703247,
+      "vascular": 0.6716591119766235,
+      "active expiration": 0.510798454284668,
+      "oblique muscle layer of cardia of stomach": 0.5066725015640259,
+      "airspace": 0.6171143054962158,
+      "chest mass": 0.6114511489868164
+    }
+  },
+  "run_id": "af889653",
+  "time_taken": 1.81,
+  "agent_times": {
+    "agents_1_2_parallel": 0.26,
+    "agent3": 0.5,
+    "agent4": 0.85
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "summary": "Atelectasis is present in the left lung base, and there is no evidence of pneumothorax or pleural effusion. The lungs otherwise appear clear, with scattered calcified granulomas. No acute bony abnormalities are visible. The cardiomediastinal contours are within normal limits.",
+  "structured_output": {
+    "impression": "Atelectasis is present in the left lung base, and there is no evidence of pneumothorax or pleural effusion. The lungs otherwise appear clear, with scattered calcified granulomas. No acute bony abnormalities are visible. The cardiomediastinal contours are within normal limits.",
+    "key_findings": [
+      "Atelectasis",
+      "Pleural Effusion",
+      "Pneumothorax",
+      "Consolidation",
+      "Lung Opacity",
+      "No Finding"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9059,
+    "entity_overlap_score": 0.9505,
+    "combined_score": 0.9237,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis is present in the left lung base, and there is no evidence of pneumothorax or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8933
+      },
+      {
+        "sentence": "The lungs otherwise appear clear, with scattered calcified granulomas",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.941
+      },
+      {
+        "sentence": "No acute bony abnormalities are visible",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9597
+      },
+      {
+        "sentence": "The cardiomediastinal contours are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9239
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Normal heart size and mediastinal contours. Clear lungs besides scattered calcified granulomas. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "Heart size and mediastinal contours are within normal limits given AP projection. The right lung appears clear. There is minimal patchy atelectasis or early infiltrate in left lung base. No visible pleural effusion or pneumothorax. There is a partially visualized IVC XXXX on the lateral view. There are partially visualized surgical changes the cervical spine compatible with prior fusion procedure.",
+      "",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The tracheostomy tube is in stable position. Right subclavian catheter tip is in the lower SVC. The left upper extremity PICC tip is in the mid SVC. Surgical XXXX overlie the soft tissues of the neck. The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No interval change in the appearance of the XXXX opacities in the bilateral lower lobes. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "Frontal (on two cassettes) and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "Normal cardiomediastinal contours. No pneumothorax, pleural effusions or focal lung consolidation.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show normal size and configuration of the cardiac silhouette. There are scattered nodular opacities, XXXX calcified granulomas. No XXXX focal airspace consolidation or pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "2745_IM-1197-12012.dcm",
+      "3687_IM-1838-2001.dcm",
+      "21_IM-0729-1001-0001.dcm",
+      "2770_IM-1213-1001.dcm",
+      "2894_IM-1296-4001-0001.dcm",
+      "587_IM-2182-2001.dcm",
+      "346_IM-1680-12012.dcm",
+      "1623_IM-0405-4004.dcm",
+      "407_IM-2054-1001.dcm",
+      "2484_IM-1012-1001.dcm"
+    ],
+    "findings": [
+      "No pneumothorax, pleural effusions or focal lung consolidation",
+      "No interval change in the appearance of the XXXX opacities in the bilateral lower lobes",
+      "No pleural effusions or pneumothoraces",
+      "No focal areas of pulmonary consolidation",
+      "The thoracic spine appears intact",
+      "The left upper extremity PICC tip is in the mid SVC",
+      "There are scattered nodular opacities, XXXX calcified granulomas",
+      "There is a partially visualized IVC XXXX on the lateral view",
+      "The cardiomediastinal silhouette is within normal limits for appearance",
+      "Heart size and mediastinal contours are within normal limits given AP projection"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.974807858467102,
+      0.9636869430541992,
+      0.9634251594543457,
+      0.962611198425293,
+      0.9614272117614746,
+      0.9603102803230286,
+      0.9595742225646973,
+      0.9585208892822266,
+      0.9584715366363525,
+      0.9571301937103271
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Normal cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Normal cardiomediastinal contours. No pneumothorax, pleural effusions or focal lung consolidation.",
+      "Normal cardiomediastinal contours. Marrow pneumothorax, focal lung consolidation or pleural effusions.",
+      "Normal and stable cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Clear lungs bilaterally. Normal cardiac contours. No pneumothorax or pleural effusion.",
+      "No pneumothorax or pleural effusion. Normal cardiac contour. Clear lungs bilaterally.",
+      "The lungs are without focal air space opacity. There is no pneumothorax or large pleural effusion. The cardiomediastinal silhouette is normal in size and contour.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax large pleural effusion.",
+      "No pleural effusion no pneumothorax. Normal cardiac contour. No focal consolidation. Lungs clear bilaterally.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The lungs are clear. No focal air space consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "Clear lungs bilaterally. No pneumothorax or large pleural effusion. Normal cardiac contour.",
+      "Normal cardiomediastinal contours. Lungs are clear. No pneumothorax.",
+      "Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.",
+      "Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.",
+      "Normal cardiac contours. Clear lung XXXX bilaterally. No pneumothorax or pleural effusion."
+    ],
+    "reranked_reports": [
+      "Normal cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Normal cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Normal and stable cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.",
+      "Normal cardiomediastinal contours. No pneumothorax, pleural effusions or focal lung consolidation.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality."
+    ],
+    "key_findings": [
+      "No pneumothorax or large pleural effusion",
+      "No pneumothorax, pleural effusions or focal lung consolidation",
+      "No pneumothorax or pleural effusions",
+      "Normal cardiomediastinal contours",
+      "Normal and stable cardiomediastinal contours",
+      "No acute bone abnormality",
+      "No focal lung consolidation",
+      "The lungs are clear without areas of focal consolidation",
+      "The cardiomediastinal silhouette is within normal limits"
+    ],
+    "reranker_scores": [
+      8.914994239807129,
+      8.914994239807129,
+      8.740864753723145,
+      8.423648834228516,
+      7.512722015380859
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "xxxx calcified granulomas",
+      "intact",
+      "no pneumothorax",
+      "opacities",
+      "focal areas",
+      "left upper",
+      "picc",
+      "normal",
+      "mediastinal contours",
+      "stable cardiomediastinal contours",
+      "lungs",
+      "projection",
+      "bilateral",
+      "pneumothoraces",
+      "focal lung consolidation"
+    ],
+    "matched_concepts": [
+      "intact",
+      "Opisthion",
+      "lung imaging observation",
+      "Untere Kleinhirnwurmarterie der PICA",
+      "parietoacanthial projection",
+      "Pneumothorax",
+      "segment of central retinal vein",
+      "normal",
+      "left side",
+      "Segment des anterioren Mediastinums",
+      "focal",
+      "white lung",
+      "Granulomatosis with polyangiitis",
+      "bilateral"
+    ],
+    "related_terms": [
+      "Lymphomatoide Granulomatose",
+      "contralateral",
+      "typical",
+      "abnormal",
+      "medial vein of lateral ventricle",
+      "C7/T1",
+      "decubitus bilateral position",
+      "Operkulum",
+      "fractured",
+      "Mediastinaldrainage"
+    ],
+    "similarity_scores": {
+      "Granulomatosis with polyangiitis": 0.6138473749160767,
+      "intact": 1.0000001192092896,
+      "Pneumothorax": 0.899139404296875,
+      "Opisthion": 0.6137495040893555,
+      "focal": 0.7657748460769653,
+      "left side": 0.7924095392227173,
+      "Untere Kleinhirnwurmarterie der PICA": 0.442651629447937,
+      "normal": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "segment of central retinal vein": 0.5637789964675903,
+      "white lung": 0.7236806154251099,
+      "parietoacanthial projection": 0.7611516714096069,
+      "bilateral": 1.0,
+      "lung imaging observation": 0.6117302179336548
+    }
+  },
+  "run_id": "f5587d8b",
+  "time_taken": 9.78,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.42,
+    "agent4": 8.92
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

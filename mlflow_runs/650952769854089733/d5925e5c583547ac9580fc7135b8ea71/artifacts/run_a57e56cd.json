@@ -1,0 +1,232 @@
+{
+  "summary": "No pneumothorax or pleural effusion is seen. The lungs are free of focal airspace disease. A 9 mm nodule is present in the left lung base, but its calcification status is not definitively confirmed. Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph nodes are noted.",
+  "structured_output": {
+    "impression": "No pneumothorax or pleural effusion is seen. The lungs are free of focal airspace disease. A 9 mm nodule is present in the left lung base, but its calcification status is not definitively confirmed. Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph nodes are noted.",
+    "key_findings": [
+      "No pneumothorax or pleural effusion",
+      "Lungs are free of focal airspace disease",
+      "9 mm nodule in left lung base",
+      "Calcified right upper lobe pulmonary granuloma",
+      "Calcified right hilar lymph nodes"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5311,
+    "entity_overlap_score": 0.9484,
+    "combined_score": 0.698,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or pleural effusion is seen",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7774
+      },
+      {
+        "sentence": "The lungs are free of focal airspace disease",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6433
+      },
+      {
+        "sentence": "A 9 mm nodule is present in the left lung base, but its calcification status is not definitively confirmed",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5026
+      },
+      {
+        "sentence": "Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph nodes are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6727
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax or pleural effusion. No suspicious focal air space opacity.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Heart size and pulmonary vasculature appear within normal limits. XXXX XXXX are intact.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "There are are streaky retrocardiac left lower lobe opacities, in the correct clinical setting this could represent a pneumonia. There is no pneumothorax or pleural effusion. The cardiac silhouette is within normal limits.",
+      "There is a XXXX 7 XXXX nodular density at the left lung base. Lungs are otherwise clear. The CT scan without IV contrast could be performed for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The lungs are clear. There are calcified granulomas. Heart size is normal. No pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hypoinflated but clear.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact."
+    ],
+    "retrieved_image_ids": [
+      "3240_IM-1534-1001.dcm",
+      "317_IM-1493-1001.dcm",
+      "1153_IM-0104-1001.dcm",
+      "676_IM-2248-1001.dcm",
+      "332_IM-1588-1001.dcm",
+      "397_IM-2030-1001.dcm",
+      "1266_IM-0179-1001.dcm",
+      "3112_IM-1461-1001.dcm",
+      "1568_IM-0371-1001.dcm",
+      "1927_IM-0600-1001.dcm"
+    ],
+    "findings": [
+      "There are calcified granulomas",
+      "No pneumothorax, pleural effusion or airspace consolidation",
+      "No pleural effusions or pneumothoraces",
+      "The lungs are hypoinflated but clear",
+      "The cardiac contours are normal",
+      "Bony structures are intact",
+      "The CT scan without IV contrast could be performed for further evaluation",
+      "The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature",
+      "There is no focal consolidation",
+      "Normal mediastinal silhouette"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9790863394737244,
+      0.9766184091567993,
+      0.9743133783340454,
+      0.9722616672515869,
+      0.9722504615783691,
+      0.9716540575027466,
+      0.971480131149292,
+      0.9713349938392639,
+      0.9706414937973022,
+      0.9706149697303772
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified lymph XXXX are present.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable. There is evidence of granulomatous disease.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma is identified.",
+      "Normal heart size and mediastinal contours. Stable calcification in the left upper lobe, XXXX representing a granuloma. No focal airspace opacities. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. The lungs are free of any focal airspace disease. In the left lung base, there is a 9 mm nodule that not definitively calcified. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Vascular calcification is noted. No adenopathy is seen.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph XXXX. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. No cavitary lesions. XXXX are grossly unremarkable.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Calcific granulomas are present in the right upper lobe. The XXXX are unremarkable.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Calcific granulomas are present in the right upper lobe. The XXXX are unremarkable.",
+      "The mediastinal and hilar lymph XXXX are less prominent than previously. Heart size remains normal. Lungs are clear.",
+      "Cardiomediastinal silhouette is within normal limits in overall size and appearance. Central vascular markings are symmetric and within normal limits. The lungs are normally inflated with no focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality.",
+      "The heart is normal in size and contour. Scattered calcifications are noted, compatible with prior granulomatous disease. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No non-calcified nodules are identified.",
+      "Coronary artery stents visualized. The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality.",
+      "Heart size within normal limits. No focal airspace disease. Stable 4 mm lateral left midlung calcified granuloma. No pneumothorax or pleural effusion.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax. Small rounded bilateral axillary densities not seen on the previous exam most suggestive of artifacts, healed right lateral 10th rib fracture noted.."
+    ],
+    "reranked_reports": [
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph XXXX. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Normal heart size and mediastinal contours. The lungs are free of any focal airspace disease. In the left lung base, there is a 9 mm nodule that not definitively calcified. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified lymph XXXX are present.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Vascular calcification is noted. No adenopathy is seen."
+    ],
+    "key_findings": [
+      "There are no focal air space consolidations",
+      "No adenopathy is seen",
+      "No pleural effusion or pneumothorax is seen",
+      "No pleural effusions or pneumothoraces",
+      "Lungs are clear without focal airspace disease",
+      "Vascular calcification is noted",
+      "The lungs are free of any focal airspace disease",
+      "Sequelae of old granulomatous disease",
+      "The lungs are free of focal airspace disease",
+      "Heart and mediastinum of normal size and contour"
+    ],
+    "reranker_scores": [
+      8.630454063415527,
+      7.099098205566406,
+      7.093020439147949,
+      7.092351913452148,
+      7.053081512451172
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "intact",
+      "mediastinal silhouette",
+      "lungs",
+      "ct scan",
+      "heart",
+      "pneumothoraces",
+      "evaluation",
+      "mediastinum",
+      "focal airspace disease sequelae of old granulomatous disease",
+      "focal air space",
+      "distal pulmonary vasculature",
+      "pleural effusion",
+      "focal consolidation",
+      "airspace consolidation",
+      "vascular calcification"
+    ],
+    "matched_concepts": [
+      "intact",
+      "CT scan mode",
+      "Mediastinum",
+      "Silhouettenzeichen",
+      "Pneumothorax",
+      "vascular calcification",
+      "Pleuritis",
+      "anatomical line of lung",
+      "complete evaluation",
+      "white lung",
+      "air containing",
+      "focal enhancement",
+      "airspace",
+      "Granulomatosis with polyangiitis",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "Mediastinum",
+      "satisfactory",
+      "improved",
+      "focal",
+      "distal metaphysis",
+      "CT scanning direction",
+      "focal bulge",
+      "continuous imaging",
+      "coronary artery calcification",
+      "consolidated"
+    ],
+    "similarity_scores": {
+      "intact": 1.0000001192092896,
+      "Silhouettenzeichen": 0.6053991317749023,
+      "white lung": 0.7236806154251099,
+      "CT scan mode": 0.8669061064720154,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 0.899139404296875,
+      "complete evaluation": 0.8203222751617432,
+      "Mediastinum": 1.0,
+      "Granulomatosis with polyangiitis": 0.5855717062950134,
+      "air containing": 0.6034939885139465,
+      "anatomical line of lung": 0.5736680030822754,
+      "Pleuritis": 0.7759748697280884,
+      "focal enhancement": 0.6507872343063354,
+      "airspace": 0.662738561630249,
+      "vascular calcification": 1.0000001192092896
+    }
+  },
+  "run_id": "a57e56cd",
+  "time_taken": 10.84,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.28,
+    "agent4": 10.29
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

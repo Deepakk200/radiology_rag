@@ -1,0 +1,234 @@
+{
+  "summary": "No focal airspace disease, pneumothorax, or pleural effusion is seen. The lungs are clear of focal airspace disease. A calcified granuloma is identified. The heart size and pulmonary vascularity appear within normal limits.",
+  "structured_output": {
+    "impression": "No focal airspace disease, pneumothorax, or pleural effusion is seen. The lungs are clear of focal airspace disease. A calcified granuloma is identified. The heart size and pulmonary vascularity appear within normal limits.",
+    "plain_english": "The X-ray shows that there are no signs of pneumonia or infection in the lungs. There is no air leak or fluid buildup in the chest. A small, old scar is seen in the lung. The heart and blood vessels in the lungs look normal.",
+    "key_findings": [
+      "No focal airspace disease",
+      "No pneumothorax",
+      "No pleural effusion",
+      "Calcified granuloma",
+      "Normal heart size",
+      "Normal pulmonary vascularity"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9673,
+    "entity_overlap_score": 0.9522,
+    "combined_score": 0.9613,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace disease, pneumothorax, or pleural effusion is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9702
+      },
+      {
+        "sentence": "The lungs are clear of focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.954
+      },
+      {
+        "sentence": "A calcified granuloma is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9409
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9391
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal air is prominent consolidation. No pneumothorax. No large pleural effusion. Minimal degenerative changes of the thoracic spine with a mild wedge XXXX deformity of a midthoracic vertebral body. This is age-indeterminate.",
+      "",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a calcified granuloma within the right middle lobe.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. First rib fracture not well demonstrated on XXXX study..",
+      "The lungs and pleural spaces show no acute abnormality. Stable right lower lobe calcified granulomas. Thin XXXX lingular scar, unchanged. Heart size and pulmonary vascularity within normal limits. Surgical clips are visualized in the right upper quadrant.",
+      "The heart is normal in size. The mediastinum is unremarkable. The chest XXXX is in satisfactory position. There is no pneumothorax. The lungs are clear.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. No acute bony or soft tissue abnormality.",
+      "The lungs are clear. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are normal. There are sclerotic lesions within the XXXX, better visualized on the comparison XXXX scan. There are several bilateral rib fractures with evidence of the callus formation. The appearance is similar to the prior chest radiograph.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. There is no pneumothorax, pleural effusion, or focal air space consolidation. Old right rib fractures."
+    ],
+    "retrieved_image_ids": [
+      "2759_IM-1207-1001.dcm",
+      "1755_IM-0494-1001.dcm",
+      "3213_IM-1518-3001.dcm",
+      "2226_IM-0830-12001.dcm",
+      "2048_IM-0688-1001.dcm",
+      "2269_IM-0858-1001.dcm",
+      "663_IM-2239-1001.dcm",
+      "2578_IM-1078-1001.dcm",
+      "890_IM-2403-1001.dcm",
+      "2203_IM-0812-1001.dcm"
+    ],
+    "findings": [
+      "The appearance is similar to the prior chest radiograph",
+      "Heart size and pulmonary vascularity within normal limits",
+      "The cardiomediastinal silhouette is normal in size and configuration",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "Stable right lower lobe calcified granulomas",
+      "The lungs and pleural spaces show no acute abnormality",
+      "The lungs are otherwise clear",
+      "Surgical clips are visualized in the right upper quadrant",
+      "No focal air is prominent consolidation",
+      "No acute bony or soft tissue abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9613428711891174,
+      0.9608446359634399,
+      0.9590517282485962,
+      0.9585209488868713,
+      0.9583966732025146,
+      0.9583883881568909,
+      0.9583024978637695,
+      0.9576337337493896,
+      0.9576096534729004,
+      0.9571803212165833
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion. XXXX foreign body in the posterior soft tissues appear stable.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No radiodense foreign bodies noted. No acute osseous findings.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. No definite pneumothorax. No displaced fracture. Small rounded radiopaque density within the posterior superficial subcutaneous fat XXXX represents projectile fragment..",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear airspace disease. Negative for pneumothorax, pleural effusion, or pneumoperitoneum. Limited bone evaluation reveals no acute abnormality.",
+      "Normal heart and mediastinum. Clear lungs. Trachea is midline. No pneumothorax. No pleural effusion. Radiopaque foreign body overlying left chest.",
+      "Heart size and cardiomediastinal silhouette are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Osseous structures are grossly intact.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. XXXX closure device demonstrated projecting over the right heart. There are no acute bony findings.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma is identified.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is no definite evidence of acute fracture.",
+      "The heart size is normal. The cardiomediastinal silhouette is stable in appearance. The lungs are clear without focal airspace opacity, pneumothorax, or pleural effusion. The XXXX are normal in appearance.",
+      "The cardiac silhouette, mediastinum, and pulmonary vasculature are within normal limits. Lungs are clear. No pleural fluid or pneumothorax is appreciated.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Osseous structures are grossly intact.",
+      "No pneumothorax, pleural effusion , or focal airspace disease. Heart size within normal limits. Cardiomediastinal silhouette is clear. Bony structures appear intact.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen."
+    ],
+    "reranked_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma is identified.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. XXXX closure device demonstrated projecting over the right heart. There are no acute bony findings.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear airspace disease. Negative for pneumothorax, pleural effusion, or pneumoperitoneum. Limited bone evaluation reveals no acute abnormality.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is no definite evidence of acute fracture."
+    ],
+    "key_findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "XXXX closure device demonstrated projecting over the right heart",
+      "Limited bone evaluation reveals no acute abnormality",
+      "There is no definite evidence of acute fracture",
+      "Calcified granuloma is identified",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion",
+      "Negative for pneumothorax, pleural effusion, or pneumoperitoneum",
+      "There are no acute bony findings",
+      "The lungs are free of focal airspace disease"
+    ],
+    "reranker_scores": [
+      9.190685272216797,
+      9.025213241577148,
+      6.4103546142578125,
+      6.342792510986328,
+      5.897222518920898
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "appearance",
+      "pleural effusion",
+      "device",
+      "acute fracture",
+      "evaluation",
+      "pleural spaces",
+      "stable right lower lobe calcified granulomas",
+      "right upper quadrant no acute",
+      "focal air",
+      "pulmonary vascularity",
+      "bone",
+      "right heart negative",
+      "projecting",
+      "evidence",
+      "focal airspace disease"
+    ],
+    "matched_concepts": [
+      "long bone",
+      "appearance",
+      "MR device",
+      "focal",
+      "egg-on-its-side heart",
+      "anatomical line of pleural cavity",
+      "comminuted fracture",
+      "test",
+      "frontal projection",
+      "Pleuritis",
+      "external granular layer of right occipital lobe",
+      "airspace",
+      "left upper quadrant of abdomen",
+      "vascular",
+      "complete evaluation"
+    ],
+    "related_terms": [
+      "intraarticular fracture",
+      "lower quadrant of abdomen",
+      "right ventricular function",
+      "air containing",
+      "device manipulation",
+      "interstitial lung disease",
+      "lateral projection",
+      "SampleSent",
+      "left side of chest",
+      "satisfactory"
+    ],
+    "similarity_scores": {
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "MR device": 0.7065050601959229,
+      "comminuted fracture": 0.8185681104660034,
+      "complete evaluation": 0.8203222751617432,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "external granular layer of right occipital lobe": 0.6159442663192749,
+      "left upper quadrant of abdomen": 0.7109643816947937,
+      "focal": 0.7413338422775269,
+      "vascular": 0.6716591119766235,
+      "long bone": 0.8140438795089722,
+      "egg-on-its-side heart": 0.5562598705291748,
+      "frontal projection": 0.5811033248901367,
+      "test": 0.5190060138702393,
+      "airspace": 0.6171143054962158
+    }
+  },
+  "run_id": "98c87da9",
+  "time_taken": 12.95,
+  "agent_times": {
+    "agents_1_2_parallel": 0.29,
+    "agent3": 0.59,
+    "agent4": 11.81
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

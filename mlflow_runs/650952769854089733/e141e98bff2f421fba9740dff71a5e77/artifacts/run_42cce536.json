@@ -1,0 +1,222 @@
+{
+  "summary": "The patient has a mildly enlarged heart size, which is consistent with a history of aortic valve replacement. The lungs are clear with no pleural effusions or pneumothoraces. There are degenerative changes in the thoracic spine. A few bandlike opacities are present which are XXXX to represent small areas of scarring or atelectasis.",
+  "structured_output": {
+    "impression": "The patient has a mildly enlarged heart size, which is consistent with a history of aortic valve replacement. The lungs are clear with no pleural effusions or pneumothoraces. There are degenerative changes in the thoracic spine. A few bandlike opacities are present which are XXXX to represent small areas of scarring or atelectasis.",
+    "key_findings": [
+      "Mild cardiomegaly",
+      "Clear lungs",
+      "Degenerative changes in the thoracic spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5114,
+    "entity_overlap_score": 0.9416,
+    "combined_score": 0.6835,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a mildly enlarged heart size, which is consistent with a history of aortic valve replacement",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5267
+      },
+      {
+        "sentence": "The lungs are clear with no pleural effusions or pneumothoraces",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8704
+      },
+      {
+        "sentence": "There are degenerative changes in the thoracic spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8575
+      },
+      {
+        "sentence": "A few bandlike opacities are present which are XXXX to represent small areas of scarring or atelectasis",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7725
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. A few bandlike opacities are present which are XXXX to represent small areas of scarring or atelectasis. There is eventration of the right hemidiaphragm. Calcified granuloma is present in the left lung.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "The heart and mediastinal silhouettes are within normal limits. The lungs are clear without focal airspace opacity, large effusion, or pneumothorax. The XXXX are grossly intact. Interval removal of right PICC. Persistent elevation of the left hemidiaphragm.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. Lateral view reveals degenerative changes of the thoracic spine.",
+      "The heart size and mediastinal contours appear within normal limits. There are low lung volumes with left basilar subsegmental atelectasis. No focal airspace consolidation, effusions or pneumothorax. No acute bony abnormalities.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact."
+    ],
+    "retrieved_image_ids": [
+      "2510_IM-1033-1001.dcm",
+      "3091_IM-1445-1001.dcm",
+      "2110_IM-0741-1001.dcm",
+      "2520_IM-1039-27001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "2283_IM-0870-1001.dcm",
+      "110_IM-0067-1001.dcm",
+      "2740_IM-1195-1001.dcm",
+      "2402_IM-0951-1001.dcm",
+      "3603_IM-1779-1001.dcm"
+    ],
+    "findings": [
+      "There is no pleural effusion or pneumothorax",
+      "The patient is post aortic valve replacement",
+      "The trachea is midline",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "There is eventration of the right hemidiaphragm",
+      "Degenerative changes in the thoracic spine",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "The pulmonary XXXX and mediastinum are within normal limits",
+      "Prior granulomatous disease"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9648734927177429,
+      0.9643630981445312,
+      0.9643148183822632,
+      0.9639071226119995,
+      0.9636696577072144,
+      0.963386058807373,
+      0.9632679224014282,
+      0.9631756544113159,
+      0.963068425655365,
+      0.9626750946044922
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes in the spine.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with normal sized heart. Degenerative changes in the spine.",
+      "The heart size is normal. There is normal cardiomediastinal silhouette. Lungs are clear bilaterally. Thoracic spine shows anterior osteophyte formation.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The lungs are clear. No pleural effusion is seen. The heart and mediastinum are normal. Arthritic changes of the spine are present.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. Degenerative disease of multiple midthoracic vertebral bodies.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation. There is levoscoliosis of the thoracic spine.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Thoracic spondylosis.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Mild spondylosis.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. Arthritic changes are seen throughout the spine and both XXXX.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. There is a mild anterior wedge XXXX deformity of L1, age-indeterminate.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is a mild levoscoliosis of the thoracic spine. There is mild widening of the right acromioclavicular joint which may be postsurgical or posttraumatic in XXXX.",
+      "Heart size is normal. No focal consolidations. There are degenerative changes throughout the midlower thoracic spine. No pneumothorax or pleural effusion.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex."
+    ],
+    "reranked_reports": [
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes in the spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine."
+    ],
+    "key_findings": [
+      "No pleural effusions or pneumothoraces",
+      "Heart size and mediastinal contour are normal",
+      "Pulmonary vascularity is normal",
+      "There are endplate changes within the spine",
+      "Degenerative changes in the thoracic spine",
+      "There are endplate changes in the spine"
+    ],
+    "reranker_scores": [
+      8.342201232910156,
+      8.274699211120605,
+      6.69205904006958,
+      6.69205904006958,
+      6.69205904006958
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "pneumothoraces",
+      "heart size",
+      "pneumothorax",
+      "bony structures",
+      "pulmonary xxxx",
+      "trachea",
+      "pleural effusion",
+      "mediastinal contour",
+      "prior",
+      "intact",
+      "changes",
+      "pleural effusions",
+      "right hemidiaphragm",
+      "mediastinum"
+    ],
+    "matched_concepts": [
+      "Hemidiaphragma",
+      "Pneumothorax",
+      "bony structure of thorax",
+      "Vena trachealis",
+      "Lungenhilus",
+      "intact",
+      "Mediastinaldrainage",
+      "chest mass",
+      "Pleuritis",
+      "Mediastinum",
+      "posterior",
+      "change",
+      "mid-level"
+    ],
+    "related_terms": [
+      "ventricular volume",
+      "Pneumonitis",
+      "left hemiscrotum",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "interstitial lung disease",
+      "Komplikation Pneumothorax",
+      "Mediastinalraum",
+      "before",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "bony structure of thorax": 0.7584715485572815,
+      "Lungenhilus": 0.6238045692443848,
+      "Vena trachealis": 0.817867636680603,
+      "Pleuritis": 0.7654919624328613,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "posterior": 0.5809527039527893,
+      "intact": 1.0000001192092896,
+      "change": 0.8480120897293091,
+      "Hemidiaphragma": 0.8347170352935791,
+      "Mediastinum": 1.0
+    }
+  },
+  "run_id": "42cce536",
+  "time_taken": 9.27,
+  "agent_times": {
+    "agents_1_2_parallel": 0.21,
+    "agent3": 0.58,
+    "agent4": 8.24
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

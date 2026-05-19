@@ -1,0 +1,231 @@
+{
+  "summary": "The presence of increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe suggests emphysematous bullae. A 1.9 cm interruption of the tunneled left central venous catheter is noted at the level of the overlap of the clavicle and first rib. The cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits.",
+  "structured_output": {
+    "impression": "The presence of increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe suggests emphysematous bullae. A 1.9 cm interruption of the tunneled left central venous catheter is noted at the level of the overlap of the clavicle and first rib. The cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits.",
+    "key_findings": [
+      "Increased lucencies in the bilateral apices",
+      "Horizontal oblique scarring in the left upper lobe",
+      "1.9 cm interruption of the tunneled left central venous catheter",
+      "Emphysematous bullae"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6307,
+    "entity_overlap_score": 0.9415,
+    "combined_score": 0.755,
+    "sentence_results": [
+      {
+        "sentence": "The presence of increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe suggests emphysematous bullae",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.639
+      },
+      {
+        "sentence": "9 cm interruption of the tunneled left central venous catheter is noted at the level of the overlap of the clavicle and first rib",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7655
+      },
+      {
+        "sentence": "The cardiac and mediastinal contours are unremarkable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9316
+      },
+      {
+        "sentence": "Pulmonary vascularity is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8443
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. There are increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe. This could suggest emphysematous bullae. XXXX are grossly unremarkable.",
+      "There is 1.9 cm interruption of the tunneled left central venous catheter, at the level of the overlap of the clavicle and first rib. Catheter tip may be within the proximal SVC or azygos vein. Normal heart size. XXXX left perihilar and midlung densities. No pneumothorax or large pleural effusion.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "",
+      "The heart is top normal in size. The mediastinum is stable. There is a small retrocardiac density which may be secondary to small hiatal hernia. Left IJ catheter tip at cavoatrial junction. No pneumothorax is seen. The lungs are clear.",
+      "The left hilum is retracted superiorly. In the collapsed left upper lobe are stranding and pneumatoceles. Additionally, pleural thickening is present in the left apex. No infiltrates are present in the left lower lobe or in the right lung. Heart size is normal. These findings are similar to the previous outside examination.",
+      "The cardiac and mediastinal contours are within normal limits. There are calcifications of the aortic XXXX. The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms. There is haziness in the right lung apex. There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view. This may represent a vessel on end. There is no consolidation, pneumothorax, or effusion. There are mild degenerative changes of the spine.",
+      "Heart size is within normal limits. 8mm calcified granuloma in the right base. No focal airspace consolidations. No pneumothorax or effusion.",
+      "",
+      "The heart is borderline in size. The mediastinum is stable with changes of XXXX sternotomy and bypass graft. Aorta is atherosclerotic. There are postsurgical changes of the left hemithorax with mild left-sided volume loss as evidenced by diaphragm elevation. Left post thoracotomy rib changes are noted. The right lung is clear. There is no pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "1417_IM-0266-1001.dcm",
+      "2112_IM-0742-1001.dcm",
+      "3953_IM-2021-1001.dcm",
+      "1446_IM-0288-1001.dcm",
+      "3462_IM-1683-1001.dcm",
+      "1160_IM-0107-1001.dcm",
+      "1436_IM-0280-1001.dcm",
+      "1849_IM-0550-1001.dcm",
+      "1661_IM-0437-1001.dcm",
+      "2390_IM-0944-1001.dcm"
+    ],
+    "findings": [
+      "7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view",
+      "The heart is top normal in size",
+      "No pneumothorax or large pleural effusion",
+      "Left post thoracotomy rib changes are noted",
+      "The mediastinum is stable",
+      "This could suggest emphysematous bullae",
+      "The cardiac and mediastinal contours are within normal limits",
+      "There are mild degenerative changes of the spine",
+      "The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms",
+      "The heart is borderline in size"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9525821208953857,
+      0.9333966374397278,
+      0.9317967891693115,
+      0.9308937788009644,
+      0.9297180771827698,
+      0.9294164180755615,
+      0.929366409778595,
+      0.9290283918380737,
+      0.9284726977348328,
+      0.9251645803451538
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "No change in the appearance of the left upper lobectomy. Left parahilar scar is unchanged. No XXXX infiltrates or masses in the lungs. Heart size remains normal.",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study. There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study. There is no evidence of XXXX, focal airspace disease. There is no pneumothorax or pleural effusion. Heart size is normal.",
+      "There is stable cavity in the right apex, XXXX related to prior tuberculosis infection. There is increased opacity in the left upper lobe, peripherally. There is pulmonary hyperexpansion. There is no large effusion or pneumothorax.",
+      "The heart is normal in size. The mediastinal contours are stable. Aortic calcifications are noted. There are small calcified lymph XXXX. Emphysema and chronic changes are identified. There is XXXX opacity in the left perihilar upper lobe. There is questionable XXXX extension to the pleural surface. This may represent acute infiltrate or developing density. There is no pleural effusion or pneumothorax.",
+      "Severe emphysematous disease is again noted. Multifocal areas of scarring are unchanged in appearance. No pneumothorax. Heart size is normal.",
+      "Cardiac silhouette and mediastinal contours are within this. There is no opacity. There is no pneumothorax. No large pleural effusion. Hyperlucent right apex with hyperinflation consistent with emphysematous changes.",
+      "Both lungs remain hyperexpanded. No XXXX focal infiltrates. A small pleural or collection is XXXX present in the right apex. However, it has decreased considerably since the previous examination. Heart size remains normal.",
+      "There is an irregular opacity projecting over the left apex. Additionally there is a more inferior left upper lobe opacity measuring approximately 6 mm in diameter. No pneumothorax. No pleural effusions. Heart size is normal limits. Degenerative changes thoracic spine.",
+      "There is stable left costophrenic XXXX blunting. The patient has undergone prior left lobectomy. There are chronic appearing right basilar interstitial markings. Heart size normal. No visualized pneumothorax. There is stable appearing left upper and right upper lobe bullous disease.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable splenic artery embolism coils.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate left upper lobe airspace disease most XXXX pneumonia. There is no effusion or pneumothorax.",
+      "No pneumothorax, pleural effusion, or focal airspace disease. Heart size normal. Stable cardiomediastinal silhouette. Nodular opacities consistent with chronic granulomatous disease. Bony structures intact.",
+      "Heart size and mediastinal contours are stable. Atherosclerotic calcifications of the aorta. Moderate severe hyperexpansion of the lungs and decreased peripheral vascular markings, consistent with emphysema. Stable biapical pleural-parenchymal scarring. Scattered granulomas. No abnormal airspace consolidation. No pneumothorax or pleural effusion.",
+      "There is a XXXX airspace opacity in the left upper lung. Heart size within normal limits. Mild calcification of the aortic XXXX. No pneumothorax or pleural effusions.",
+      "There is a rounded dense opacity in the lateral left midlung zone probably the left upper lobe most suggestive of a rounded pneumonia. There is no pleural effusion. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. There are increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe. This could suggest emphysematous bullae. XXXX are grossly unremarkable.",
+      "Lungs are hyperexpanded. Bullae are present in the upper lobes. No focal infiltrates or masses in the lungs. Heart size normal.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded. No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated.",
+      "Lungs remain hyperexpanded. No change in the right middle lobe opacification. No XXXX infiltrates or masses. Pulmonary arteries are prominent centrally.",
+      "There are XXXX left upper lobe opacities. Lungs otherwise appear clear. No pleural effusion or pneumothorax. Heart size is as is within normal limits."
+    ],
+    "reranked_reports": [
+      "No change in the appearance of the left upper lobectomy. Left parahilar scar is unchanged. No XXXX infiltrates or masses in the lungs. Heart size remains normal.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. There are increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe. This could suggest emphysematous bullae. XXXX are grossly unremarkable.",
+      "There is stable cavity in the right apex, XXXX related to prior tuberculosis infection. There is increased opacity in the left upper lobe, peripherally. There is pulmonary hyperexpansion. There is no large effusion or pneumothorax.",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study. There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study. There is no evidence of XXXX, focal airspace disease. There is no pneumothorax or pleural effusion. Heart size is normal.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded. No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated."
+    ],
+    "key_findings": [
+      "There is pulmonary hyperexpansion",
+      "Possibility of tuberculosis should be excluded",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study",
+      "Heart size remains normal",
+      "There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study",
+      "This could suggest emphysematous bullae",
+      "The heart is normal in size",
+      "Left parahilar scar is unchanged",
+      "There is no large effusion or pneumothorax",
+      "There is XXXX patchy opacity in the left upper lobe"
+    ],
+    "reranker_scores": [
+      3.725196361541748,
+      2.571988105773926,
+      1.9724317789077759,
+      1.4469776153564453,
+      1.417323350906372
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "left post thoracotomy",
+      "rib changes",
+      "borderline",
+      "xxxx",
+      "spine left parahilar scar",
+      "pneumothorax",
+      "heart size",
+      "nodular density",
+      "tuberculosis",
+      "hyperinflated",
+      "emphysematous bullae",
+      "cardiac",
+      "effusion",
+      "flattening",
+      "mediastinal contours"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "Flatter-",
+      "bullous emphysema",
+      "posterior rib",
+      "left sural nerve",
+      "material extrusion",
+      "nodular",
+      "cardiac radiology",
+      "Segment des anterioren Mediastinums",
+      "hyperinflated",
+      "Xanthom",
+      "B line",
+      "chest mass",
+      "left thoracodorsal nerve",
+      "tuberculous arthritis"
+    ],
+    "related_terms": [
+      "Tuberkulose",
+      "excision",
+      "edge sign",
+      "Bulla ethmoidalis",
+      "nodular pattern",
+      "surgical scar",
+      "XR-RF",
+      "hypoinflated",
+      "Xenetix",
+      "set of rib regions"
+    ],
+    "similarity_scores": {
+      "left thoracodorsal nerve": 0.7378963232040405,
+      "posterior rib": 0.7035223245620728,
+      "B line": 0.5428849458694458,
+      "Xanthom": 0.47614017128944397,
+      "left sural nerve": 0.5875135660171509,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "nodular": 0.7281273603439331,
+      "tuberculous arthritis": 0.6045024991035461,
+      "hyperinflated": 1.0,
+      "bullous emphysema": 0.7138141393661499,
+      "cardiac radiology": 0.7298696041107178,
+      "material extrusion": 0.5952214002609253,
+      "Flatter-": 0.7684024572372437,
+      "Segment des anterioren Mediastinums": 0.5980044603347778
+    }
+  },
+  "run_id": "57460560",
+  "time_taken": 9.1,
+  "agent_times": {
+    "agents_1_2_parallel": 1.27,
+    "agent3": 0.38,
+    "agent4": 7.02
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

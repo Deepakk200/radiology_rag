@@ -1,0 +1,224 @@
+{
+  "summary": "No acute osseous abnormalities are identified. A small calcified granuloma is present adjacent to the right diaphragm. Pleural effusion is possible. Thoracic spondylosis with partial fusion of two vertebral bodies near the thoracolumbar junction is confirmed.",
+  "structured_output": {
+    "impression": "No acute osseous abnormalities are identified. A small calcified granuloma is present adjacent to the right diaphragm. Pleural effusion is possible. Thoracic spondylosis with partial fusion of two vertebral bodies near the thoracolumbar junction is confirmed.",
+    "plain_english": "The X-ray shows that there are no signs of a recent injury or bone disease. There is a small, harmless calcified growth near the right diaphragm. It's possible that there is some fluid in the space between the lungs and the chest wall, but we can't be sure without further testing. We also see some wear and tear on the spine, which is a normal part of aging.",
+    "key_findings": [
+      "No acute osseous abnormalities",
+      "Small calcified granuloma adjacent to the right diaphragm",
+      "Possible pleural effusion",
+      "Thoracic spondylosis with partial fusion of two vertebral bodies near the thoracolumbar junction"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.749,
+    "entity_overlap_score": 0.941,
+    "combined_score": 0.8258,
+    "sentence_results": [
+      {
+        "sentence": "No acute osseous abnormalities are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5957
+      },
+      {
+        "sentence": "A small calcified granuloma is present adjacent to the right diaphragm",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8284
+      },
+      {
+        "sentence": "Pleural effusion is possible",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6148
+      },
+      {
+        "sentence": "Thoracic spondylosis with partial fusion of two vertebral bodies near the thoracolumbar junction is confirmed",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5221
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No acute osseous abnormalities. Left midlung, and basilar streaky opacity. There is elevation of the left hemidiaphragm. No pneumothorax. Small calcified 8 cm granuloma adjacent to the right diaphragm within the right chest. Cardiomediastinal silhouette is within normal limits.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Fracture deformity proximal right humerus. Hyperinflation lungs. No pulmonary consolidation. XXXX opacity left base compatible XXXX atelectasis or XXXX scarring. The cardiomediastinal silhouette appears unremarkable. Mild atherosclerotic calcification aorta. Prior chest surgery. Costophrenic XXXX clear. Visualized spine vertebrae appear normal in XXXX and alignment.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. There is eventration of the right hemidiaphragm. Degenerative changes are present in the spine.",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Trachea is midline.",
+      "",
+      "Cardiomediastinal silhouette is within normal limits in size and appearance. Pulmonary vascularity is unremarkable. There are prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, seen only on the frontal XXXX, XXXX atelectasis. Negative for focal airspace disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX are grossly intact.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "retrieved_image_ids": [
+      "3988_IM-2041-1001.dcm",
+      "3389_IM-1634-1001.dcm",
+      "1929_IM-0600-1001.dcm",
+      "857_IM-2378-1001.dcm",
+      "1672_IM-0443-4001.dcm",
+      "464_IM-2092-12012.dcm",
+      "3461_IM-1682-1001.dcm",
+      "1395_IM-0251-1001.dcm",
+      "776_IM-2319-1001.dcm",
+      "1590_IM-0383-4001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "There is elevation of the left hemidiaphragm",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "There is eventration of the right hemidiaphragm",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "No acute osseous abnormalities",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Cardio mediastinal silhouette is unremarkable",
+      "Costophrenic XXXX clear",
+      "Pulmonary vascularity is unremarkable"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.974187433719635,
+      0.9705716371536255,
+      0.969795823097229,
+      0.9692187905311584,
+      0.9683787226676941,
+      0.9673662781715393,
+      0.9671342372894287,
+      0.9670593738555908,
+      0.9669310450553894,
+      0.9668947458267212
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Prior cholecystectomy",
+      "The cardiac contours are normal. Prominent pulmonary arteries. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. XXXX scarring left base. The lungs are clear. Thoracic spondylosis.",
+      "The lungs are clear. There is no pleural effusion. The heart is normal. There are atherosclerotic changes of the aorta. Senescent changes of the spine are seen.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction."
+    ],
+    "reranked_reports": [
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction.",
+      "The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis."
+    ],
+    "key_findings": [
+      "The cardiac contours are normal",
+      "Partial fusion of 2 vertebral bodies near the thoracolumbar junction",
+      "Prior granulomatous disease",
+      "Lower cervical degenerative arthritis"
+    ],
+    "reranker_scores": [
+      7.049593925476074,
+      6.998855113983154,
+      6.983639717102051,
+      6.921970844268799,
+      6.921970844268799
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "thorax",
+      "right hemidiaphragm heart size",
+      "pleural effusion",
+      "heart",
+      "granulomatous disease",
+      "cardio mediastinal",
+      "visualized osseous structures",
+      "left hemidiaphragm",
+      "thoracolumbar junction",
+      "no acute osseous abnormalities",
+      "pulmonary vascularity",
+      "vertebral bodies",
+      "near",
+      "cardiac contours",
+      "costophrenic clear"
+    ],
+    "matched_concepts": [
+      "vascular",
+      "Thorax",
+      "Osteitis",
+      "Mediastinaldrainage",
+      "medial vein of lateral ventricle",
+      "L2 vertebral body",
+      "Pleuritis",
+      "wall of heart",
+      "clear",
+      "Hemidiaphragma",
+      "Granulomatosis with polyangiitis",
+      "thoracolumbar junction",
+      "Osteolyse",
+      "central"
+    ],
+    "related_terms": [
+      "left hemiscrotum",
+      "Osteoblastom",
+      "Vena cardiaca media",
+      "adjacent",
+      "female thorax",
+      "Mediastinalemphysem",
+      "interstitial lung disease",
+      "L3 vertebral body",
+      "L5 vertebral body",
+      "pulmonary nodule"
+    ],
+    "similarity_scores": {
+      "Thorax": 1.0,
+      "Hemidiaphragma": 0.8347761034965515,
+      "Pleuritis": 0.7759748697280884,
+      "wall of heart": 0.6370670795440674,
+      "Granulomatosis with polyangiitis": 0.8170756101608276,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "Osteolyse": 0.5629610419273376,
+      "thoracolumbar junction": 1.0,
+      "Osteitis": 0.6184715628623962,
+      "vascular": 0.6716591119766235,
+      "L2 vertebral body": 0.8340246677398682,
+      "central": 0.5607866048812866,
+      "medial vein of lateral ventricle": 0.5933061838150024,
+      "clear": 0.5472995638847351
+    }
+  },
+  "run_id": "8bca5a9a",
+  "time_taken": 12.65,
+  "agent_times": {
+    "agents_1_2_parallel": 0.32,
+    "agent3": 0.56,
+    "agent4": 11.5
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

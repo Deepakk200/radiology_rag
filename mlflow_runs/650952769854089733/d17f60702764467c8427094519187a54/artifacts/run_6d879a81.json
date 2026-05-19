@@ -1,0 +1,231 @@
+{
+  "summary": "Mildly hyperinflated lungs with flattening of the diaphragms and expansion of the retrosternal clear space. No focal airspace consolidation, pleural effusion, or pneumothorax. Minimal scarring or atelectasis in the right midlung. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma.",
+  "structured_output": {
+    "impression": "Mildly hyperinflated lungs with flattening of the diaphragms and expansion of the retrosternal clear space. No focal airspace consolidation, pleural effusion, or pneumothorax. Minimal scarring or atelectasis in the right midlung. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma.",
+    "key_findings": [
+      "Mildly hyperinflated lungs",
+      "Flattening of the diaphragms",
+      "Expansion of the retrosternal clear space",
+      "Minimal scarring or atelectasis in the right midlung"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5854,
+    "entity_overlap_score": 0.9523,
+    "combined_score": 0.7322,
+    "sentence_results": [
+      {
+        "sentence": "Mildly hyperinflated lungs with flattening of the diaphragms and expansion of the retrosternal clear space",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5822
+      },
+      {
+        "sentence": "No focal airspace consolidation, pleural effusion, or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6852
+      },
+      {
+        "sentence": "Minimal scarring or atelectasis in the right midlung",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6051
+      },
+      {
+        "sentence": "There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5756
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "Normal cardiac size. Normal pulmonary vasculature. No airspace disease. Negative for pneumothorax. Negative for acute osseous deformity. The thoracic spine has a normal appearance.",
+      "The cardiac and mediastinal contours are within normal limits. The lungs are well-inflated and clear. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma. There is no pneumothorax or effusion. Bony structures of the thorax are intact with minimal early degenerative change.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. Lungs are hyperexpanded without focal airspace consolidation, pleural effusion, or pneumothorax.. Degenerative endplate changes of the spine..",
+      "The lungs are mildly hyperexpanded. There is no focal airspace consolidation to suggest pneumonia. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. Mild hyperinflation is noted. There are granulomatous sequela. No acute infiltrate or significant pleural effusion are noted. The costophrenic XXXX are excluded.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. Mild spine curvature again noted."
+    ],
+    "retrieved_image_ids": [
+      "1364_IM-0237-1001.dcm",
+      "937_IM-2433-1001.dcm",
+      "48_IM-2103-1001.dcm",
+      "3481_IM-1692-1001.dcm",
+      "712_IM-2274-0001-0003.dcm",
+      "219_IM-0799-1001.dcm",
+      "251_IM-1032-3001.dcm",
+      "1932_IM-0603-2001.dcm",
+      "1263_IM-0179-1001.dcm",
+      "302_IM-1394-1001.dcm"
+    ],
+    "findings": [
+      "Bony structures of the thorax are intact with minimal early degenerative change",
+      "Degenerative endplate changes of the spine",
+      "No acute infiltrate or significant pleural effusion are noted",
+      "The lungs are well-inflated and clear",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "Mild hyperinflation is noted",
+      "There are granulomatous sequela",
+      "Normal pulmonary vasculature",
+      "No focal alveolar consolidation, no definite pleural effusion seen"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9454340934753418,
+      0.939926266670227,
+      0.9395854473114014,
+      0.9377100467681885,
+      0.9367790818214417,
+      0.9364836812019348,
+      0.9364734888076782,
+      0.936341404914856,
+      0.9357450604438782,
+      0.9355136752128601
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Mildly hyperinflated lungs with flattened posterior diaphragm. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. Heart size within normal limits. No pneumothorax.",
+      "Heart size within normal limits. Mild hyperinflation of the lungs. Mild pectus excavatum deformity. Stable left mid lung calcified granuloma. No focal airspace disease. No pneumothorax or effusions.",
+      "Overall hyperexpanded lungs with flattening of the diaphragms consistent with obstructive lung disease. Lungs are clear without focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The cardiomediastinal silhouette is normal. Lungs are hyperexpanded but clear without evidence of effusion or infiltrate. There is a small right lower lobe calcified granuloma that is unchanged from prior examinations. No acute bony abnormality. No pneumothorax or pneumomediastinum.",
+      "Lungs are hyperinflated with flattening of the diaphragms and increased AP chest diameter, compatible with emphysema. There is no evidence of focal infiltrate, pneumothorax, pleural effusion, or identified mass lesion. There is normal cardiomediastinal contours.",
+      "Lungs are hyperinflated but clear. No focal infiltrate or effusion. Heart and mediastinal contours within normal limits. Calcified mediastinal XXXX identified.",
+      "Lungs are hyperinflated but clear. No focal infiltrate or effusion. Heart and mediastinal contours within normal limits. Calcified mediastinal XXXX identified.",
+      "Lungs are hyperexpanded. There is no focal airspace consolidation. No suspicious pulmonary mass or nodule is seen. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. No focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The lungs are mildly hyperexpanded. There is no focal airspace consolidation to suggest pneumonia. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "The lungs are mildly hyperexpanded. There is no focal airspace consolidation to suggest pneumonia. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated with flattening of the diaphragms and expansion of the retrosternal clear space. Compared with prior exam, there has been interval resolution of previously demonstrated bibasilar infiltrates. There is minimal XXXX scarring or atelectasis in the right midlung. There is no XXXX focal airspace disease. There is no pneumothorax or pleural effusion. There are no acute bony findings.",
+      "Hyperexpanded lungs suggesting obstructive lung disease. Sequelae of old granulomatous disease. No focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "There is hyperexpansion with mild flattening of diaphragm. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal. Contrast retained within the renal collecting XXXX.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated, without evidence of focal airspace disease, pneumothorax, or pleural effusion. Incidental note is XXXX of an azygos fissure. There are no acute bony findings.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated. There is biapical scarring. No acute infiltrate or pleural effusion seen.",
+      "The lungs appear hyperexpanded suggesting emphysema. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. Calcified granuloma is identified. No pneumothorax or pleural effusion is seen.",
+      "The lungs and pleural spaces show no acute abnormality. Nodular densities projecting over the posterior 9th ribs bilaterally are consistent with nipple shadows. Lungs are hyperexpanded. Heart size and pulmonary vascularity within normal limits.",
+      "Normal heart size and mediastinal contours. The lungs are hyperinflated but clear. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "There is hyperexpansion. The heart size is normal. There is no pleural effusion or pneumothorax. Two circular densities overlying the right ribs which were not present in the XXXX CT. No focal infiltrates"
+    ],
+    "reranked_reports": [
+      "Mildly hyperinflated lungs with flattened posterior diaphragm. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. Heart size within normal limits. No pneumothorax.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated with flattening of the diaphragms and expansion of the retrosternal clear space. Compared with prior exam, there has been interval resolution of previously demonstrated bibasilar infiltrates. There is minimal XXXX scarring or atelectasis in the right midlung. There is no XXXX focal airspace disease. There is no pneumothorax or pleural effusion. There are no acute bony findings.",
+      "The lungs are mildly hyperexpanded. There is no focal airspace consolidation to suggest pneumonia. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "The lungs are mildly hyperexpanded. There is no focal airspace consolidation to suggest pneumonia. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. No focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine."
+    ],
+    "key_findings": [
+      "Mildly hyperinflated lungs with flattened posterior diaphragm",
+      "Heart size within normal limits",
+      "Degenerative changes in the thoracic spine",
+      "The lungs are mildly hyperinflated with flattening of the diaphragms and expansion of the retrosternal clear space",
+      "The lungs are mildly hyperexpanded",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+      "There is no focal airspace consolidation to suggest pneumonia",
+      "No pleural effusions or pneumothoraces",
+      "There is no XXXX focal airspace disease",
+      "No focal consolidation"
+    ],
+    "reranker_scores": [
+      8.059200286865234,
+      5.141979217529297,
+      3.9202663898468018,
+      3.9202663898468018,
+      3.318019151687622
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mild hyperinflation",
+      "focal airspace",
+      "well-inflated",
+      "thorax",
+      "pneumothoraces",
+      "no definite",
+      "bony structures",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "mildly",
+      "pulmonary vasculature",
+      "diaphragms",
+      "intact",
+      "changes"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "definite",
+      "Pneumothorax",
+      "mild",
+      "bony structure of thorax",
+      "Pleuritis",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "intact",
+      "anatomical line of lung",
+      "hyperinflated",
+      "sub-diaphragm region",
+      "Thorax",
+      "change",
+      "deflated"
+    ],
+    "related_terms": [
+      "Pneumonitis",
+      "Pleuraraum",
+      "insignificant",
+      "female thorax",
+      "overinflated",
+      "Komplikation Pneumothorax",
+      "incomplete",
+      "hypoinflated",
+      "posterior surface of cardia of stomach",
+      "medium"
+    ],
+    "similarity_scores": {
+      "hyperinflated": 0.8728473782539368,
+      "airspace": 0.7190420627593994,
+      "deflated": 0.5695815086364746,
+      "Thorax": 1.0,
+      "Pneumothorax": 0.899139404296875,
+      "definite": 0.8574750423431396,
+      "bony structure of thorax": 0.7584715485572815,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "mild": 0.6894307136535645,
+      "anatomical line of lung": 0.5925896167755127,
+      "sub-diaphragm region": 0.7700855731964111,
+      "intact": 1.0000001192092896,
+      "change": 0.8480120897293091
+    }
+  },
+  "run_id": "6d879a81",
+  "time_taken": 9.55,
+  "agent_times": {
+    "agents_1_2_parallel": 0.62,
+    "agent3": 2.06,
+    "agent4": 6.36
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

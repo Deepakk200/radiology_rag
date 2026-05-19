@@ -1,0 +1,232 @@
+{
+  "summary": "Atelectasis is present at the left lung base. No focal areas of consolidation or pneumothorax are identified. The heart size is within normal limits. No pleural effusions are noted.",
+  "structured_output": {
+    "impression": "Atelectasis is present at the left lung base. No focal areas of consolidation or pneumothorax are identified. The heart size is within normal limits. No pleural effusions are noted.",
+    "key_findings": [
+      "Atelectasis at the left lung base",
+      "No focal areas of consolidation",
+      "No pneumothorax",
+      "Heart size within normal limits",
+      "No pleural effusions"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9031,
+    "entity_overlap_score": 0.927,
+    "combined_score": 0.9127,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis is present at the left lung base",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9728
+      },
+      {
+        "sentence": "No focal areas of consolidation or pneumothorax are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9708
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.985
+      },
+      {
+        "sentence": "No pleural effusions are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9734
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Prominent interstitial markings. There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "There is a XXXX 7 XXXX nodular density at the left lung base. Lungs are otherwise clear. The CT scan without IV contrast could be performed for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The heart is normal in size. Stable appearance of coronary stent. XXXX sternotomy changes are present. No focal consolidation, pneumothorax or pleural effusion. Mild degenerative changes of the thoracic spine.",
+      "Minimally increased XXXX airspace opacities bilaterally, most prominent in the lung bases. Heart size is within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "Normal heart size and mediastinal contour. Right lung base airspace disease on frontal XXXX. XXXX opacities in the left lung base consistent with atelectasis. No pneumothorax. No pleural effusion. Mild wedge XXXX deformity of T12.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. The skeletal structures and soft tissues have a normal appearance.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities."
+    ],
+    "retrieved_image_ids": [
+      "3418_IM-1653-1001.dcm",
+      "397_IM-2030-1001.dcm",
+      "1465_IM-0302-1001.dcm",
+      "1187_IM-0126-1001.dcm",
+      "2246_IM-0843-1001.dcm",
+      "2212_IM-0819-1001.dcm",
+      "3389_IM-1634-1001.dcm",
+      "106_IM-0042-1001.dcm",
+      "3422_IM-1656-1001.dcm",
+      "428_IM-2070-1001.dcm"
+    ],
+    "findings": [
+      "No suspicious pulmonary opacities",
+      "There is no evidence of tuberculous disease",
+      "The trachea is midline",
+      "Heart size and mediastinal contour are normal",
+      "No pleural effusions or pneumothoraces",
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses",
+      "Right lung base airspace disease on frontal XXXX",
+      "Visualized bony structures reveal no acute abnormalities",
+      "The CT scan without IV contrast could be performed for further evaluation",
+      "The heart and mediastinum are normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9719385504722595,
+      0.9665910005569458,
+      0.9637987017631531,
+      0.9637395143508911,
+      0.9627580642700195,
+      0.9626742005348206,
+      0.9623714685440063,
+      0.9613680243492126,
+      0.9610320925712585,
+      0.9607706665992737
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Prominent interstitial markings. There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated with flattening of the hemidiaphragms. Coarsened interstitial testes appear chronic and compatible with emphysema. There is minimal XXXX scarring or atelectasis in the left lung base. The lungs are otherwise clear of focal infiltrate, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "There are a few small nodular opacities in the left lung, XXXX seen on the frontal view overlying the left 6th posterior rib. Lungs otherwise appear clear. No focal airspace consolidation. No overt pulmonary edema. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. Calcified mediastinal and hilar lymph XXXX are consistent with prior granulomatous disease. There are mild degenerative changes of the spine.",
+      "The heart is normal in size. The mediastinal contours are within normal limits. Aorta is mildly tortuous and demonstrates atherosclerotic calcifications. The lungs are mildly hypoinflated with increased peripheral lung markings noted predominantly in the right upper and lower lung. There is no acute infiltrate or significant pleural effusion. Mild eventration of left hemidiaphragm is noted.",
+      "There is a XXXX 7 XXXX nodular density at the left lung base. Lungs are otherwise clear. The CT scan without IV contrast could be performed for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "Sequelae of old granulomatous disease. Vague patchy opacity in the right midlung which may represent early pneumonia. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The heart is normal in size. The mediastinum is stable. The aorta is atherosclerotic. There are emphysematous changes with increased interstitial markings, particularly in the periphery and lung bases. The lungs are clear of focal infiltrates. There is no pleural effusion.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. degenerative changes within the spine. There are expansile changes within the right clavicle which were seen on the previous XXXX/CT. Findings are consistent with changes of multiple myeloma.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. is not diffuse interstitial prominence, which has chronic appearance. Cannot exclude early pulmonary edema. Two airspace consolidation or effusion. XXXX are osteopenic. No visible pneumothorax.",
+      "The cardiac silhouette is at the upper limits of normal for size. Stable, mild prominence of the bilateral hilar regions. No focal areas of pulmonary consolidation. No pneumothorax. Stable XXXX opacity in the left XXXX, XXXX representing a scar. No pleural effusion. Minimal degenerative changes of the thoracic spine. No acute, displaced rib fractures.",
+      "There is scattered calcified granulomas. The lungs are otherwise grossly clear. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. There is mild prominence of the interstitial markings which are unchanged.",
+      "Calcified granulomas. Calcified hilar XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Question large pulmonary arteries. Lung XXXX are hyperexpanded. Prominent substernal air space. Aortic calcifications. Degenerative changes thoracic spine.",
+      "There is a large calcified granuloma in the right apex. Mild patchy opacities are seen in the upper lung zones bilaterally similar to prior studies. The heart and mediastinum are normal. Scoliosis and arthritic changes of the spine are present.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate increased interstitial markings probably COPD. There is calcified hilar lymph XXXX. There is no effusion or pneumothorax.",
+      "The heart size is normal. There is vascular congestion in bilateral hilar areas. The lungs are hyperexpanded with flattened diaphragms. No acute bony abnormalities. No effusion or infiltrate. No pneumothorax or pneumomediastinum.",
+      "The lungs are hyperexpanded. There are stable scattered XXXX bilateral opacities, most notable in the left upper lobe, XXXX scarring. No focal airspace consolidation to suggest pneumonia. No large pleural effusion. No pneumothorax. Heart size is normal. Thoracic aorta is mildly tortuous and demonstrates atherosclerotic vascular calcification. There are degenerative changes of the spine.",
+      "Heart size and mediastinal contours are within normal limits. Diffuse bilateral calcified sequelae of prior granulomatous infection. No pulmonary vascular congestion. No XXXX edema. No focal consolidation. There is no visible pleural effusion or pneumothorax. There is mild anterior wedging of a lower thoracic vertebral body, approximately T11 level.",
+      "Cardiomediastinal silhouette is within normal limits in size and appearance. Pulmonary vascularity is unremarkable. There are prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, seen only on the frontal XXXX, XXXX atelectasis. Negative for focal airspace disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX are grossly intact."
+    ],
+    "reranked_reports": [
+      "Prominent interstitial markings. There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Calcified granulomas. Calcified hilar XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Question large pulmonary arteries. Lung XXXX are hyperexpanded. Prominent substernal air space. Aortic calcifications. Degenerative changes thoracic spine.",
+      "Cardiomediastinal silhouette is within normal limits in size and appearance. Pulmonary vascularity is unremarkable. There are prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, seen only on the frontal XXXX, XXXX atelectasis. Negative for focal airspace disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX are grossly intact.",
+      "There are a few small nodular opacities in the left lung, XXXX seen on the frontal view overlying the left 6th posterior rib. Lungs otherwise appear clear. No focal airspace consolidation. No overt pulmonary edema. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. Calcified mediastinal and hilar lymph XXXX are consistent with prior granulomatous disease. There are mild degenerative changes of the spine.",
+      "The cardiac silhouette is at the upper limits of normal for size. Stable, mild prominence of the bilateral hilar regions. No focal areas of pulmonary consolidation. No pneumothorax. Stable XXXX opacity in the left XXXX, XXXX representing a scar. No pleural effusion. Minimal degenerative changes of the thoracic spine. No acute, displaced rib fractures."
+    ],
+    "key_findings": [
+      "No suspicious pulmonary opacities",
+      "Limited evaluation reveals the XXXX XXXX are grossly intact",
+      "No pleural effusion or pneumothorax",
+      "No focal areas of pulmonary consolidation",
+      "Aortic calcifications",
+      "There are a few small nodular opacities in the left lung, XXXX seen on the frontal view overlying the left 6th posterior rib",
+      "Pulmonary vascularity is unremarkable",
+      "No acute, displaced rib fractures",
+      "There are no focal areas of consolidation",
+      "Lung XXXX are hyperexpanded"
+    ],
+    "reranker_scores": [
+      6.871184349060059,
+      5.7614288330078125,
+      5.364758014678955,
+      4.819903373718262,
+      4.63604736328125
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "intact",
+      "aortic",
+      "focal areas",
+      "frontal xxxx",
+      "nodules",
+      "ct scan",
+      "heart",
+      "pneumothoraces",
+      "consolidation",
+      "evaluation",
+      "rib fractures",
+      "mediastinum",
+      "masses",
+      "mediastinal contour",
+      "frontal view"
+    ],
+    "matched_concepts": [
+      "intact",
+      "nodular",
+      "CT scan mode",
+      "Mediastinum",
+      "Barton fracture",
+      "frontal projection",
+      "Frontalpol",
+      "Pneumothorax",
+      "consolidated",
+      "Masse",
+      "Mediastinaldrainage",
+      "focal",
+      "complete evaluation",
+      "Aortitis",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "Frontalpol",
+      "satisfactory",
+      "improved",
+      "Nodulus",
+      "intraarticular fracture",
+      "round mass",
+      "CT scanning direction",
+      "pre-aortic",
+      "thyroid nodule",
+      "CT scan field of view"
+    ],
+    "similarity_scores": {
+      "intact": 1.0000001192092896,
+      "Aortitis": 0.8475885987281799,
+      "focal": 0.7657748460769653,
+      "Frontalpol": 0.7080655097961426,
+      "nodular": 0.7479239702224731,
+      "CT scan mode": 0.8669061064720154,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 0.899139404296875,
+      "consolidated": 0.592330276966095,
+      "complete evaluation": 0.8203222751617432,
+      "Barton fracture": 0.6430230736732483,
+      "Mediastinum": 1.0,
+      "Masse": 0.6663259267807007,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "frontal projection": 0.8041825294494629
+    }
+  },
+  "run_id": "58766e75",
+  "time_taken": 11.12,
+  "agent_times": {
+    "agents_1_2_parallel": 0.33,
+    "agent3": 0.42,
+    "agent4": 10.13
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

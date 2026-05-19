@@ -1,0 +1,21 @@
+{
+  "summary": "GENERATION_FAILED",
+  "structured_output": null,
+  "faithfulness": null,
+  "is_faithful": false,
+  "visual": null,
+  "text": null,
+  "knowledge": null,
+  "run_id": "6e36c81f",
+  "time_taken": 1.03,
+  "agent_times": {
+    "agents_1_2_parallel": 0.0,
+    "agent3": 0.0,
+    "agent4": 0.0
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedVLP-BioViL-T",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama3-8b-8192"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "summary": "No focal areas of consolidation, pleural effusions, pneumothorax, or lung lesions are identified. The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening. Both lungs are clear and expanded. No bony or soft tissue abnormalities are detected.",
+  "structured_output": {
+    "impression": "No focal areas of consolidation, pleural effusions, pneumothorax, or lung lesions are identified. The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening. Both lungs are clear and expanded. No bony or soft tissue abnormalities are detected.",
+    "plain_english": "We found no signs of pneumonia or infection in the lungs. The heart is normal in size and there are no unusual signs around it. Both lungs are clear and fully expanded, which is a good sign. We also didn't find any abnormalities in the bones or soft tissues.",
+    "key_findings": [
+      "No focal areas of consolidation",
+      "No pleural effusions",
+      "No pneumothorax",
+      "No lung lesions",
+      "Heart size within normal limits",
+      "Cardiomediastinal contour normal without mediastinal widening",
+      "Both lungs clear and expanded",
+      "No bony or soft tissue abnormalities"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8795,
+    "entity_overlap_score": 0.9287,
+    "combined_score": 0.8992,
+    "sentence_results": [
+      {
+        "sentence": "No focal areas of consolidation, pleural effusions, pneumothorax, or lung lesions are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8581
+      },
+      {
+        "sentence": "The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8493
+      },
+      {
+        "sentence": "Both lungs are clear and expanded",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7776
+      },
+      {
+        "sentence": "No bony or soft tissue abnormalities are detected",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5126
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no acute findings. There is no effusion or pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "There has been interval performance of CABG with multiple XXXX sternotomy XXXX, surgical clips, and CABG markers. All of the XXXX sternotomy XXXX are broken, and a fragment at a sternotomy XXXX appears to XXXX within the left posterior pleural space. Stable cardiomegaly and central pulmonary vascular prominence. No focal consolidation, pneumothorax, or effusion. Relative elevation of the left hemidiaphragm noted. No acute bony abnormality.",
+      "The heart size is normal. The mediastinal contour is within normal limits. There are multiple calcified granulomas within the left lower lobe. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart is normal in size. The mediastinum is unremarkable. Small nodule seen in the left upper lung, possibly granuloma. The lungs are otherwise clear.",
+      "Normal cardiac contours. No pleural effusion or pneumothorax. No acute bony abnormalities. Clear lung XXXX bilaterally. No intervertebral disc narrowing or loss of vertebral body XXXX."
+    ],
+    "retrieved_image_ids": [
+      "1267_IM-0179-1001.dcm",
+      "920_IM-2423-1001.dcm",
+      "2466_IM-0997-1001.dcm",
+      "1335_IM-0215-1001.dcm",
+      "1400_IM-0256-1001.dcm",
+      "1278_IM-0185-1001.dcm",
+      "3502_IM-1707-1001.dcm",
+      "3424_IM-1656-1001.dcm",
+      "2150_IM-0770-1001.dcm",
+      "2852_IM-1261-3001.dcm"
+    ],
+    "findings": [
+      "Cardiomediastinal contour is normal without mediastinal widening",
+      "Lungs demonstrate no acute findings",
+      "Small nodule seen in the left upper lung, possibly granuloma",
+      "Stable cardiomegaly and central pulmonary vascular prominence",
+      "No visible pleural fluid",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "The lungs are otherwise clear",
+      "No evidence of pneumothorax",
+      "Relative elevation of the left hemidiaphragm noted",
+      "No intervertebral disc narrowing or loss of vertebral body XXXX"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9681445360183716,
+      0.9629824161529541,
+      0.9621449112892151,
+      0.9594824910163879,
+      0.9587566256523132,
+      0.9586704969406128,
+      0.957952618598938,
+      0.9575066566467285,
+      0.9568199515342712,
+      0.9548707008361816
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "key_findings": [
+      "Both lungs are clear and expanded",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "Heart and mediastinum normal"
+    ],
+    "reranker_scores": [
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart",
+      "loss",
+      "left upper",
+      "cardiomediastinal silhouettes",
+      "left hemidiaphragm",
+      "mediastinal widening",
+      "granuloma",
+      "vertebral body heart",
+      "intervertebral",
+      "mediastinum normal stable cardiomegaly",
+      "relative elevation",
+      "cardiomediastinal contour",
+      "acute findings small nodule",
+      "central pulmonary vascular",
+      "pneumothorax"
+    ],
+    "matched_concepts": [
+      "H vertebra",
+      "left side",
+      "Mediastinum",
+      "vascular nodule sign",
+      "Pneumothorax",
+      "decreased",
+      "elevated position",
+      "posterior wall of cardia of stomach",
+      "wall of heart",
+      "Hemidiaphragma",
+      "segment of central retinal vein",
+      "Lumbales Intervertebralsegment",
+      "anterior mediastinal space",
+      "Granulom",
+      "vascular"
+    ],
+    "related_terms": [
+      "left hemiscrotum",
+      "medial vein of lateral ventricle",
+      "cardiac blur sign",
+      "oblique position",
+      "Komplikation Pneumothorax",
+      "Intervertebrale Osteochondrose",
+      "abnormal implant contour",
+      "left side of chest",
+      "posterior surface of cardia of stomach",
+      "L5 vertebral body"
+    ],
+    "similarity_scores": {
+      "wall of heart": 0.6370670795440674,
+      "decreased": 0.5672051310539246,
+      "left side": 0.7924095392227173,
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "Hemidiaphragma": 0.8347761034965515,
+      "anterior mediastinal space": 0.6089227199554443,
+      "Granulom": 0.8487064838409424,
+      "H vertebra": 0.7245995402336121,
+      "Lumbales Intervertebralsegment": 0.7603135108947754,
+      "Mediastinum": 0.569123387336731,
+      "elevated position": 0.6226334571838379,
+      "segment of central retinal vein": 0.5898832082748413,
+      "vascular nodule sign": 0.672130823135376,
+      "vascular": 0.6547427177429199,
+      "Pneumothorax": 1.0000001192092896
+    }
+  },
+  "run_id": "1da0f16a",
+  "time_taken": 13.32,
+  "agent_times": {
+    "agents_1_2_parallel": 0.27,
+    "agent3": 0.59,
+    "agent4": 12.15
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

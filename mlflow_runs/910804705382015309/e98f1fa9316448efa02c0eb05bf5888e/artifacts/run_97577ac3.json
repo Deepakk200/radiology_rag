@@ -1,0 +1,226 @@
+{
+  "summary": "No pneumothorax is identified. No pleural effusion is noted. The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation are seen.",
+  "structured_output": {
+    "impression": "No pneumothorax is identified. No pleural effusion is noted. The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation are seen.",
+    "key_findings": [
+      "No pneumothorax",
+      "No pleural effusion",
+      "Normal cardiomediastinal silhouette",
+      "No focal areas of pulmonary consolidation"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9811,
+    "entity_overlap_score": 0.9236,
+    "combined_score": 0.9581,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9876
+      },
+      {
+        "sentence": "No pleural effusion is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9887
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is within normal limits for appearance",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9857
+      },
+      {
+        "sentence": "No focal areas of pulmonary consolidation are seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.986
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours, lungs, pleura, osseous structures and visualized upper abdomen are normal.",
+      "The heart is upper limits of normal in size. Mild tortuosity of the thoracic aorta. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "Cardiomegaly. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of pleural effusion. There is no evidence of pneumothorax.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact.",
+      "2 images. Heart size and pulmonary vascular engorgement appear within limits of normal. Mediastinal contour is unremarkable. No focal consolidation, pleural effusion, or pneumothorax identified. No acute bony changes.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2558_IM-1062-10001.dcm",
+      "271_IM-1176-1001.dcm",
+      "2457_IM-0989-1001.dcm",
+      "2045_IM-0687-1001.dcm",
+      "2506_IM-1029-1001.dcm",
+      "3433_IM-1662-1001.dcm",
+      "741_IM-2297-1001.dcm",
+      "3138_IM-1476-1001.dcm",
+      "1381_IM-0245-1001.dcm",
+      "1907_IM-0589-1001.dcm"
+    ],
+    "findings": [
+      "There is no pneumothorax",
+      "The cardiomediastinal contours are grossly unremarkable",
+      "There is no focal consolidation",
+      "The heart size is within normal limits",
+      "No focal consolidation, pneumothorax or large pleural effusion",
+      "The lungs are clear, without evidence of acute infiltrate or effusion",
+      "The lungs are clear without infiltrate",
+      "There is no evidence of tuberculous disease",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "Heart size and pulmonary vascular engorgement appear within limits of normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9599074125289917,
+      0.9557039141654968,
+      0.9481630325317383,
+      0.9473504424095154,
+      0.9470171928405762,
+      0.9433817267417908,
+      0.9430314898490906,
+      0.9426984786987305,
+      0.9425108432769775,
+      0.94233638048172
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures identified.",
+      "The heart is normal in size and contour. There is no mediastinal widening. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact..",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact. No acute, displaced rib fractures identified.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact."
+    ],
+    "key_findings": [
+      "No focal areas of pulmonary consolidation",
+      "The thoracic spine appears intact",
+      "The cardiomediastinal silhouette is within normal limits for appearance",
+      "No acute, displaced rib fractures",
+      "No acute, displaced rib fractures identified"
+    ],
+    "reranker_scores": [
+      6.8347907066345215,
+      6.8347907066345215,
+      6.8347907066345215,
+      6.804491996765137,
+      6.663074493408203
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "thoracic spine",
+      "effusion",
+      "focal consolidation",
+      "cardiomediastinal silhouette",
+      "pleural effusion",
+      "cardiomediastinal contours",
+      "focal areas",
+      "heart size",
+      "tuberculous disease",
+      "identified",
+      "pneumothorax",
+      "pulmonary consolidation",
+      "rib fractures",
+      "intact",
+      "lungs"
+    ],
+    "matched_concepts": [
+      "Barton fracture",
+      "tuberculous arthritis",
+      "posterior wall of cardia of stomach",
+      "material extrusion",
+      "Pneumothorax",
+      "thoracic vertebral column",
+      "lung clearance",
+      "white lung",
+      "segment of central retinal vein",
+      "male",
+      "Pleuritis",
+      "focal",
+      "intact",
+      "focal enhancement",
+      "chest mass"
+    ],
+    "related_terms": [
+      "Tuber ischiadicum",
+      "focal enhancement",
+      "Pleuraraum",
+      "subjective focal-spot size",
+      "female",
+      "Lunge",
+      "posterior surface of cardia of stomach",
+      "set of thoracic vertebrae",
+      "focal",
+      "present"
+    ],
+    "similarity_scores": {
+      "thoracic vertebral column": 0.7975654006004333,
+      "material extrusion": 0.5952214002609253,
+      "focal enhancement": 0.6507872343063354,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Pleuritis": 0.7759748697280884,
+      "segment of central retinal vein": 0.5810155868530273,
+      "focal": 0.7657748460769653,
+      "chest mass": 0.6114511489868164,
+      "tuberculous arthritis": 0.7928933501243591,
+      "male": 0.48393750190734863,
+      "Pneumothorax": 1.0000001192092896,
+      "lung clearance": 0.5625848770141602,
+      "Barton fracture": 0.6430230736732483,
+      "intact": 1.0000001192092896,
+      "white lung": 0.7236806154251099
+    }
+  },
+  "run_id": "97577ac3",
+  "time_taken": 3.72,
+  "agent_times": {
+    "agents_1_2_parallel": 1.12,
+    "agent3": 0.38,
+    "agent4": 1.18
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

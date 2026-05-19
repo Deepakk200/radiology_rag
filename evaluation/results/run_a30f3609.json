@@ -1,0 +1,228 @@
+{
+  "summary": "No pleural effusions or pneumothoraces are identified. The heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. Possible edema cannot be excluded.",
+  "structured_output": {
+    "impression": "No pleural effusions or pneumothoraces are identified. The heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. Possible edema cannot be excluded.",
+    "plain_english": "We didn't find any signs of fluid buildup in the space between the lungs and the chest wall, or any air leaks in the lungs. The heart and the area around it look normal. The blood vessels in the lungs are normal. The lungs themselves are clear. We can't rule out the possibility of swelling in the lungs, but we need more information to confirm this.",
+    "key_findings": [
+      "No pleural effusions",
+      "No pneumothoraces",
+      "Normal heart size",
+      "Normal mediastinal contour",
+      "Normal pulmonary vascularity",
+      "Clear lungs",
+      "Possible edema"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8112,
+    "entity_overlap_score": 0.9403,
+    "combined_score": 0.8628,
+    "sentence_results": [
+      {
+        "sentence": "No pleural effusions or pneumothoraces are identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9535
+      },
+      {
+        "sentence": "The heart size and mediastinal contour are normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9425
+      },
+      {
+        "sentence": "Pulmonary vascularity is normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9234
+      },
+      {
+        "sentence": "Lungs are clear",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9043
+      },
+      {
+        "sentence": "Possible edema cannot be excluded",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5139
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Again noted and is blunting of the right pleural space, XXXX a XXXX effusion or scarring. Opacity in the right lung base also appears unchanged, XXXX scarring. Heart size appears normal, improved from prior study. There is no vascular congestion or edema. There's no pneumothorax.",
+      "Low lung volumes with streaky bibasilar opacities, right greater than left. Bronchovascular crowding, indistinct central vascular margination. No findings to suggest pleural effusion. Accounting for technical factors heart size XXXX within normal limits.",
+      "Heart size is normal. Low lung volumes. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures grossly intact.",
+      "Sternotomy XXXX mediastinal clips noted. Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. There is XXXX deformity of T6, XXXX since X-XXXX thoracic spine XXXX, XXXX. Mild XXXX deformity of T12, stable. Prior cholecystectomy.",
+      "",
+      "",
+      "",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. The aorta is unfolded. There is left base streaky opacity due to XXXX scarring or discoid atelectasis. There is a midright lung small calcified granuloma. There are small nodular opacities projecting over the right base in the right costophrenic sulcus, posterior right 9th rib and the anterior T10 vertebral body. No XXXX focal airspace consolidation or pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "3853_IM-1950-1001.dcm",
+      "106_IM-0042-1001.dcm",
+      "2193_IM-0803-1001.dcm",
+      "1355_IM-0230-1001.dcm",
+      "1577_IM-0375-1001.dcm",
+      "293_IM-1332-1001.dcm",
+      "3511_IM-1714-1001.dcm",
+      "3999_IM-2049-1001.dcm",
+      "705_IM-2268-1001.dcm",
+      "2704_IM-1171-1001.dcm"
+    ],
+    "findings": [
+      "There is no vascular congestion or edema",
+      "Opacity in the right lung base also appears unchanged, XXXX scarring",
+      "Pulmonary vascularity is normal",
+      "Sternotomy XXXX mediastinal clips noted",
+      "Heart size appears normal, improved from prior study",
+      "Low lung volumes with streaky bibasilar opacities, right greater than left",
+      "No pneumothorax, pleural effusion, or focal airspace disease",
+      "No XXXX focal airspace consolidation or pleural effusion",
+      "No pleural effusions or pneumothoraces",
+      "There's no pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9577589631080627,
+      0.9576132297515869,
+      0.9572089314460754,
+      0.9570829272270203,
+      0.9555909633636475,
+      0.9515393972396851,
+      0.9508471488952637,
+      0.9506850242614746,
+      0.9506082534790039,
+      0.9504436254501343
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and vascularity normal. Mediastinal contour normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and vascularity normal. External contour normal. Lungs clear. No pleural effusions or pneumothoraces.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation."
+    ],
+    "reranked_reports": [
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces."
+    ],
+    "key_findings": [
+      "No pleural effusions or pneumothoraces",
+      "Heart size and mediastinal contour are normal",
+      "Pulmonary vascularity is normal"
+    ],
+    "reranker_scores": [
+      9.264310836791992,
+      9.264310836791992,
+      9.264310836791992,
+      9.264310836791992,
+      9.264310836791992
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinal clips",
+      "pleural effusion",
+      "volumes",
+      "study",
+      "right greater",
+      "unchanged",
+      "vascular congestion",
+      "streaky",
+      "pleural effusions",
+      "focal airspace",
+      "pulmonary vascularity",
+      "bibasilar",
+      "edema",
+      "focal airspace disease",
+      "heart size"
+    ],
+    "matched_concepts": [
+      "Mediastinum",
+      "biphase",
+      "lower",
+      "test",
+      "unchanged",
+      "edema",
+      "Pleuritis",
+      "airspace",
+      "chest mass",
+      "Volumen",
+      "Fatty-streak",
+      "vascular"
+    ],
+    "related_terms": [
+      "arterial flow",
+      "Bildfehler",
+      "Bildaufnahmefehler",
+      "interstitial lung disease",
+      "ventricular volume",
+      "Epiglottis",
+      "focal",
+      "pulmonary nodule",
+      "focal bulge",
+      "volume quantification"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 0.6078101992607117,
+      "Pleuritis": 0.7654919624328613,
+      "Volumen": 0.737457275390625,
+      "test": 0.5612806081771851,
+      "lower": 0.5587476491928101,
+      "unchanged": 1.0000001192092896,
+      "vascular": 0.6716591119766235,
+      "Fatty-streak": 0.6551397442817688,
+      "airspace": 0.6171143054962158,
+      "biphase": 0.6516458988189697,
+      "edema": 1.0,
+      "chest mass": 0.6114511489868164
+    }
+  },
+  "run_id": "a30f3609",
+  "time_taken": 14.1,
+  "agent_times": {
+    "agents_1_2_parallel": 0.35,
+    "agent3": 0.88,
+    "agent4": 12.63
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

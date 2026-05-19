@@ -1,0 +1,205 @@
+{
+  "summary": "The patient's chest X-ray shows a normal-sized heart with clear lungs and no evidence of infiltrate, pneumothorax, or effusion.",
+  "structured_output": {
+    "impression": "The patient's chest X-ray shows a normal-sized heart with clear lungs and no evidence of infiltrate, pneumothorax, or effusion.",
+    "key_findings": [
+      "Normal-sized heart",
+      "Clear lungs",
+      "No infiltrate",
+      "No pneumothorax",
+      "No effusion"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8953,
+    "entity_overlap_score": 0.9274,
+    "combined_score": 0.9081,
+    "sentence_results": [
+      {
+        "sentence": "The patient's chest X-ray shows a normal-sized heart with clear lungs and no evidence of infiltrate, pneumothorax, or effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9019
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "",
+      "Lungs are clear. No focal consolidation, effusion, or pneumothorax. Interval resolution of left effusion. Central venous dialysis catheter unchanged in position. Heart and mediastinal contours are normal. Osseous structures intact.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. [Pulmonary vascularity is within normal limits>]. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Negative for pneumoperitoneum. Bony thorax and soft tissue grossly unremarkable",
+      "Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities."
+    ],
+    "retrieved_image_ids": [
+      "252_IM-1038-1001.dcm",
+      "3_IM-1384-1001.dcm",
+      "392_IM-1993-1001.dcm",
+      "3460_IM-1681-1001.dcm",
+      "2542_IM-1053-1001.dcm",
+      "30_IM-1385-1001.dcm",
+      "3936_IM-2007-1001.dcm",
+      "1953_IM-0621-1001.dcm",
+      "2798_IM-1230-3001.dcm",
+      "2937_IM-1339-1001.dcm"
+    ],
+    "findings": [
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "There is no evidence of pneumothorax or large pleural effusion",
+      "Heart size within normal limits",
+      "Bony thorax and soft tissue grossly unremarkable",
+      "There is no effusion or pneumothorax",
+      "Negative for pneumoperitoneum",
+      "The visualized osseous structures and upper abdomen are unremarkable",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax",
+      "No focal airspace consolidation, pleural effusion or pneumothorax",
+      "The lungs are clear without infiltrate"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.970787763595581,
+      0.9624425172805786,
+      0.9612710475921631,
+      0.959265947341919,
+      0.9580907821655273,
+      0.9571610689163208,
+      0.9570748805999756,
+      0.9568880796432495,
+      0.9562743902206421,
+      0.9559178352355957
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart and mediastinum are stable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion."
+    ],
+    "key_findings": [
+      "The heart is normal in size and contour",
+      "The lungs are clear, without evidence of infiltrate",
+      "There is no pneumothorax or effusion"
+    ],
+    "reranker_scores": [
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "infiltrate",
+      "pneumothorax",
+      "bony thorax",
+      "pneumoperitoneum",
+      "identified",
+      "focal airspace",
+      "size",
+      "osseous structures",
+      "heart",
+      "pneumothorax negative",
+      "evidence",
+      "focal consolidation",
+      "lungs",
+      "upper abdomen",
+      "effusion"
+    ],
+    "matched_concepts": [
+      "osseous",
+      "focal enhancement",
+      "airspace",
+      "maximum size",
+      "male",
+      "wall of heart",
+      "Pneumoperitoneum",
+      "test",
+      "bony structure of thorax",
+      "white lung",
+      "middle abdomen",
+      "material extrusion",
+      "Pneumothorax",
+      "Invasion"
+    ],
+    "related_terms": [
+      "medium",
+      "focal bulge",
+      "enlarged",
+      "Osteolyse",
+      "Flanke",
+      "Lungenhilus",
+      "Infiltrationsweg",
+      "Lunge",
+      "previous",
+      "Thorax"
+    ],
+    "similarity_scores": {
+      "Invasion": 0.5937312841415405,
+      "Pneumothorax": 0.8576096296310425,
+      "bony structure of thorax": 0.8836028575897217,
+      "Pneumoperitoneum": 1.0000001192092896,
+      "male": 0.48393750190734863,
+      "airspace": 0.7190420627593994,
+      "maximum size": 0.6791355013847351,
+      "osseous": 0.6697268486022949,
+      "wall of heart": 0.6370670795440674,
+      "test": 0.5190060138702393,
+      "focal enhancement": 0.6507872343063354,
+      "white lung": 0.7236806154251099,
+      "middle abdomen": 0.8925925493240356,
+      "material extrusion": 0.5952214002609253
+    }
+  },
+  "run_id": "79dfc350",
+  "time_taken": 6.88,
+  "agent_times": {
+    "agents_1_2_parallel": 0.26,
+    "agent3": 0.48,
+    "agent4": 5.98
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

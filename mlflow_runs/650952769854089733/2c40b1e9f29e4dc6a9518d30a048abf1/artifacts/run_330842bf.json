@@ -1,0 +1,220 @@
+{
+  "summary": "The lungs are clear bilaterally with no evidence of focal consolidation, pneumothorax, or pleural effusion. The cardio mediastinal silhouette is unremarkable. The bony structure of the thorax is intact.",
+  "structured_output": {
+    "impression": "The lungs are clear bilaterally with no evidence of focal consolidation, pneumothorax, or pleural effusion. The cardio mediastinal silhouette is unremarkable. The bony structure of the thorax is intact.",
+    "key_findings": [
+      "No focal infiltrates",
+      "No pleural effusion",
+      "Normal heart size",
+      "No focal consolidation",
+      "No pneumothorax"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7722,
+    "entity_overlap_score": 0.9521,
+    "combined_score": 0.8442,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are clear bilaterally with no evidence of focal consolidation, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8723
+      },
+      {
+        "sentence": "The cardio mediastinal silhouette is unremarkable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8616
+      },
+      {
+        "sentence": "The bony structure of the thorax is intact",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6458
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The bony thorax is intact and the heart size is normal. The lung XXXX are free of infiltrate and there is no pleural effusion. We again note the left hilar calcifications that are unchanged from the prior studies.",
+      "",
+      "Heart size and vascularity normal. Lungs clear. No effusions or pneumothorax. Limited degenerative change of the spine",
+      "Lungs are clear. No pneumothorax or pleural effusion. Normal heart and mediastinal contours. Normal pulmonary vasculature. Bony thorax intact.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact. Small hiatal hernia.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are mild degenerative changes of the thoracic spine.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy."
+    ],
+    "retrieved_image_ids": [
+      "2826_IM-1246-1001.dcm",
+      "3943_IM-2013-1001.dcm",
+      "2714_IM-1180-1001.dcm",
+      "653_IM-2230-1001.dcm",
+      "2517_IM-1036-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "299_IM-1377-1001.dcm",
+      "20_IM-0653-1001.dcm",
+      "3872_IM-1964-1001.dcm",
+      "2381_IM-0941-1001.dcm"
+    ],
+    "findings": [
+      "Lower cervical degenerative arthritis",
+      "The bony thorax is intact and the heart size is normal",
+      "Heart size and vascularity normal",
+      "Normal pulmonary vasculature",
+      "There are mild degenerative changes of the thoracic spine",
+      "No pneumothorax or pleural effusion",
+      "There are no focal air space opacities",
+      "The lungs are well expanded and clear",
+      "Normal heart and mediastinal contours",
+      "The cardiac contours are normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9814826846122742,
+      0.9794753789901733,
+      0.9788074493408203,
+      0.9783594012260437,
+      0.9766099452972412,
+      0.9760842323303223,
+      0.9756949543952942,
+      0.9751732349395752,
+      0.9751056432723999,
+      0.9750198721885681
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "reranked_reports": [
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "key_findings": [
+      "Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion",
+      "The lungs are clear bilaterally",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Cardio mediastinal silhouette is unremarkable"
+    ],
+    "reranker_scores": [
+      9.69674301147461,
+      9.69674301147461,
+      9.69674301147461,
+      9.69674301147461,
+      9.69674301147461
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal air space",
+      "pneumothorax",
+      "heart size",
+      "intact",
+      "focal consolidation",
+      "cardiac contours",
+      "mediastinal contours",
+      "cardio mediastinal",
+      "bony thorax",
+      "pleural effusion",
+      "normal pulmonary vasculature",
+      "thoracic spine",
+      "bilaterally",
+      "acute abnormality",
+      "normal heart"
+    ],
+    "matched_concepts": [
+      "thoracic vertebral column",
+      "Pneumothorax",
+      "Pleuritis",
+      "abnormal",
+      "mid myocardium",
+      "bilateral",
+      "bony structure of thorax",
+      "air containing",
+      "focal enhancement",
+      "medial vein of lateral ventricle",
+      "anatomical line of lung",
+      "Segment des anterioren Mediastinums",
+      "chest mass",
+      "intact",
+      "Mediastinaldrainage"
+    ],
+    "related_terms": [
+      "musculature of thorax",
+      "distended",
+      "acute",
+      "set of cardiac vessels",
+      "Vena cardiaca media",
+      "fractured",
+      "set of thoracic vertebrae",
+      "focal bulge",
+      "Mediastinaldrainage",
+      "Pleurapunktion"
+    ],
+    "similarity_scores": {
+      "air containing": 0.6034939885139465,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "intact": 1.0000001192092896,
+      "focal enhancement": 0.6507872343063354,
+      "medial vein of lateral ventricle": 0.5933061838150024,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "bony structure of thorax": 0.8836028575897217,
+      "Pleuritis": 0.7759748697280884,
+      "anatomical line of lung": 0.5761203765869141,
+      "thoracic vertebral column": 0.7975654006004333,
+      "bilateral": 0.9176393151283264,
+      "abnormal": 0.6981486082077026,
+      "mid myocardium": 0.6027195453643799
+    }
+  },
+  "run_id": "330842bf",
+  "time_taken": 10.25,
+  "agent_times": {
+    "agents_1_2_parallel": 0.1,
+    "agent3": 0.27,
+    "agent4": 9.8
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

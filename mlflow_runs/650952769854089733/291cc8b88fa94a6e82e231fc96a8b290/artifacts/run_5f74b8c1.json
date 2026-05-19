@@ -1,0 +1,218 @@
+{
+  "summary": "No evidence of pneumothorax or pleural effusion is noted. The lungs are clear with no focal areas of consolidation. A stable left mid lung granuloma is present.",
+  "structured_output": {
+    "impression": "No evidence of pneumothorax or pleural effusion is noted. The lungs are clear with no focal areas of consolidation. A stable left mid lung granuloma is present.",
+    "key_findings": [
+      "No pleural effusions",
+      "No pneumothorax",
+      "Stable left mid lung granuloma"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8572,
+    "entity_overlap_score": 0.9357,
+    "combined_score": 0.8886,
+    "sentence_results": [
+      {
+        "sentence": "No evidence of pneumothorax or pleural effusion is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6822
+      },
+      {
+        "sentence": "The lungs are clear with no focal areas of consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5513
+      },
+      {
+        "sentence": "A stable left mid lung granuloma is present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.821
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size and vascularity normal. External contour normal. Lungs clear. No pleural effusions or pneumothoraces.",
+      "Heart size normal. Prominent epicardial fat. Lungs are clear. No pleural effusion or pneumothorax.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Left axillary surgical clips. Bony structures are intact.",
+      "Right lower lobe patchy opacities noted. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "Cardiac and mediastinal contours are within normal limits. Atherosclerotic aorta. Mild blunting left costophrenic recess, possibly mild atelectasis or scarring. No confluent lobar consolidation or large volume pleural effusion. Thoracic spondylosis.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax large pleural effusion.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "Heart size is normal. Mediastinal contour and pulmonary vascularity within normal limits. No focal airspace consolidation, pneumothorax, or pleural effusion. No acute bony abnormality.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2873_IM-1279-2002.dcm",
+      "1369_IM-0238-1001.dcm",
+      "33_IM-1576-13013.dcm",
+      "2059_IM-0696-1001.dcm",
+      "221_IM-0817-1001.dcm",
+      "22_IM-0810-1001.dcm",
+      "1911_IM-0593-1001.dcm",
+      "3298_IM-1575-1001.dcm",
+      "1885_IM-0574-1001.dcm",
+      "3585_IM-1763-1001.dcm"
+    ],
+    "findings": [
+      "Left axillary surgical clips",
+      "The lungs are clear, and without focal air space opacity",
+      "No pleural effusions or pneumothoraces",
+      "No confluent lobar consolidation or large volume pleural effusion",
+      "No pleural effusion or pneumothorax",
+      "Right lower lobe patchy opacities noted",
+      "Atherosclerotic aorta",
+      "Bony structures are intact",
+      "No acute bony abnormality",
+      "XXXX are grossly unremarkable"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9646975994110107,
+      0.9641408920288086,
+      0.963161826133728,
+      0.9622803330421448,
+      0.9622287750244141,
+      0.9614135026931763,
+      0.9606397151947021,
+      0.9606004357337952,
+      0.960267961025238,
+      0.9601477980613708
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Mild degenerative change thoracic spine. No pleural effusions. No evidence of pneumothorax. Heart size normal limits.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Stable left mid lung granuloma.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No pneumothorax.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is an 8mm nodule identified within the left lateral midlung partially overlying the posterior left 7th rib. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is mild biapical pleural thickening which is smooth. There is evidence of previous anterior cervical spine fusion. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. No acute bony abnormalities. There are stable anterior wedge XXXX deformities of 2 midthoracic vertebral bodies.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "No focal areas of consolidation. Heart size normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine."
+    ],
+    "reranked_reports": [
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Stable left mid lung granuloma.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax."
+    ],
+    "key_findings": [
+      "No suspicious pulmonary opacities",
+      "Osseous structures are intact",
+      "Stable left mid lung granuloma",
+      "There is no evidence of pneumothorax",
+      "There are no focal areas of consolidation",
+      "Heart size within normal limits"
+    ],
+    "reranker_scores": [
+      9.112940788269043,
+      9.112940788269043,
+      9.029789924621582,
+      9.023792266845703,
+      8.996845245361328
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "intact",
+      "focal areas",
+      "axillary surgical clips",
+      "stable left mid",
+      "lungs",
+      "volume",
+      "pneumothoraces",
+      "lung granuloma",
+      "consolidation",
+      "right lower lobe patchy",
+      "focal air space",
+      "atherosclerotic aorta",
+      "left",
+      "pleural effusion",
+      "pneumothorax heart size"
+    ],
+    "matched_concepts": [
+      "Aneurysma-Clip",
+      "intact",
+      "left",
+      "stable",
+      "Volumen",
+      "Pneumothorax",
+      "consolidated",
+      "Pleuritis",
+      "focal",
+      "air containing",
+      "white lung",
+      "atherosclerotic aneurysm",
+      "left parietal lobe",
+      "Granulomatosis with polyangiitis"
+    ],
+    "related_terms": [
+      "left occipital lobe",
+      "left side",
+      "chest mass",
+      "left side of midbrain",
+      "focal",
+      "focal bulge",
+      "volume quantification",
+      "set of ankle vessels",
+      "fractured",
+      "focal enhancement"
+    ],
+    "similarity_scores": {
+      "intact": 1.0000001192092896,
+      "focal": 0.7657748460769653,
+      "Aneurysma-Clip": 0.5342905521392822,
+      "stable": 0.6061626672744751,
+      "white lung": 0.7236806154251099,
+      "Volumen": 0.8012354373931885,
+      "Pneumothorax": 0.7082245349884033,
+      "Granulomatosis with polyangiitis": 0.6582627296447754,
+      "consolidated": 0.592330276966095,
+      "left parietal lobe": 0.7344944477081299,
+      "air containing": 0.6034939885139465,
+      "atherosclerotic aneurysm": 0.7642965912818909,
+      "left": 1.0,
+      "Pleuritis": 0.7759748697280884
+    }
+  },
+  "run_id": "5f74b8c1",
+  "time_taken": 8.75,
+  "agent_times": {
+    "agents_1_2_parallel": 0.24,
+    "agent3": 0.42,
+    "agent4": 7.87
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

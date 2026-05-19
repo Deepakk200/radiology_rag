@@ -1,0 +1,220 @@
+{
+  "summary": "No focal pulmonary opacity, pleural effusion, pneumothorax, or acute bony abnormality is identified. The cardiomediastinal silhouette is stable. There are stable degenerative changes of the spine.",
+  "structured_output": {
+    "impression": "No focal pulmonary opacity, pleural effusion, pneumothorax, or acute bony abnormality is identified. The cardiomediastinal silhouette is stable. There are stable degenerative changes of the spine.",
+    "key_findings": [
+      "No focal pulmonary opacity",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Stable cardiomediastinal silhouette",
+      "Stable degenerative changes of the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6835,
+    "entity_overlap_score": 0.946,
+    "combined_score": 0.7885,
+    "sentence_results": [
+      {
+        "sentence": "No focal pulmonary opacity, pleural effusion, pneumothorax, or acute bony abnormality is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9365
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is stable",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7991
+      },
+      {
+        "sentence": "There are stable degenerative changes of the spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5547
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is noted. Degenerative changes are noted in the spine. The descending thoracic aorta is mildly tortuous. The mediastinum appears somewhat prominent.",
+      "Intact XXXX sternotomy XXXX and CABG markers. Calcified granulomas. Heart size is normal. No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion. T-spine degenerative changes.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Normal cardiomediastinal silhouette. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no pneumothorax. There is no acute bony abnormality seen.",
+      "Well circumscribed 11 mm right upper lobe nodule, unchanged appearance from previous examination 7 years ago. The trachea is midline. Negative for pneumothorax, pleural effusion. The heart size is normal. Redemonstrated syndesmophyte.",
+      "The heart is normal in size. There is right paratracheal density concerning for lymphadenopathy. There are patchy right upper lobe streaky opacities. The remainder of the lungs are clear. There is no pleural effusion.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are clear bilaterally. No large pleural effusion or pneumothorax. The XXXX are intact."
+    ],
+    "retrieved_image_ids": [
+      "2308_IM-0883-1001.dcm",
+      "238_IM-0939-1001.dcm",
+      "1884_IM-0573-1001.dcm",
+      "3407_IM-1647-1001.dcm",
+      "1647_IM-0424-2001.dcm",
+      "3384_IM-1631-1001.dcm",
+      "3030_IM-1405-3001.dcm",
+      "3655_IM-1817-1001.dcm",
+      "2843_IM-1254-1001-0002.dcm",
+      "158_IM-0377-1001.dcm"
+    ],
+    "findings": [
+      "Normal cardiomediastinal silhouette",
+      "There is no pneumothorax",
+      "There are patchy right upper lobe streaky opacities",
+      "The descending thoracic aorta is mildly tortuous",
+      "No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion",
+      "Both lungs are clear and expanded",
+      "Redemonstrated syndesmophyte",
+      "Well circumscribed 11 mm right upper lobe nodule, unchanged appearance from previous examination 7 years ago",
+      "Degenerative changes are noted in the spine",
+      "There are no XXXX of a large pleural effusion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9645144939422607,
+      0.9585074782371521,
+      0.9580806493759155,
+      0.9566144943237305,
+      0.9558097124099731,
+      0.9555777311325073,
+      0.9555418491363525,
+      0.9550574421882629,
+      0.954968273639679,
+      0.9549350142478943
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Normal heart size. No focal air space consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality. There are stable degenerative changes of the spine.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or effusion. No acute osseous findings.",
+      "No focal lung opacity, pleural effusion or pneumothorax. Cardiomediastinal silhouette is unremarkable.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Heart size normal. Stable cardiomediastinal silhouette. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures are in XXXX alignment without fracture.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax or effusions.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax or effusions.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax or effusions.",
+      "Stable appearance of the cardiomediastinal silhouette. There is no pneumothorax, pleural effusion, or focal airspace consolidation.",
+      "The heart is normal in size and contour. There is no mediastinal widening. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion.",
+      "Heart size and mediastinal contour within normal limits. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "Heart size and mediastinal contour within normal limits. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "Heart size and mediastinal contour within normal limits. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "Stable borderline cardiomegaly, stable mediastinal and hilar contours. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax."
+    ],
+    "reranked_reports": [
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Stable cardiomediastinal silhouette. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality. There are stable degenerative changes of the spine.",
+      "Stable appearance of the cardiomediastinal silhouette. There is no pneumothorax, pleural effusion, or focal airspace consolidation.",
+      "Heart size normal. Stable cardiomediastinal silhouette. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures are in XXXX alignment without fracture."
+    ],
+    "key_findings": [
+      "Stable cardiomediastinal silhouette",
+      "No pneumothorax, pleural effusion, or focal airspace disease",
+      "Stable appearance of the cardiomediastinal silhouette",
+      "There are stable degenerative changes of the spine",
+      "No acute bony abnormality",
+      "There is no pneumothorax, pleural effusion, or focal airspace consolidation",
+      "No focal pulmonary opacity, pleural effusion or pneumothorax",
+      "Bony structures are in XXXX alignment without fracture"
+    ],
+    "reranker_scores": [
+      9.351509094238281,
+      9.351509094238281,
+      9.273083686828613,
+      7.482211112976074,
+      7.028434753417969
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace disease",
+      "xxxx",
+      "pneumothorax",
+      "appearance",
+      "redemonstrated syndesmophyte",
+      "right upper lobe nodule",
+      "bony structures",
+      "focal airspace consolidation",
+      "normal cardiomediastinal silhouette",
+      "years",
+      "suspicious",
+      "cardiomediastinal silhouette",
+      "spine",
+      "stable",
+      "alignment"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "horizontal",
+      "stable",
+      "posterior wall of cardia of stomach",
+      "Spinecho",
+      "bony structure of thorax",
+      "appearance",
+      "airspace",
+      "Syndesmophyt",
+      "suspicious",
+      "permanent",
+      "Xanthom",
+      "left parietal lobe"
+    ],
+    "related_terms": [
+      "cardiac blur sign",
+      "ExamReassigned",
+      "Syndesmotische Schraube",
+      "anatomical structure",
+      "benign",
+      "XR-RF",
+      "age appropriate",
+      "vertical",
+      "Xenetix",
+      "anatomical line of bone"
+    ],
+    "similarity_scores": {
+      "airspace": 0.5926249623298645,
+      "Xanthom": 0.47614017128944397,
+      "Pneumothorax": 1.0000001192092896,
+      "appearance": 1.0,
+      "Syndesmophyt": 0.7864425182342529,
+      "left parietal lobe": 0.7151648998260498,
+      "bony structure of thorax": 0.7584715485572815,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "permanent": 0.48405998945236206,
+      "suspicious": 1.0000001192092896,
+      "Spinecho": 0.7487227916717529,
+      "stable": 1.0,
+      "horizontal": 0.49801599979400635
+    }
+  },
+  "run_id": "51c658e2",
+  "time_taken": 8.23,
+  "agent_times": {
+    "agents_1_2_parallel": 0.15,
+    "agent3": 0.26,
+    "agent4": 7.72
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

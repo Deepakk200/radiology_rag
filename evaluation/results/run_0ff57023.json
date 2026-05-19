@@ -1,0 +1,230 @@
+{
+  "summary": "The thoracic spine shows severe degenerative changes. There is a calcified granuloma identified in the right suprahilar region. The aorta is mildly tortuous and ectatic. There is asymmetric right apical smooth pleural thickening.",
+  "structured_output": {
+    "impression": "The thoracic spine shows severe degenerative changes. There is a calcified granuloma identified in the right suprahilar region. The aorta is mildly tortuous and ectatic. There is asymmetric right apical smooth pleural thickening.",
+    "plain_english": "The spine in your chest area shows signs of wear and tear. There is a small, calcified growth in the right upper lung area. Your aorta, which is the main blood vessel that carries blood from your heart, is slightly twisted and enlarged. There is some thickening of the pleura, which is the lining around your lungs, on the right side.",
+    "key_findings": [
+      "Severe degenerative changes of the thoracic spine",
+      "Calcified granuloma in the right suprahilar region",
+      "Mildly tortuous and ectatic aorta",
+      "Asymmetric right apical smooth pleural thickening"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6429,
+    "entity_overlap_score": 0.9476,
+    "combined_score": 0.7648,
+    "sentence_results": [
+      {
+        "sentence": "The thoracic spine shows severe degenerative changes",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6888
+      },
+      {
+        "sentence": "There is a calcified granuloma identified in the right suprahilar region",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.87
+      },
+      {
+        "sentence": "The aorta is mildly tortuous and ectatic",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7829
+      },
+      {
+        "sentence": "There is asymmetric right apical smooth pleural thickening",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8748
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "There is a calcified left upper lobe granuloma. No XXXX suspicious pulmonary mass or nodule is identified. There is no focal airspace consolidation. No pleural effusion or pneumothorax. The lungs remain hyperexpanded. Stable cardiomediastinal silhouette. Calcified mediastinal and hilar lymph XXXX are consistent with prior granulomatous disease. There are minimal degenerative changes of the spine.",
+      "Stable normal cardiac size and contour, unremarkable mediastinal silhouette. Normal pulmonary XXXX and interstitium. Lungs clear, no airspace disease, pleural effusion, or pneumothorax. No active/acute cardiopulmonary disease.",
+      "Minimal subsegmental atelectasis posteriorly. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size is normal. No focal consolidations. There are degenerative changes throughout the midlower thoracic spine. No pneumothorax or pleural effusion.",
+      "",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size is normal. No large effusions. No focal airspace opacities. No pneumothorax.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Calcific granulomas are present in the right upper lobe. The XXXX are unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "1574_IM-0374-1001.dcm",
+      "26_IM-1090-1001.dcm",
+      "2163_IM-0779-1001.dcm",
+      "518_IM-2131-1001.dcm",
+      "845_IM-2367-1001.dcm",
+      "1248_IM-0168-1001.dcm",
+      "3114_IM-1462-1001.dcm",
+      "1141_IM-0096-1001.dcm",
+      "3206_IM-1513-1001.dcm",
+      "1276_IM-0184-1001.dcm"
+    ],
+    "findings": [
+      "Minimal subsegmental atelectasis posteriorly",
+      "There is no focal airspace consolidation",
+      "No pneumothorax or pleural effusion",
+      "No focal airspace opacities",
+      "Stable cardiomediastinal silhouette",
+      "The heart is normal size",
+      "Calcific granulomas are present in the right upper lobe",
+      "Lungs are clear bilaterally",
+      "No pleural effusions or pneumothoraces",
+      "The cardiac contours are normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9690057039260864,
+      0.9678852558135986,
+      0.9672642946243286,
+      0.9647617340087891,
+      0.9643045663833618,
+      0.9639028906822205,
+      0.9623159766197205,
+      0.9620507955551147,
+      0.961431622505188,
+      0.9613175392150879
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Mild hyperexpansion of the lungs. Numerous bilateral rib deformities. No focal airspace disease. Heart size is normal. No pneumothorax or effusion. Large, flowing anterior endplate osteophytes of the thoracic spine.",
+      "The lungs are clear. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are normal. There are sclerotic lesions within the XXXX, better visualized on the comparison XXXX scan. There are several bilateral rib fractures with evidence of the callus formation. The appearance is similar to the prior chest radiograph.",
+      "Right lower lobe XXXX calcified granuloma. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine.",
+      "There is a XXXX 7 XXXX nodular density at the left lung base. Lungs are otherwise clear. The CT scan without IV contrast could be performed for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "There are several small calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are diffuse degenerative changes of the spine.",
+      "The lungs are clear. There are calcified granulomas. Heart size is normal. No pneumothorax. There are endplate changes in the spine.",
+      "The The cardiac silhouette and pulmonary vascularity are normal. Atherosclerotic changes are present in the thoracic aorta. The lungs are clear with no evidence of pleural effusion or pneumothorax . Deformity of multiple left anterior ribs are present from previous fractures. Lumbar scoliosis is noted.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There are calcified granulomas at the right perihilar regions appear stable. There are significant degenerative osteophytes of the thoracic spine also appear stable.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are several age-indeterminate left-sided rib fractures noted. There is a calcified right hilar lymph node. There basilar calcified granulomas. There minimal degenerative changes of the spine.",
+      "Stable appearance of lower cervical fusion XXXX. Heart size normal. No pneumothorax or pleural effusion. No focal airspace disease. Calcified nodules consistent with chronic granulomatous disease. Bony structures appear intact. DISH of the thoracic spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the thoracic spine. There is a calcified granuloma identified in the right suprahilar region. The aorta is mildly tortuous and ectatic. There is asymmetric right apical smooth pleural thickening. There are severe degenerative changes of the XXXX.",
+      "There are T-spine osteophytes. Small nodule projecting near the left heart XXXX is unchanged from XXXX and appears calcified. This XXXX represents a calcified granuloma. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are without focal consolidation, pneumothorax, or pleural effusion. Grossly unchanged appearance of calcified hilar lymph XXXX and scattered calcified granulomas. Stable degenerative changes in the spine.",
+      "Normal heart size. Aortic calcification. Granulomatous nodule left midlung, stable. No acute pulmonary abnormalities. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "Calcified mediastinal XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. Right lung calcified densities are unchanged from prior and indicate old granulomatous disease. Otherwise, the lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. Lateral view reveals mild degenerative changes of the thoracic spine.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. degenerative changes within the spine. There are expansile changes within the right clavicle which were seen on the previous XXXX/CT. Findings are consistent with changes of multiple myeloma.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is a stable calcified granuloma within the left lower lobe. There are stable chronic degenerative changes of the thoracic spine."
+    ],
+    "reranked_reports": [
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the thoracic spine. There is a calcified granuloma identified in the right suprahilar region. The aorta is mildly tortuous and ectatic. There is asymmetric right apical smooth pleural thickening. There are severe degenerative changes of the XXXX.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are several age-indeterminate left-sided rib fractures noted. There is a calcified right hilar lymph node. There basilar calcified granulomas. There minimal degenerative changes of the spine.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. degenerative changes within the spine. There are expansile changes within the right clavicle which were seen on the previous XXXX/CT. Findings are consistent with changes of multiple myeloma.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. Right lung calcified densities are unchanged from prior and indicate old granulomatous disease. Otherwise, the lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. Lateral view reveals mild degenerative changes of the thoracic spine.",
+      "The lungs are clear. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are normal. There are sclerotic lesions within the XXXX, better visualized on the comparison XXXX scan. There are several bilateral rib fractures with evidence of the callus formation. The appearance is similar to the prior chest radiograph."
+    ],
+    "key_findings": [
+      "The trachea is midline",
+      "The appearance is similar to the prior chest radiograph",
+      "There is a calcified granuloma identified in the right suprahilar region",
+      "Findings are consistent with changes of multiple myeloma",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "Lateral view reveals mild degenerative changes of the thoracic spine",
+      "The visualized bony structures reveal no acute abnormalities",
+      "There is no pneumothorax",
+      "There are severe degenerative changes of the XXXX",
+      "There are degenerative changes of the thoracic spine"
+    ],
+    "reranker_scores": [
+      2.145702362060547,
+      1.658170223236084,
+      1.2896380424499512,
+      0.6780744791030884,
+      0.3272193372249603
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "appearance",
+      "pleural effusion",
+      "subsegmental atelectasis",
+      "acute abnormalities",
+      "heart",
+      "right suprahilar region",
+      "degenerative",
+      "mild",
+      "bilaterally",
+      "minimal",
+      "trachea",
+      "thoracic spine",
+      "right upper lobe lungs",
+      "identified"
+    ],
+    "matched_concepts": [
+      "appearance",
+      "thoracic vertebral column",
+      "Vena trachealis",
+      "mild",
+      "Pleuritis",
+      "wall of heart",
+      "linear atelectasis",
+      "Supraaortalregion",
+      "minimal",
+      "neural network of upper lobe of right lung",
+      "male",
+      "degenerative brain disorder",
+      "bilateral",
+      "acute abdomen"
+    ],
+    "related_terms": [
+      "female",
+      "subsegmental",
+      "present",
+      "distal region of right supraspinatus",
+      "set of thoracic vertebrae",
+      "neural network of upper lobe of left lung",
+      "Degeneration",
+      "impression",
+      "Degenerative Erkrankung",
+      "benign"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.7844990491867065,
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "linear atelectasis": 0.6722579598426819,
+      "acute abdomen": 0.6703261137008667,
+      "wall of heart": 0.6370670795440674,
+      "Supraaortalregion": 0.7351583242416382,
+      "mild": 1.0,
+      "bilateral": 0.9176393151283264,
+      "minimal": 1.0,
+      "Vena trachealis": 0.817867636680603,
+      "thoracic vertebral column": 0.7975654006004333,
+      "neural network of upper lobe of right lung": 0.7451374530792236,
+      "male": 0.48393750190734863
+    }
+  },
+  "run_id": "0ff57023",
+  "time_taken": 14.61,
+  "agent_times": {
+    "agents_1_2_parallel": 0.25,
+    "agent3": 0.54,
+    "agent4": 13.58
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

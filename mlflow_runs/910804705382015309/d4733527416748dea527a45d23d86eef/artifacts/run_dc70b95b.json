@@ -1,0 +1,228 @@
+{
+  "summary": "The chest X-ray shows no pleural effusion or pneumothorax. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm. The lungs are otherwise clear with no focal airspace consolidation. The heart size is within normal limits.",
+  "structured_output": {
+    "impression": "The chest X-ray shows no pleural effusion or pneumothorax. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm. The lungs are otherwise clear with no focal airspace consolidation. The heart size is within normal limits.",
+    "plain_english": "The X-ray of your chest shows that there is no fluid or air in the space between your lungs and chest wall. However, there is a small, unclear spot in the top right part of your lung that is about 7 mm in size. The rest of your lungs look normal and there are no signs of pneumonia or infection. Your heart is also in a normal size.",
+    "key_findings": [
+      "No pleural effusion or pneumothorax",
+      "Poorly defined lung nodule in the right upper lobe",
+      "Lungs are otherwise clear with no focal airspace consolidation",
+      "Heart size is within normal limits"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8069,
+    "entity_overlap_score": 0.9478,
+    "combined_score": 0.8633,
+    "sentence_results": [
+      {
+        "sentence": "The chest X-ray shows no pleural effusion or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9466
+      },
+      {
+        "sentence": "There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6722
+      },
+      {
+        "sentence": "The lungs are otherwise clear with no focal airspace consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9211
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8842
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size is within normal limits.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. The heart size and cardiomediastinal silhouette are grossly unremarkable.",
+      "",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No nodules or adenopathy is identified.",
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax or pleural effusion. No suspicious focal air space opacity."
+    ],
+    "retrieved_image_ids": [
+      "2229_IM-0831-1001.dcm",
+      "367_IM-1826-1001.dcm",
+      "933_IM-2431-1001.dcm",
+      "3240_IM-1534-1001.dcm",
+      "1456_IM-0294-1001.dcm",
+      "2134_IM-0756-1001.dcm",
+      "2804_IM-1235-1001.dcm",
+      "2826_IM-1246-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "317_IM-1493-1001.dcm"
+    ],
+    "findings": [
+      "No visible pneumothorax",
+      "There is no focal consolidation",
+      "No visible pleural fluid",
+      "No large pleural effusions",
+      "The lungs are free of focal airspace disease",
+      "The heart size and cardiomediastinal silhouette are grossly unremarkable",
+      "No focal consolidation",
+      "Lower cervical degenerative arthritis",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "There are no nodules or masses"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9680864810943604,
+      0.9658186435699463,
+      0.9628759026527405,
+      0.9621229767799377,
+      0.9601216316223145,
+      0.9592368006706238,
+      0.9587897062301636,
+      0.9587388038635254,
+      0.9581878781318665,
+      0.9580236077308655
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lung volumes are XXXX. XXXX opacities are present in the angulate. No focal infiltrates. Heart size normal.",
+      "No pneumothorax. No large pleural effusions. Heart size is normal. No acute focal space opacities.",
+      "Lungs are XXXX. XXXX opacities are present in the left lung base. Heart size normal. Mediastinum normal.",
+      "No change lung XXXX. XXXX opacities are present in the right lower lobe. No focal infiltrates. Heart and mediastinum are unremarkable. Aorta normal.",
+      "Lungs remain clear and expanded. Heart and mediastinum normal.",
+      "Lung volumes are low. No infiltrates in the lungs. No pleural air collections. Sternotomy sutures and bypass graft markers are present. Heart size normal.",
+      "Normal cardiomediastinal contours. Lungs are clear bilaterally. No pneumothorax or pleural effusion.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal. XXXX-A-XXXX XXXX has its tip at the caval atrial junction.",
+      "The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.",
+      "No pleural effusion no pneumothorax. Normal cardiac contour. No focal consolidation. Lungs clear bilaterally.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. The patient was shielded.",
+      "Normal heart. Clear lungs. Stable calcified granuloma left midlung. No pneumothorax. No pleural effusion. Midline trachea.",
+      "2 images. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib. Otherwise, the lungs are clear. No pleural effusion or pneumothorax. Heart size is normal. Critical result notification documented through Primordial.",
+      "There are XXXX left upper lobe opacities. Lungs otherwise appear clear. No pleural effusion or pneumothorax. Heart size is as is within normal limits.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Lung volumes are low. No focal infiltrates. Heart and pulmonary XXXX normal. An indwelling catheter from the left has its tip at the superior XXXX XXXX.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC.",
+      "Lungs are clear. Heart is normal size. Trachea is midline. No pneumothorax. No large pleural effusion.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Trachea is midline. Normal heart. Clear lungs. No pneumothorax. No pleural effusion."
+    ],
+    "reranked_reports": [
+      "2 images. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib. Otherwise, the lungs are clear. No pleural effusion or pneumothorax. Heart size is normal. Critical result notification documented through Primordial.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. The patient was shielded.",
+      "There are XXXX left upper lobe opacities. Lungs otherwise appear clear. No pleural effusion or pneumothorax. Heart size is as is within normal limits.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax."
+    ],
+    "key_findings": [
+      "Otherwise, the lungs are clear",
+      "No suspicious pulmonary opacities",
+      "Lungs otherwise appear clear",
+      "There is a right chest XXXX with tip projecting over the lower SVC",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits",
+      "No pleural effusion or pneumothorax",
+      "There is no pleural effusion or pneumothorax",
+      "Heart size is as is within normal limits"
+    ],
+    "reranker_scores": [
+      -7.352024078369141,
+      -9.730142593383789,
+      -10.521142959594727,
+      -10.775369644165039,
+      -10.841218948364258
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "smaller",
+      "pleural effusion",
+      "opacity",
+      "heart size",
+      "right chest",
+      "pulmonary vascularity",
+      "pneumonia",
+      "focal consolidation",
+      "pleural fluid",
+      "exam",
+      "pneumothorax",
+      "focal air space",
+      "pneumothorax heart size",
+      "projecting",
+      "no suspicious"
+    ],
+    "matched_concepts": [
+      "focal enhancement",
+      "Pleuritis",
+      "Operkulum",
+      "Exam Opened",
+      "frontal projection",
+      "air containing",
+      "Pneumothorax",
+      "chest mass",
+      "suspicious",
+      "left side of chest",
+      "vascular",
+      "too small to characterize",
+      "viral pneumonia"
+    ],
+    "related_terms": [
+      "Spannungspneumothorax",
+      "ExamCancelled",
+      "pulmonary nodule",
+      "parenchymal opacification",
+      "Komplikation Pneumothorax",
+      "parietoacanthial projection",
+      "suspicious calcification",
+      "sporadic",
+      "acute interstitial pneumonia",
+      "Pleurapunktion"
+    ],
+    "similarity_scores": {
+      "too small to characterize": 0.6705290675163269,
+      "Pleuritis": 0.8084579706192017,
+      "Operkulum": 0.5423126220703125,
+      "chest mass": 0.6114511489868164,
+      "left side of chest": 0.8351635336875916,
+      "vascular": 0.6716591119766235,
+      "viral pneumonia": 0.8525113463401794,
+      "focal enhancement": 0.6507872343063354,
+      "Exam Opened": 0.7396974563598633,
+      "Pneumothorax": 0.7082245349884033,
+      "air containing": 0.6034939885139465,
+      "frontal projection": 0.5811033248901367,
+      "suspicious": 0.8703821897506714
+    }
+  },
+  "run_id": "dc70b95b",
+  "time_taken": 3.59,
+  "agent_times": {
+    "agents_1_2_parallel": 0.43,
+    "agent3": 0.88,
+    "agent4": 2.0
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

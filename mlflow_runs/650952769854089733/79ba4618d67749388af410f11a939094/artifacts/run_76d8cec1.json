@@ -1,0 +1,218 @@
+{
+  "summary": "The lungs are hypoinflated but clear, without evidence of infiltrate, pneumothorax, or effusion. The heart is normal in size and contour. There is no focal consolidation or destructive bone abnormality.",
+  "structured_output": {
+    "impression": "The lungs are hypoinflated but clear, without evidence of infiltrate, pneumothorax, or effusion. The heart is normal in size and contour. There is no focal consolidation or destructive bone abnormality.",
+    "key_findings": [
+      "Hypoinflated lungs",
+      "Clear lungs without infiltrate",
+      "No pneumothorax or effusion",
+      "Normal heart size and contour"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7082,
+    "entity_overlap_score": 0.9574,
+    "combined_score": 0.8079,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hypoinflated but clear, without evidence of infiltrate, pneumothorax, or effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7449
+      },
+      {
+        "sentence": "The heart is normal in size and contour",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5253
+      },
+      {
+        "sentence": "There is no focal consolidation or destructive bone abnormality",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8112
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart is normal in size. No focal consolidation, pleural effusion or pneumothorax. No acute or destructive bone abnormality.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hypoinflated but clear.",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and lung volumes. No pleural effusion.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are normal. There are sclerotic lesions within the XXXX, better visualized on the comparison XXXX scan. There are several bilateral rib fractures with evidence of the callus formation. The appearance is similar to the prior chest radiograph.",
+      "",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures show several old rib fractures unchanged in the prior study on the left.",
+      "The lungs are clear. There are calcified granulomas. Heart size is normal. No pneumothorax.",
+      "No pneumothorax or pleural effusion. Normal cardiac contour. Clear lungs bilaterally.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. The aorta is tortuous and ectatic. There are degenerative changes of the acromioclavicular joints. There degenerative changes of the spine. There is an IVC XXXX identified."
+    ],
+    "retrieved_image_ids": [
+      "801_IM-2335-1001.dcm",
+      "1568_IM-0371-1001.dcm",
+      "2807_IM-1237-1001.dcm",
+      "2592_IM-1084-1001.dcm",
+      "2578_IM-1078-1001.dcm",
+      "3823_IM-1930-1001.dcm",
+      "1121_IM-0080-1001.dcm",
+      "1266_IM-0179-1001.dcm",
+      "1039_IM-0030-1002.dcm",
+      "1004_IM-0005-1001.dcm"
+    ],
+    "findings": [
+      "The appearance is similar to the prior chest radiograph",
+      "There degenerative changes of the spine",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "There are degenerative changes of the acromioclavicular joints",
+      "There is no pleural effusion or pneumothorax",
+      "The heart is normal in size",
+      "There are calcified granulomas",
+      "No suspicious pulmonary mass or nodule is identified",
+      "No focal consolidation, pleural effusion or pneumothorax",
+      "No pneumothorax or pleural effusion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9755439162254333,
+      0.9754537343978882,
+      0.9749940633773804,
+      0.9746037125587463,
+      0.9745475053787231,
+      0.9736955761909485,
+      0.9734880328178406,
+      0.972726583480835,
+      0.9722158908843994,
+      0.9721870422363281
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart and mediastinum are stable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion."
+    ],
+    "key_findings": [
+      "The heart is normal in size and contour",
+      "The lungs are clear, without evidence of infiltrate",
+      "There is no pneumothorax or effusion"
+    ],
+    "reranker_scores": [
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242,
+      9.129850387573242
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "no focal consolidation",
+      "focal air space",
+      "pneumothorax",
+      "appearance",
+      "infiltrate",
+      "pulmonary mass",
+      "effusion",
+      "chest radiograph",
+      "opacity",
+      "acromioclavicular joints",
+      "spine",
+      "heart",
+      "pleural effusion",
+      "pneumonia",
+      "size"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "lung mass",
+      "Operkulum",
+      "Pleuritis",
+      "maximum size",
+      "material extrusion",
+      "Spinecho",
+      "air containing",
+      "appearance",
+      "focal enhancement",
+      "left acromioclavicular joint",
+      "chest radiology",
+      "wall of heart",
+      "Invasion",
+      "viral pneumonia"
+    ],
+    "related_terms": [
+      "excision",
+      "focal asymmetry",
+      "Ligamentum acromioclaviculare",
+      "Aorta",
+      "focal bulge",
+      "lymphoid interstitial pneumonia",
+      "Infiltrationsweg",
+      "Pleurapunktion",
+      "acute interstitial pneumonia",
+      "H vertebra"
+    ],
+    "similarity_scores": {
+      "focal enhancement": 0.5852034091949463,
+      "air containing": 0.6034939885139465,
+      "Pneumothorax": 1.0000001192092896,
+      "appearance": 1.0,
+      "Invasion": 0.5937312841415405,
+      "lung mass": 0.8759599924087524,
+      "material extrusion": 0.5952214002609253,
+      "chest radiology": 0.833389401435852,
+      "Operkulum": 0.5423126220703125,
+      "left acromioclavicular joint": 0.8609470129013062,
+      "Spinecho": 0.7487227916717529,
+      "wall of heart": 0.6370670795440674,
+      "Pleuritis": 0.7759748697280884,
+      "viral pneumonia": 0.8525113463401794,
+      "maximum size": 0.6791355013847351
+    }
+  },
+  "run_id": "76d8cec1",
+  "time_taken": 9.21,
+  "agent_times": {
+    "agents_1_2_parallel": 0.1,
+    "agent3": 0.26,
+    "agent4": 8.74
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

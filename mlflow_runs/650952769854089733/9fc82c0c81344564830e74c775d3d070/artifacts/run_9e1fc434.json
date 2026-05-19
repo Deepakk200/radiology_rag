@@ -1,0 +1,204 @@
+{
+  "summary": "The patient has a normal chest X-ray with clear and expanded lungs, a normal-sized heart, and an unremarkable mediastinum.",
+  "structured_output": {
+    "impression": "The patient has a normal chest X-ray with clear and expanded lungs, a normal-sized heart, and an unremarkable mediastinum.",
+    "key_findings": [
+      "Both lungs are clear and expanded.",
+      "Heart and mediastinum are normal.",
+      "No focal pulmonary consolidation, pleural effusion, or pneumothorax is present."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6301,
+    "entity_overlap_score": 0.9102,
+    "combined_score": 0.7421,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a normal chest X-ray with clear and expanded lungs, a normal-sized heart, and an unremarkable mediastinum",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6364
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax.",
+      "Low lung volumes. The trachea is midline. Negative for pneumothorax, pleural effusion or focal airspace consolidation. The heart size is normal. Mild degenerate change of the thoracic spine. Stable cholecystectomy clips in the right upper quadrant.",
+      "Cardiomediastinal silhouette stable and within normal limits for size with unchanged atherosclerosis and tortuosity thoracic aorta. There is no focal consolidation, pneumothorax, or effusion. No acute bony abnormality. Stable left proximal humeral enchondroma versus remote bony infarct. Stable multilevel degenerative disc disease of the thoracic spine. Calcified granuloma seen anteriorly on lateral view is stable since XXXX.",
+      "Chest: The heart is normal size with normal appearance of the cardia mediastinal silhouette. There is no focal airspace opacity, pleural effusion, or pneumothorax. There are mild degenerative changes and thoracic spine. Right knee: There are severe tricompartmental degenerative changes with obliteration of the joint spaces. There is no fracture or dislocation. Left knee: There is joint space loss most prominent in the medial compartment. The XXXX of lateral view and limits evaluation for an effusion or the patellofemoral joint space. There is no fracture or dislocation.",
+      "Low lung volumes. Normal heart size. The trachea is midline. Lungs are clear. No pneumothorax. No pleural effusion.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "The heart size and mediastinal contours appear within normal limits. There are low lung volumes with left basilar subsegmental atelectasis. No focal airspace consolidation, effusions or pneumothorax. No acute bony abnormalities.",
+      "Low lung volumes with bronchovascular crowding. Sequela of prior granulomatous disease. Otherwise lungs clear. Heart size normal. Stable severe L1 XXXX deformity.",
+      "There are no acute osseous abnormalities. Soft tissue structures are within normal limits. Normal heart size and hilar vascular markings. The lungs are clear without focal area of consolidation, pleural effusion, pneumothorax."
+    ],
+    "retrieved_image_ids": [
+      "1824_IM-0535-1001.dcm",
+      "3818_IM-1925-1001.dcm",
+      "3777_IM-1894-1001.dcm",
+      "3804_IM-1914-1001.dcm",
+      "3966_IM-2028-1001.dcm",
+      "314_IM-1477-1001.dcm",
+      "2466_IM-0997-1001.dcm",
+      "2402_IM-0951-1001.dcm",
+      "1119_IM-0080-1001.dcm",
+      "3664_IM-1822-1001.dcm"
+    ],
+    "findings": [
+      "Otherwise lungs clear",
+      "Calcified granuloma seen anteriorly on lateral view is stable since XXXX",
+      "Heart and mediastinum normal",
+      "Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax",
+      "Mild degenerate change of the thoracic spine",
+      "No acute bony abnormality",
+      "Bony thorax is unremarkable",
+      "The trachea is midline",
+      "The XXXX of lateral view and limits evaluation for an effusion or the patellofemoral joint space",
+      "Negative for pneumothorax, pleural effusion or focal airspace consolidation"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9737515449523926,
+      0.9732608199119568,
+      0.9730825424194336,
+      0.9723410606384277,
+      0.9714562892913818,
+      0.9714063405990601,
+      0.9712939262390137,
+      0.9708432555198669,
+      0.9705089926719666,
+      0.9696753621101379
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "key_findings": [
+      "The heart is normal in size",
+      "The mediastinum is unremarkable"
+    ],
+    "reranker_scores": [
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875,
+      8.370086669921875
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinum",
+      "stable",
+      "effusion",
+      "midline",
+      "xxxx heart",
+      "bony thorax",
+      "size",
+      "thoracic spine no",
+      "focal airspace consolidation",
+      "mild degenerate",
+      "trachea",
+      "calcified granuloma",
+      "negative",
+      "pleural effusion",
+      "xxxx"
+    ],
+    "matched_concepts": [
+      "Pleuritis",
+      "maximum size",
+      "airspace",
+      "negative",
+      "stable",
+      "wall of heart",
+      "material extrusion",
+      "Xanthom",
+      "bony structure of thorax",
+      "Vena trachealis",
+      "degenerated",
+      "mid-level",
+      "Mediastinum",
+      "thoracic vertebral column",
+      "Granulomatose"
+    ],
+    "related_terms": [
+      "positive",
+      "medium",
+      "focal enhancement",
+      "enlarged",
+      "Pleuraraum",
+      "XR-RF",
+      "Xanthom",
+      "mild",
+      "definite",
+      "B line"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 1.0,
+      "stable": 1.0,
+      "material extrusion": 0.5952214002609253,
+      "mid-level": 0.6091389060020447,
+      "wall of heart": 0.4922601878643036,
+      "bony structure of thorax": 0.8836028575897217,
+      "maximum size": 0.6791355013847351,
+      "thoracic vertebral column": 0.7518901824951172,
+      "airspace": 0.5926249623298645,
+      "degenerated": 0.7702301740646362,
+      "Vena trachealis": 0.817867636680603,
+      "Granulomatose": 0.6522895097732544,
+      "negative": 1.0000001192092896,
+      "Pleuritis": 0.7759748697280884,
+      "Xanthom": 0.47614017128944397
+    }
+  },
+  "run_id": "9e1fc434",
+  "time_taken": 2.34,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.4,
+    "agent4": 1.57
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

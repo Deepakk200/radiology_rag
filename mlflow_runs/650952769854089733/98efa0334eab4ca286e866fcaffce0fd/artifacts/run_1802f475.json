@@ -1,0 +1,238 @@
+{
+  "summary": "The presence of calcified right paratracheal lymph nodes is noted. The lungs are mildly hypoinflated without focal consolidation. Aorta is atherosclerotic. Postoperative changes are seen in the left humerus and right humeral internal fixation. Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette.",
+  "structured_output": {
+    "impression": "The presence of calcified right paratracheal lymph nodes is noted. The lungs are mildly hypoinflated without focal consolidation. Aorta is atherosclerotic. Postoperative changes are seen in the left humerus and right humeral internal fixation. Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette.",
+    "key_findings": [
+      "Calcified right paratracheal lymph nodes",
+      "Mildly hypoinflated lungs",
+      "Atherosclerotic aorta",
+      "Postoperative changes in left humerus",
+      "Right humeral internal fixation"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9364,
+    "entity_overlap_score": 0.9537,
+    "combined_score": 0.9433,
+    "sentence_results": [
+      {
+        "sentence": "The presence of calcified right paratracheal lymph nodes is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4759
+      },
+      {
+        "sentence": "The lungs are mildly hypoinflated without focal consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6384
+      },
+      {
+        "sentence": "Aorta is atherosclerotic",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6447
+      },
+      {
+        "sentence": "Postoperative changes are seen in the left humerus and right humeral internal fixation",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4966
+      },
+      {
+        "sentence": "Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6297
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The heart is normal in size. The mediastinum is stable. Calcified right paratracheal lymph XXXX are seen. Aorta is atherosclerotic. The lungs are mildly hypoinflated without focal consolidation. There is no pleural effusion.",
+      "The lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable.",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. There are XXXX multilevel degenerative changes of the thoracic spine.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. There is right greater than left biapical bullous emphysema. No focal consolidation, pleural effusion, or pneumothorax identified. There are XXXX degenerative changes of the thoracic spine.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX and soft tissues are unremarkable.",
+      "Lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette. There are postoperative changes of cervical spine fusion."
+    ],
+    "retrieved_image_ids": [
+      "1503_IM-0329-5001.dcm",
+      "3612_IM-1785-1001.dcm",
+      "2993_IM-1380-1001.dcm",
+      "782_IM-2324-1001.dcm",
+      "3241_IM-1534-1001.dcm",
+      "3628_IM-1796-1001.dcm",
+      "3521_IM-1719-4001.dcm",
+      "1467_IM-0302-1001.dcm",
+      "510_IM-2126-1001.dcm",
+      "982_IM-2470-1001.dcm"
+    ],
+    "findings": [
+      "There is no pneumothorax or large pleural effusion",
+      "Calcified right paratracheal lymph XXXX are seen",
+      "There is right greater than left biapical bullous emphysema",
+      "The lungs are clear bilaterally",
+      "Cervical vertebral XXXX is partially visible at the top of the radiographs",
+      "Pulmonary vascularity is within normal limits",
+      "The cardiomediastinal contours are within normal limits",
+      "No XXXX focal airspace consolidation or pleural effusion",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "The cardiomediastinal silhouette is normal in size and contour"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9335399270057678,
+      0.9278503656387329,
+      0.927524209022522,
+      0.9268248081207275,
+      0.9267897605895996,
+      0.9265186190605164,
+      0.9254195690155029,
+      0.9250726699829102,
+      0.9246903657913208,
+      0.9239209890365601
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Acromioclavicular arthritis is present, XXXX severe.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. Arthritic changes are seen throughout the spine and both XXXX.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures show several old rib fractures unchanged in the prior study on the left.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is an old healed fracture through the right 8th rib.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrate healed, remote bilateral rib fractures without acute abnormality.",
+      "Lucency crosses the 10th left posterior rib. Visualized portions of the thoracic spine are unremarkable. Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion.",
+      "Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Postsurgical changes of the cervical spine are present.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality. A right humeral intramedullary XXXX is noted incidentally, without evidence of XXXX complicating features.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. There is no pleural effusion or pneumothorax. Old right-sided rib deformities are noted.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes in the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is no pulmonary nodule identified. There is a left humerus prosthesis partly demonstrated.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. First rib fracture not well demonstrated on XXXX study..",
+      "The lungs are clear. Heart and pulmonary XXXX appear normal. The pleural spaces are clear and mediastinal contours are normal. Nodular density overlying the anterior left 4th rib XXXX represents a healing rib fracture.",
+      "There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation XXXX is noted.",
+      "There is a single calcified granuloma in the right lung base. The lungs are otherwise grossly clear bilaterally. There is no pneumothorax or pleural effusion. Cardiac and mediastinal silhouettes are normal. There are cholecystectomy clips in the right upper quadrant of the abdomen. Small T-spine osteophytes are noted.",
+      "The lungs are clear. No pleural effusion is seen. The heart and mediastinum are normal. Arthritic changes of the spine are present."
+    ],
+    "reranked_reports": [
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation XXXX is noted.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. There is no pleural effusion or pneumothorax. Old right-sided rib deformities are noted.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "Lucency crosses the 10th left posterior rib. Visualized portions of the thoracic spine are unremarkable. Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion."
+    ],
+    "key_findings": [
+      "Mediastinal contours are normal",
+      "There is no pleural effusion or pneumothorax",
+      "Lucency crosses the 10th left posterior rib",
+      "There is no pneumothorax or large pleural effusion",
+      "Right humeral internal fixation XXXX is noted",
+      "Visualized portions of the thoracic spine are unremarkable",
+      "old left rib fractures",
+      "The lungs are otherwise clear",
+      "Old right-sided rib deformities are noted",
+      "No focal airspace consolidation"
+    ],
+    "reranker_scores": [
+      7.786766529083252,
+      7.351421356201172,
+      6.664646625518799,
+      6.601131916046143,
+      5.776780128479004
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace",
+      "pneumothorax",
+      "right humeral internal fixation",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "cardiomediastinal contours",
+      "radiographs",
+      "left biapical",
+      "visible",
+      "visualized portions",
+      "lucency",
+      "bilaterally cervical",
+      "lungs",
+      "pulmonary vascularity"
+    ],
+    "matched_concepts": [
+      "left humerus",
+      "airspace",
+      "cervical intertransversarius",
+      "Pneumothorax",
+      "obscured",
+      "white lung",
+      "segment of central retinal vein",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "vascular",
+      "lucent-centered",
+      "left biceps brachii",
+      "Pleuritis",
+      "Attribut Radiographieverfahren",
+      "visual system"
+    ],
+    "related_terms": [
+      "EducationSearch",
+      "left transverse humeral ligament",
+      "Lungenhilus",
+      "left second anterior cervical intertransversarius",
+      "clear",
+      "Pleuraraum",
+      "left second posterior cervical intertransversarius",
+      "anterior surface of right humerus",
+      "interstitial lung disease",
+      "Digitale Radiographie"
+    ],
+    "similarity_scores": {
+      "airspace": 0.7190420627593994,
+      "Pneumothorax": 1.0000001192092896,
+      "left humerus": 0.7252236008644104,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "segment of central retinal vein": 0.5810155868530273,
+      "Attribut Radiographieverfahren": 0.7075024843215942,
+      "left biceps brachii": 0.6810764074325562,
+      "obscured": 0.7198985815048218,
+      "visual system": 0.49477797746658325,
+      "lucent-centered": 0.7891427874565125,
+      "cervical intertransversarius": 0.7901893854141235,
+      "white lung": 0.7236806154251099,
+      "vascular": 0.6716591119766235
+    }
+  },
+  "run_id": "1802f475",
+  "time_taken": 9.13,
+  "agent_times": {
+    "agents_1_2_parallel": 0.21,
+    "agent3": 0.51,
+    "agent4": 8.2
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

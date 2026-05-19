@@ -1,0 +1,235 @@
+{
+  "summary": "The lungs are clear without evidence of acute infiltrate or effusion. The cardio-mediastinal silhouette is normal. There is no pneumothorax. Mild degenerative changes are noted about the thoracolumbar junction. The mediastinum is unremarkable.",
+  "structured_output": {
+    "impression": "The lungs are clear without evidence of acute infiltrate or effusion. The cardio-mediastinal silhouette is normal. There is no pneumothorax. Mild degenerative changes are noted about the thoracolumbar junction. The mediastinum is unremarkable.",
+    "key_findings": [
+      "Clear lungs",
+      "Normal cardio-mediastinal silhouette",
+      "No pneumothorax",
+      "Mild degenerative changes about the thoracolumbar junction"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6365,
+    "entity_overlap_score": 0.9562,
+    "combined_score": 0.7644,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are clear without evidence of acute infiltrate or effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6615
+      },
+      {
+        "sentence": "The cardio-mediastinal silhouette is normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8242
+      },
+      {
+        "sentence": "There is no pneumothorax",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7703
+      },
+      {
+        "sentence": "Mild degenerative changes are noted about the thoracolumbar junction",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5712
+      },
+      {
+        "sentence": "The mediastinum is unremarkable",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6823
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Normal heart. Clear lungs. Stable calcified granuloma left midlung. No pneumothorax. No pleural effusion. Midline trachea.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size upper limits of normal, predominantly left ventricular contour (XXXX visualized on lateral projection), pulmonary vascularity within normal limits. .",
+      "There is mild cardiomegaly. The aorta is tortuous. There is XXXX opacities noted in the right lower lobe, XXXX subsegmental atelectasis. There is no pneumothorax or effusion. No displaced rib fractures. If there is high clinical concern, consider dedicated rib views for further evaluation.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. Atherosclerotic calcifications of the aortic XXXX are again seen. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "PA and lateral views of the chest were obtained. The heart is normal in size. Mediastinal contours are within normal limits. The lungs are clear. There is no pleural effusion or pneumothorax.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is identified.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion."
+    ],
+    "retrieved_image_ids": [
+      "1596_IM-0387-1001.dcm",
+      "1657_IM-0432-2002.dcm",
+      "3867_IM-1960-1001.dcm",
+      "3773_IM-1891-1001.dcm",
+      "2066_IM-0701-1001.dcm",
+      "90_IM-2407-1001.dcm",
+      "3028_IM-1403-1001.dcm",
+      "2820_IM-1244-1001.dcm",
+      "1956_IM-0623-1001.dcm",
+      "2694_IM-1165-1001.dcm"
+    ],
+    "findings": [
+      "PA and lateral views of the chest were obtained",
+      "There is no pleural effusion or pneumothorax",
+      "Pulmonary vascularity is within normal limits",
+      "There is mild cardiomegaly",
+      "Atherosclerotic calcifications of the aortic XXXX are again seen",
+      "Heart size and mediastinal contour are within normal limits",
+      "The cardiomediastinal contours are within normal limits",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "If there is high clinical concern, consider dedicated rib views for further evaluation",
+      "There are degenerative changes of the spine"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9714688658714294,
+      0.9714637398719788,
+      0.9616701006889343,
+      0.9608652591705322,
+      0.9607696533203125,
+      0.9588740468025208,
+      0.958477258682251,
+      0.9583821892738342,
+      0.9580200910568237,
+      0.9578585028648376
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction.",
+      "Cardiomediastinal contour and pulmonary vascularity within normal limits. Clear lungs. No pleural effusion or pneumothorax. Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view. Left-sided rib deformities consistent with old fractures. Mild degenerative changes about the thoracolumbar junction.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Normal heart. Clear lungs. Trachea midline. Scoliosis of lower thoracic spine. Degenerative changes of thoracic spine.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Thoracic spondylosis.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrates stable mild multilevel degenerative disc disease of the thoracolumbar spine as well as chronic left-sided rib fractures without acute abnormality.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. XXXX XXXX of the spine.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Prior cholecystectomy",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Mild XXXX XXXX curvature thoracolumbar junction.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The heart size and cardiomediastinal silhouette are normal. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. There are numerous calcified granuloma in the right perihilar region. There are multilevel degenerative changes in the thoracic spine.",
+      "The The cardiac silhouette and pulmonary vascularity are normal. Atherosclerotic changes are present in the thoracic aorta. The lungs are clear with no evidence of pleural effusion or pneumothorax . Deformity of multiple left anterior ribs are present from previous fractures. Lumbar scoliosis is noted.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. No acute bony abnormalities. There are stable anterior wedge XXXX deformities of 2 midthoracic vertebral bodies.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation. There is levoscoliosis of the thoracic spine.",
+      "Trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. There is dextroscoliosis of the lower thoracic spine.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis."
+    ],
+    "reranked_reports": [
+      "Trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. There is dextroscoliosis of the lower thoracic spine.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrates stable mild multilevel degenerative disc disease of the thoracolumbar spine as well as chronic left-sided rib fractures without acute abnormality.",
+      "Cardiomediastinal contour and pulmonary vascularity within normal limits. Clear lungs. No pleural effusion or pneumothorax. Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view. Left-sided rib deformities consistent with old fractures. Mild degenerative changes about the thoracolumbar junction.",
+      "The The cardiac silhouette and pulmonary vascularity are normal. Atherosclerotic changes are present in the thoracic aorta. The lungs are clear with no evidence of pleural effusion or pneumothorax . Deformity of multiple left anterior ribs are present from previous fractures. Lumbar scoliosis is noted.",
+      "The heart size and cardiomediastinal silhouette are normal. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. There are numerous calcified granuloma in the right perihilar region. There are multilevel degenerative changes in the thoracic spine."
+    ],
+    "key_findings": [
+      "Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view",
+      "Cardio mediastinal silhouette is unremarkable",
+      "The lungs are clear bilaterally",
+      "Left-sided rib deformities consistent with old fractures",
+      "There are multilevel degenerative changes in the thoracic spine",
+      "Deformity of multiple left anterior ribs are present from previous fractures",
+      "The lungs are clear without evidence of acute infiltrate or effusion",
+      "The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax",
+      "There is no pneumothorax",
+      "Visualized osseous structures of the thorax demonstrates stable mild multilevel degenerative disc disease of the thoracolumbar spine as well as chronic left-sided rib fractures without acute abnormality"
+    ],
+    "reranker_scores": [
+      5.676535606384277,
+      5.316625118255615,
+      3.9601755142211914,
+      3.532536506652832,
+      2.3918509483337402
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "identified",
+      "left-sided rib",
+      "focal airspace",
+      "evidence",
+      "thorax",
+      "heart size",
+      "pneumothorax",
+      "cardio mediastinal",
+      "calcifications",
+      "aortic xxxx",
+      "pleural effusion",
+      "effusion",
+      "mediastinal contour",
+      "upper lumbar vertebra"
+    ],
+    "matched_concepts": [
+      "second lumbar vertebra",
+      "airspace",
+      "Pneumothorax",
+      "degenerative brain disorder",
+      "Pleuritis",
+      "male",
+      "posterior rib",
+      "material extrusion",
+      "Mediastinaldrainage",
+      "chest mass",
+      "test",
+      "Thorax",
+      "Aortitis",
+      "calcified"
+    ],
+    "related_terms": [
+      "present",
+      "Degeneration",
+      "fifth lumbar vertebra",
+      "ventricular volume",
+      "fourth lumbar vertebra",
+      "Kontusion",
+      "Pleuraraum",
+      "female thorax",
+      "Komplikation Pneumothorax",
+      "Mediastinalraum"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "male": 0.48393750190734863,
+      "posterior rib": 0.7113344669342041,
+      "airspace": 0.7190420627593994,
+      "test": 0.5190060138702393,
+      "Thorax": 1.0,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "calcified": 0.8679707050323486,
+      "Aortitis": 0.7744861245155334,
+      "Pleuritis": 0.7759748697280884,
+      "material extrusion": 0.5952214002609253,
+      "second lumbar vertebra": 0.8717812299728394
+    }
+  },
+  "run_id": "200ce1af",
+  "time_taken": 10.24,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.51,
+    "agent4": 9.29
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

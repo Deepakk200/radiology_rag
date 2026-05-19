@@ -1,0 +1,237 @@
+{
+  "summary": "The cardiomediastinal silhouette is normal. The lungs are clear without focal airspace opacity or pleural effusion. There is a hiatal hernia with soft tissue projecting behind the mediastinum. The osseous structures are intact. The heart size and mediastinal silhouette are within normal limits for contour.",
+  "structured_output": {
+    "impression": "The cardiomediastinal silhouette is normal. The lungs are clear without focal airspace opacity or pleural effusion. There is a hiatal hernia with soft tissue projecting behind the mediastinum. The osseous structures are intact. The heart size and mediastinal silhouette are within normal limits for contour.",
+    "key_findings": [
+      "Normal cardiomediastinal silhouette",
+      "Clear lungs without focal airspace opacity or pleural effusion",
+      "Hiatal hernia with soft tissue projecting behind the mediastinum",
+      "Intact osseous structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.7006,
+    "entity_overlap_score": 0.9496,
+    "combined_score": 0.8002,
+    "sentence_results": [
+      {
+        "sentence": "The cardiomediastinal silhouette is normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6395
+      },
+      {
+        "sentence": "The lungs are clear without focal airspace opacity or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4368
+      },
+      {
+        "sentence": "There is a hiatal hernia with soft tissue projecting behind the mediastinum",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8511
+      },
+      {
+        "sentence": "The osseous structures are intact",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8058
+      },
+      {
+        "sentence": "The heart size and mediastinal silhouette are within normal limits for contour",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.5813
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size with normal appearance of the cardiomediastinal silhouette. There is a hiatal hernia with soft tissue projecting behind the mediastinum. The lungs are clear without focal airspace opacity, pleural effusion, pneumothorax. The osseous structures are intact.",
+      "No focal consolidation. No visualized pneumothorax. No pleural effusions. Heart size normal. The cardiomediastinal silhouette is unremarkable.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "",
+      "",
+      "Normal cardiomediastinal silhouette. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no pneumothorax. There is no acute bony abnormality seen. Mild degenerative changes of the spine.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax, pleural effusion or suspicious focal air space opacity.",
+      "",
+      "No pleural effusion, pneumothorax or focal airspace opacities. Cardiomediastinal silhouette is within normal limits. The trachea is midline. No free subdiaphragmatic air. The included osseous structures are grossly intact.",
+      "No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact."
+    ],
+    "retrieved_image_ids": [
+      "2296_IM-0876-1001.dcm",
+      "2008_IM-0658-1001.dcm",
+      "575_IM-2173-1001.dcm",
+      "480_IM-2104-1001.dcm",
+      "1949_IM-0617-0001.dcm",
+      "1030_IM-0024-1001.dcm",
+      "2152_IM-0772-1001.dcm",
+      "915_IM-2418-2002.dcm",
+      "708_IM-2271-1001.dcm",
+      "1812_IM-0525-1001.dcm"
+    ],
+    "findings": [
+      "The trachea is midline",
+      "There are no XXXX of a large pleural effusion",
+      "Mild degenerative changes of the spine",
+      "Stable calcified granuloma in the left lung",
+      "Heart size and pulmonary vascularity within normal limits, visualized osseous structures appear intact",
+      "The heart is normal in size with normal appearance of the cardiomediastinal silhouette",
+      "There is no pneumothorax",
+      "The lungs are clear without focal airspace opacity, pleural effusion, pneumothorax",
+      "There is no acute bony abnormality seen",
+      "The cardiomediastinal silhouette is unremarkable"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9780806303024292,
+      0.9730492830276489,
+      0.972841203212738,
+      0.9721434712409973,
+      0.9714311361312866,
+      0.9709682464599609,
+      0.9705103635787964,
+      0.9704484343528748,
+      0.9704146981239319,
+      0.9701411128044128
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidation or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal in size and contour. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidations or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal and unchanged compared to prior examination. Lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal in contour and unchanged in comparison to prior exams. The lungs are clear with no evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pleural effusion or pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "Normal heart and mediastinum. Clear lungs. Trachea is midline. No pneumothorax. No pleural effusion. Radiopaque foreign body overlying left chest.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "Normal heart size. The lungs are clear without pneumothorax or large pleural effusion. The trachea is midline and XXXX.",
+      "No pleural effusion, pneumothorax or focal airspace opacities. Cardiomediastinal silhouette is within normal limits. The trachea is midline. No free subdiaphragmatic air. The included osseous structures are grossly intact.",
+      "Surgical clips within the right upper quadrant. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact. The trachea and XXXX pulmonary bronchi are unremarkable."
+    ],
+    "reranked_reports": [
+      "No pleural effusion, pneumothorax or focal airspace opacities. Cardiomediastinal silhouette is within normal limits. The trachea is midline. No free subdiaphragmatic air. The included osseous structures are grossly intact.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidations or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidation or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "Surgical clips within the right upper quadrant. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pleural effusion or pneumothorax. The visualized bony structures reveal no acute abnormalities."
+    ],
+    "key_findings": [
+      "The lungs are clear, without evidence of focal consolidation or pleural effusion",
+      "There is no pleural effusion or pneumothorax",
+      "The trachea is midline",
+      "The visualized bony structures reveal no acute abnormalities",
+      "Cardiomediastinal silhouette is within normal limits",
+      "The lungs are clear, without evidence of focal consolidations or pleural effusion",
+      "The lungs are clear, without evidence of focal infiltrate or effusion",
+      "Surgical clips within the right upper quadrant",
+      "XXXX are unremarkable",
+      "The included osseous structures are grossly intact"
+    ],
+    "reranker_scores": [
+      5.38844633102417,
+      5.136415004730225,
+      4.971310138702393,
+      4.886452674865723,
+      4.676216125488281
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "degenerative changes",
+      "focal consolidations",
+      "focal airspace",
+      "evidence",
+      "visualized bony structures",
+      "focal infiltrate",
+      "surgical clips",
+      "heart",
+      "pneumothorax",
+      "trachea",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "effusion"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "focal enhancement",
+      "Pneumothorax",
+      "focal",
+      "bony structure of thorax",
+      "degenerative brain disorder",
+      "preoperative",
+      "Vena trachealis",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "wall of heart",
+      "material extrusion",
+      "test",
+      "mid-level",
+      "Pleuritis"
+    ],
+    "related_terms": [
+      "focal enhancement",
+      "Degeneration",
+      "Kontusion",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "Tracheobronchialbaum",
+      "Setzen eines Clips",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax",
+      "posterior surface of cardia of stomach"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "degenerative brain disorder": 0.6440116167068481,
+      "focal enhancement": 0.6452624797821045,
+      "airspace": 0.7190420627593994,
+      "test": 0.5190060138702393,
+      "bony structure of thorax": 0.6450297832489014,
+      "focal": 0.7516306042671204,
+      "preoperative": 0.5164439678192139,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 1.0000001192092896,
+      "Vena trachealis": 0.817867636680603,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "material extrusion": 0.5952214002609253
+    }
+  },
+  "run_id": "6f6c3250",
+  "time_taken": 10.4,
+  "agent_times": {
+    "agents_1_2_parallel": 0.25,
+    "agent3": 0.5,
+    "agent4": 9.43
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

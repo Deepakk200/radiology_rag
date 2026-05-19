@@ -1,0 +1,179 @@
+{
+  "summary": "The patient has a moderate right-sided pleural effusion, partially loculated, and a moderate left pleural effusion. There is bibasilar airspace disease possibly due to passive atelectasis. The cardiac silhouette is mildly enlarged. A large hiatal hernia is also present.",
+  "structured_output": {
+    "impression": "The patient has a moderate right-sided pleural effusion, partially loculated, and a moderate left pleural effusion. There is bibasilar airspace disease possibly due to passive atelectasis. The cardiac silhouette is mildly enlarged. A large hiatal hernia is also present.",
+    "key_findings": [
+      "Moderate right-sided pleural effusion, partially loculated",
+      "Moderate left pleural effusion",
+      "Bibasilar airspace disease possibly due to passive atelectasis",
+      "Mildly enlarged cardiac silhouette",
+      "Large hiatal hernia"
+    ],
+    "confidence": "MEDIUM",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9024,
+    "entity_overlap_score": 0.9493,
+    "combined_score": 0.9212,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a moderate right-sided pleural effusion, partially loculated, and a moderate left pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6779
+      },
+      {
+        "sentence": "There is bibasilar airspace disease possibly due to passive atelectasis",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7937
+      },
+      {
+        "sentence": "The cardiac silhouette is mildly enlarged",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6169
+      },
+      {
+        "sentence": "A large hiatal hernia is also present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9255
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There is stable cardiomegaly with XXXX pulmonary vascular congestion and probable mild interstitial edema. There are bilateral pleural effusions with bibasilar airspace disease, right greater than left. There is no pneumothorax. There are no acute bony findings.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "Heart is large. Pulmonary XXXX are engorged. Bibasilar interstitial infiltrates and bilateral costophrenic XXXX blunting are present.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiac silhouette is moderately enlarged with a cardiothoracic ratio of 16.2/24.7. Diffuse coarse interstitial opacity seen throughout the lungs with perihilar and lower lobe predominance. There is right greater than left bibasilar consolidation. There are small pleural effusions, right larger than left. No evidence of pneumothorax. Dense atherosclerotic calcification seen involving the thoracic and upper abdominal aorta.",
+      "There is bilateral lower lung airspace disease. There are small to moderate sized bilateral pleural effusions, left greater than right. There is no pneumothorax. Mediastinal silhouette normal. Calcified left hilar lymph XXXX.",
+      "Rotated examination. Tortuous aorta. Moderate right-sided pleural effusion, small left sided. No pneumothorax. Mixed nodular interstitial opacities distributed through bilateral lungs, right greater than left. Cardiomediastinal silhouette is mildly enlarged. Obliquely oriented left humeral neck fracture, transverse, with 5 mm displacement of the distal fragment. Limited evaluation of the aorto iliac stent. No cavitary lesion to suggest. active tuberculosis. Large hiatal hernia.",
+      "There is a moderate layering left pleural effusion, grossly stable. There is a moderate right pleural effusion, which is partially loculated. There is some pleural fluid tracking along the right XXXX fissure. There is bibasilar airspace disease, possibly passive atelectasis. No pneumothorax is identified. Heart size is within normal limits. Right PICC tip is at the SVC. There are mild degenerative changes of the spine.",
+      "Bilateral pleural effusions, left small, right moderate in size, abnormal opacities in the adjacent lung bases. Limited assessment of heart size due to obscured margins, stable mediastinal contours.",
+      "There is a focal area of opacity in the right midlung zone. This was not present on the recent prior study. There is prominence of the pulmonary markings throughout and there are small bilateral pleural effusions. The heart is not significantly enlarged. There is a prosthetic valve. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Soft tissue neck. The airway is XXXX. No laryngeal edema. Laryngeal XXXX intact. Cervical spine intact. Chest. The heart is large. Diffuse parahilar and alveolar consolidations are present. Bilateral costophrenic XXXX blunting is present.",
+      "There is interval removal of the tracheostomy tube and right subclavian central venous catheter. The cardiac silhouette is mildly enlarged. There are XXXX XXXX pulmonary opacities with blunting of the bilateral costophrenic XXXX, on the right greater than left, with pleural thickening versus loculated pleural fluid along the peripheral aspect of the right upper lobe. Right perihilar opacities. No pneumothorax identified.",
+      "There is stable cardiomegaly. Right pleural effusion is slightly increased in size. Pulmonary vasculature is persistently enlarged. Prominent interstitium is stable. No XXXX focal infiltrate. No pneumothorax. Visualized osseous structures intact.",
+      "Unchanged cardiomegaly. There is continued interstitial prominence bilaterally. Unchanged vascular appearance. There is patchy retrocardiac opacity. Negative for pneumothorax.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. There low lung volumes. There is pulmonary vascular congestion and indistinctness. Bibasilar airspace disease is also present. Probable XXXX left pleural effusion. No evidence of pneumothorax. Cardiac silhouette is upper lungs are normally accentuated due to low lung volumes.",
+      "Low lung volumes. Stable ectasia of the thoracic aorta. Stable right upper mediastinal Bilateral small pleural effusions and bibasilar airspace opacities. The heart size and mediastinal silhouette are within normal limits for contour. No pneumothorax. Stable wedging of the anterior thoracic vertebral bodies.",
+      "Cardiomegaly. Interstitial opacities consistent with edema in the lower lobes. No pneumothorax. No large pleural effusion.",
+      "The cardiac silhouette is mildly enlarged. Mediastinal contours are within normal limits. The pulmonary vasculaturity is increased. There is large right-sided pleural effusion and probable underlying associated compressive atelectasis. Mild perihilar XXXX opacities, XXXX edema. No pneumothorax is seen.",
+      "The heart is large. In the interval, pulmonary venous engorgement has developed. Also, bibasilar interstitial infiltrates are present.",
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection. Stable cardiomegaly and features of CABG. Interval XXXX removal of left PICC line, no pneumothorax."
+    ],
+    "reranked_reports": [
+      "There is interval removal of the tracheostomy tube and right subclavian central venous catheter. The cardiac silhouette is mildly enlarged. There are XXXX XXXX pulmonary opacities with blunting of the bilateral costophrenic XXXX, on the right greater than left, with pleural thickening versus loculated pleural fluid along the peripheral aspect of the right upper lobe. Right perihilar opacities. No pneumothorax identified.",
+      "There is a moderate layering left pleural effusion, grossly stable. There is a moderate right pleural effusion, which is partially loculated. There is some pleural fluid tracking along the right XXXX fissure. There is bibasilar airspace disease, possibly passive atelectasis. No pneumothorax is identified. Heart size is within normal limits. Right PICC tip is at the SVC. There are mild degenerative changes of the spine.",
+      "Rotated examination. Tortuous aorta. Moderate right-sided pleural effusion, small left sided. No pneumothorax. Mixed nodular interstitial opacities distributed through bilateral lungs, right greater than left. Cardiomediastinal silhouette is mildly enlarged. Obliquely oriented left humeral neck fracture, transverse, with 5 mm displacement of the distal fragment. Limited evaluation of the aorto iliac stent. No cavitary lesion to suggest. active tuberculosis. Large hiatal hernia.",
+      "XXXX onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection. Stable cardiomegaly and features of CABG. Interval XXXX removal of left PICC line, no pneumothorax.",
+      "There is stable cardiomegaly with XXXX pulmonary vascular congestion and probable mild interstitial edema. There are bilateral pleural effusions with bibasilar airspace disease, right greater than left. There is no pneumothorax. There are no acute bony findings."
+    ],
+    "key_findings": [
+      "No pneumothorax identified",
+      "No pneumothorax is identified",
+      "There is a moderate layering left pleural effusion, grossly stable",
+      "Moderate right-sided pleural effusion, small left sided",
+      "Obliquely oriented left humeral neck fracture, transverse, with 5 mm displacement of the distal fragment",
+      "Stable cardiomegaly and features of CABG",
+      "Right perihilar opacities",
+      "There is interval removal of the tracheostomy tube and right subclavian central venous catheter",
+      "Interval XXXX removal of left PICC line, no pneumothorax",
+      "Heart size is within normal limits"
+    ],
+    "reranker_scores": [
+      0.7284857034683228,
+      -4.134549617767334,
+      -4.491814613342285,
+      -5.760585784912109,
+      -5.927164554595947
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "left",
+      "small left",
+      "stable",
+      "heart size",
+      "venous catheter",
+      "displacement",
+      "right-sided",
+      "pleural effusion",
+      "stable cardiomegaly",
+      "picc line",
+      "interval",
+      "transverse",
+      "cabg",
+      "obliquely",
+      "xxxx"
+    ],
+    "matched_concepts": [
+      "obliques view",
+      "left",
+      "B line",
+      "stable",
+      "Pleuritis",
+      "displaced",
+      "mid myocardium",
+      "anatomical transverse plane",
+      "chest mass",
+      "non-tunneled central venous catheter",
+      "Talg",
+      "left side",
+      "Xanthom",
+      "continuous"
+    ],
+    "related_terms": [
+      "left",
+      "uncertain",
+      "left lateral ventricle",
+      "Kerley C lines",
+      "left uncus",
+      "tunneled central venous catheter",
+      "left teres minor",
+      "Xenetix",
+      "straight line sign",
+      "shifted"
+    ],
+    "similarity_scores": {
+      "left": 0.7351844906806946,
+      "stable": 1.0,
+      "chest mass": 0.6114511489868164,
+      "non-tunneled central venous catheter": 0.8190147876739502,
+      "displaced": 0.7871612310409546,
+      "left side": 0.7934181094169617,
+      "Pleuritis": 0.7759748697280884,
+      "mid myocardium": 0.4857763648033142,
+      "B line": 0.6018246412277222,
+      "continuous": 0.4565761089324951,
+      "anatomical transverse plane": 0.7094002962112427,
+      "Talg": 0.5432194471359253,
+      "obliques view": 0.7920759916305542,
+      "Xanthom": 0.47614017128944397
+    }
+  },
+  "run_id": "6082e1e1",
+  "time_taken": 9.62,
+  "agent_times": {
+    "agents_1_2_parallel": 0.37,
+    "agent3": 0.28,
+    "agent4": 8.9
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

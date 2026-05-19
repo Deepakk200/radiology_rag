@@ -1,0 +1,224 @@
+{
+  "summary": "Atelectasis is present in the left lower lobe, likely representing scarring. Cardiomegaly and central pulmonary vascular prominence are noted. No pneumothorax, pleural effusion, or focal consolidation are identified.",
+  "structured_output": {
+    "impression": "Atelectasis is present in the left lower lobe, likely representing scarring. Cardiomegaly and central pulmonary vascular prominence are noted. No pneumothorax, pleural effusion, or focal consolidation are identified.",
+    "key_findings": [
+      "Atelectasis in the left lower lobe",
+      "Cardiomegaly",
+      "Central pulmonary vascular prominence"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.4754,
+    "entity_overlap_score": 0.922,
+    "combined_score": 0.654,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis is present in the left lower lobe, likely representing scarring",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.9191
+      },
+      {
+        "sentence": "Cardiomegaly and central pulmonary vascular prominence are noted",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.7084
+      },
+      {
+        "sentence": "No pneumothorax, pleural effusion, or focal consolidation are identified",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8773
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There has been interval performance of CABG with multiple XXXX sternotomy XXXX, surgical clips, and CABG markers. All of the XXXX sternotomy XXXX are broken, and a fragment at a sternotomy XXXX appears to XXXX within the left posterior pleural space. Stable cardiomegaly and central pulmonary vascular prominence. No focal consolidation, pneumothorax, or effusion. Relative elevation of the left hemidiaphragm noted. No acute bony abnormality.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The lateral images limited secondary to motion artifact. No focal consolidation, large pneumothorax or large pleural effusion. Heart size normal. XXXX unremarkable.",
+      "The lungs demonstrate low lung volumes but are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Mild streaky opacities in the left upper lobe on frontal projection are XXXX atelectatic or scar. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Lungs are clear. No focal infiltrate. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. There has been a XXXX XXXX sternotomy. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax or pleural effusion.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. Small pleural effusion is identified."
+    ],
+    "retrieved_image_ids": [
+      "3502_IM-1707-1001.dcm",
+      "3765_IM-1884-1001.dcm",
+      "1895_IM-0581-1001.dcm",
+      "1085_IM-0059-1001.dcm",
+      "1267_IM-0179-1001.dcm",
+      "988_IM-2474-1001.dcm",
+      "3705_IM-1851-1001-0001.dcm",
+      "1799_IM-0519-1001.dcm",
+      "1400_IM-0256-1001.dcm",
+      "2747_IM-1198-1001.dcm"
+    ],
+    "findings": [
+      "No suspicious pulmonary opacities",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion",
+      "No pleural effusion or pneumothorax",
+      "There has been a XXXX XXXX sternotomy",
+      "Stable cardiomegaly and central pulmonary vascular prominence",
+      "Normal cardiomediastinal silhouette",
+      "There is no pleural effusion or pneumothorax",
+      "No acute bony abnormality",
+      "No focal airspace disease"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9614561200141907,
+      0.959709882736206,
+      0.9595019221305847,
+      0.9590864181518555,
+      0.9589407444000244,
+      0.9585767984390259,
+      0.9565101265907288,
+      0.9562287926673889,
+      0.9542629718780518,
+      0.9541270136833191
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Redemonstration of the left basilar patchy atelectasis, unchanged from last exam. Lungs are otherwise clear. No evidence of pneumothorax or pleural effusions present. There is a focal calcified nodules in the left upper lung, stable in appearance from XXXX of XXXX. The cardiomediastinal silhouette is unremarkable. No suspicion bony destruction identified.",
+      "There is a stable closure device projected over the heart. The heart and mediastinum are otherwise normal. There is stable XXXX scarring of left mid lung. The lungs are otherwise clear. There is no infiltrate, effusion, mass or pneumothorax.",
+      "There is no focal consolidation, pleural effusion, or pneumothorax. Stable left lower lobe scarring. Normal heart size and pulmonary vascularity. There are degenerative changes of the thoracic spine noted.",
+      "Stable appearance of chest with no findings of disease progression. Heart and mediastinum stable configuration. Stable elevation of left hemidiaphragm. Lungs clear of consolidation. No pneumothorax or pleural effusion. Bony thorax intact. Minimal spondylosis of the lower thoracic spine.",
+      "This is a stable normal cardiomediastinal silhouette. The lungs are mildly hyperexpanded. Some blunting of the left costophrenic XXXX XXXX represent scarring or atelectasis. No large pneumothorax or effusion. There are no acute osseous abnormalities.",
+      "Apparent scarring within the lingula. Lungs are otherwise clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "The heart is normal in size and contour. There is a focal area of scarring or XXXX atelectasis identified in the lingula. The lungs are otherwise clear without focal infiltrate. There is no pneumothorax or effusion.",
+      "There is a XXXX 7 XXXX nodular density at the left lung base. Lungs are otherwise clear. The CT scan without IV contrast could be performed for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The heart is normal in size. The mediastinum is stable. The aorta is atherosclerotic. XXXX airspace disease within the left lower lung. The remainder of the lungs are clear. There is no pleural effusion or pneumothorax. Surgical clips overlying the right breast.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Prominent left epicardial fat XXXX.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal. Old rib fractures, healed. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+      "Heart size upper limits of normal. Small amount of left basilar airspace disease. The right lung is clear. There are no cavitary lesions seen. No pneumothorax. No pleural effusions.",
+      "The parenchymal scar in the left lower lobe is unchanged in the interval. No XXXX infiltrates or masses in the lungs. Heart and mediastinum are normal.",
+      "Normal heart size and mediastinal contours. Calcified aortic XXXX. XXXX opacities in the left lung base, XXXX atelectasis. The lateral view shows a XXXX left pleural effusion. No focal airspace consolidation. No pneumothorax. Stable bilateral apical pleural capping.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. Prominent pericardial fat XXXX is again noted. There is a stable granuloma overlying a lower thoracic vertebral body. The XXXX are unremarkable.",
+      "The cardiac silhouette, upper mediastinum and pulmonary vasculature are within normal limits. There is no acute pulmonary consolidation, large effusion or pneumothorax. There is minimal left basilar atelectasis. There are small bilateral pulmonary nodules measure approximately 5 mm in size in the right midlung and left upper lung XXXX. These are not well appreciated on the lateral projection.",
+      "There are stable postoperative changes of left thoracotomy and left upper lobectomy. The lungs are clear. No focal airspace consolidation. No suspicious pulmonary mass or nodule is seen. There is no pleural effusion or pneumothorax. Stable elevation of the left hemidiaphragm. Normal heart size and mediastinal contour.",
+      "The bony thorax is intact and the heart size is normal. The lung XXXX are free of infiltrate and there is no pleural effusion. We again note the left hilar calcifications that are unchanged from the prior studies.",
+      "There is S-shaped thoracolumbar scoliosis. There are T-spine osteophytes. XXXX opacity in the left lower lobe XXXX represents atelectasis or scarring. There is no pneumothorax. There is no large pleural effusion. The cardiomediastinal silhouette is within normal limits. There is no lobar pneumonia. There are calcified hilar lymph XXXX.",
+      "There are numerous surgical clips at the thoracic inlet. Small areas of XXXX scarring are seen in the left base. The lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal."
+    ],
+    "reranked_reports": [
+      "Normal heart size and mediastinal contours. Calcified aortic XXXX. XXXX opacities in the left lung base, XXXX atelectasis. The lateral view shows a XXXX left pleural effusion. No focal airspace consolidation. No pneumothorax. Stable bilateral apical pleural capping.",
+      "Redemonstration of the left basilar patchy atelectasis, unchanged from last exam. Lungs are otherwise clear. No evidence of pneumothorax or pleural effusions present. There is a focal calcified nodules in the left upper lung, stable in appearance from XXXX of XXXX. The cardiomediastinal silhouette is unremarkable. No suspicion bony destruction identified.",
+      "There is S-shaped thoracolumbar scoliosis. There are T-spine osteophytes. XXXX opacity in the left lower lobe XXXX represents atelectasis or scarring. There is no pneumothorax. There is no large pleural effusion. The cardiomediastinal silhouette is within normal limits. There is no lobar pneumonia. There are calcified hilar lymph XXXX.",
+      "There is a stable closure device projected over the heart. The heart and mediastinum are otherwise normal. There is stable XXXX scarring of left mid lung. The lungs are otherwise clear. There is no infiltrate, effusion, mass or pneumothorax.",
+      "There are stable postoperative changes of left thoracotomy and left upper lobectomy. The lungs are clear. No focal airspace consolidation. No suspicious pulmonary mass or nodule is seen. There is no pleural effusion or pneumothorax. Stable elevation of the left hemidiaphragm. Normal heart size and mediastinal contour."
+    ],
+    "key_findings": [
+      "Calcified aortic XXXX",
+      "There are stable postoperative changes of left thoracotomy and left upper lobectomy",
+      "There is a focal calcified nodules in the left upper lung, stable in appearance from XXXX of XXXX",
+      "Stable elevation of the left hemidiaphragm",
+      "No suspicious pulmonary mass or nodule is seen",
+      "Redemonstration of the left basilar patchy atelectasis, unchanged from last exam",
+      "There is no pleural effusion or pneumothorax",
+      "XXXX opacity in the left lower lobe XXXX represents atelectasis or scarring",
+      "The lungs are otherwise clear",
+      "There is no large pleural effusion"
+    ],
+    "reranker_scores": [
+      3.656691551208496,
+      2.3957300186157227,
+      1.9276188611984253,
+      1.7800259590148926,
+      1.5999391078948975
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "redemonstration",
+      "left upper",
+      "pulmonary mass",
+      "lungs",
+      "scarring",
+      "calcified aortic xxxx",
+      "postoperative",
+      "exam",
+      "stable",
+      "central pulmonary vascular",
+      "normal cardiomediastinal silhouette",
+      "pleural effusion",
+      "focal consolidation",
+      "left basilar",
+      "left hemidiaphragm"
+    ],
+    "matched_concepts": [
+      "rechter Hippocampus",
+      "left basilic vein",
+      "surgical scar",
+      "stable",
+      "posterior wall of cardia of stomach",
+      "Hemidiaphragma",
+      "left side",
+      "vascular calcification",
+      "Exam Opened",
+      "lung mass",
+      "Pleuritis",
+      "white lung",
+      "focal enhancement",
+      "preoperative",
+      "vascular"
+    ],
+    "related_terms": [
+      "pulmonary nodule",
+      "Exam Markup",
+      "posterior surface of cardia of stomach",
+      "chest mass",
+      "focal",
+      "left hemiscrotum",
+      "solid pulmonary nodule",
+      "pre-aortic",
+      "continuous imaging",
+      "ExamCancelled"
+    ],
+    "similarity_scores": {
+      "rechter Hippocampus": 0.47457700967788696,
+      "left side": 0.7924095392227173,
+      "lung mass": 0.8759599924087524,
+      "white lung": 0.7236806154251099,
+      "surgical scar": 0.7115809917449951,
+      "vascular calcification": 0.6491744518280029,
+      "preoperative": 0.8664848804473877,
+      "Exam Opened": 0.7396974563598633,
+      "stable": 1.0,
+      "vascular": 0.6547427177429199,
+      "posterior wall of cardia of stomach": 0.5425577163696289,
+      "Pleuritis": 0.7759748697280884,
+      "focal enhancement": 0.6507872343063354,
+      "left basilic vein": 0.6726969480514526,
+      "Hemidiaphragma": 0.8347761034965515
+    }
+  },
+  "run_id": "04cc89f3",
+  "time_taken": 1.2,
+  "agent_times": {
+    "agents_1_2_parallel": 0.12,
+    "agent3": 0.4,
+    "agent4": 0.5
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

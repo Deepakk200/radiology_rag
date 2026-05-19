@@ -1,0 +1,224 @@
+{
+  "summary": "The lungs are clear without focal infiltrate or pleural effusion. There is no pneumothorax. A moderate hiatal hernia is present, unchanged from prior.",
+  "structured_output": {
+    "impression": "The lungs are clear without focal infiltrate or pleural effusion. There is no pneumothorax. A moderate hiatal hernia is present, unchanged from prior.",
+    "key_findings": [
+      "Clear lungs without focal infiltrate or pleural effusion",
+      "No pneumothorax",
+      "Moderate hiatal hernia"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7732,
+    "entity_overlap_score": 0.9356,
+    "combined_score": 0.8382,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are clear without focal infiltrate or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5329
+      },
+      {
+        "sentence": "There is no pneumothorax",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5409
+      },
+      {
+        "sentence": "A moderate hiatal hernia is present, unchanged from prior",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.872
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. There is no pneumothorax, pleural effusion, or focal air space consolidation. Mild basilar atelectasis. Increased density the lung bases, favored this attenuation from overlying breast shadows.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. There is right middle lobe airspace disease, may reflect atelectasis or pneumonia. No pleural effusion. No pneumothorax. Elevated right hemidiaphragm.",
+      "Mediastinal contours are normal. Blunting of the left costophrenic XXXX. Increased interstitial opacities.. There is no pneumothorax or large pleural effusion.",
+      "Frontal and lateral views. The cardiac silhouette is on the upper limits normal for size. Interstitial opacities are persistent at both lung bases. Calcified granulomas are also identified. XXXX compared to the previous CT scan, there has been no significant interval change. No developing airspace opacity, or pneumothorax.",
+      "Cardiomediastinal silhouette is stable and within normal limits. There is improved lung volumes bilaterally with persistent bibasilar atelectatic opacities, without focal consolidation, pneumothorax, or effusion. No acute bony abnormality identified.",
+      "",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute osseus abnormality. Large hiatal hernia.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2242_IM-0840-1001.dcm",
+      "1565_IM-0368-1001.dcm",
+      "590_IM-2185-2001.dcm",
+      "401_IM-2051-1001.dcm",
+      "2409_IM-0955-1001.dcm",
+      "491_IM-2111-1001.dcm",
+      "705_IM-2268-1001.dcm",
+      "1543_IM-0353-1001.dcm",
+      "494_IM-2114-1001.dcm",
+      "1016_IM-0013-1001.dcm"
+    ],
+    "findings": [
+      "Heart size within normal limits",
+      "There is right middle lobe airspace disease, may reflect atelectasis or pneumonia",
+      "No pleural effusion, no pneumothorax",
+      "There is no pneumothorax or large pleural effusion",
+      "The cardiac silhouette is on the upper limits normal for size",
+      "The lungs are well aerated",
+      "The cardiomediastinal silhouette is normal in size and configuration",
+      "Calcified granulomas are also identified",
+      "Pulmonary vascularity is normal",
+      "PA and lateral views of the chest were obtained"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9541993737220764,
+      0.9481457471847534,
+      0.9467664957046509,
+      0.9437217712402344,
+      0.9428125619888306,
+      0.9326782822608948,
+      0.9318474531173706,
+      0.9306309223175049,
+      0.9301304817199707,
+      0.9297680854797363
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Right middle lobe calcified granuloma is unchanged. Heart and mediastinum unchanged. No change hiatus hernia.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute osseus abnormality. Large hiatal hernia.",
+      "Mediastinum is stable. Retrocardiac lucency XXXX represents a large hiatal hernia, unchanged from prior. The lungs are clear, without focal infiltrate or pleural effusion. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities. Stable thoracic XXXX deformity.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal and unchanged compared to prior examination. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. There is hiatal hernia.",
+      "There is a 22 x 14 mm calcified nodule in the left lower lobe. A moderate hiatal hernia is present. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. There is a stable calcified granuloma in the right lower lobe. A hiatal hernia is present that is unchanged from the prior study. XXXX are grossly unremarkable.",
+      "The heart size and pulmonary vascularity appear within normal limits. A large hiatal hernia is noted. The lungs are free of focal airspace disease. No pneumothorax or pleural effusion is seen. Degenerative changes are present in the spine.",
+      "Lumbar and are low. No infiltrates. Heart size normal. A large hiatal hernia is present. An age-indeterminate XXXX fracture is present in the lower thoracic vertebra. Scoliosis is present in the thoracic and thoracolumbar spine.",
+      "Lungs are relatively clear. Heart size normal. Unfolded aorta. Moderate hiatal hernia. T-spine osteophytes and DISH.",
+      "Normal heart size. Clear lungs. No pneumothorax. No pleural effusion. There is opacity at the base of the mediastinum which is XXXX a hiatal hernia.",
+      "The heart and mediastinal contours are unchanged. There is a moderate hiatal hernia. The lungs are clear without focal infiltrate. No effusion or pneumothorax.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Large hiatal hernia is present. Osteopenia and degenerative changes are present in the spine. Vascular calcification is noted. Degenerative changes are present in the right shoulder.",
+      "The heart is normal in size with normal appearance of the cardiomediastinal silhouette. There is a hiatal hernia with soft tissue projecting behind the mediastinum. The lungs are clear without focal airspace opacity, pleural effusion, pneumothorax. The osseous structures are intact.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal. Old rib fractures, healed. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact. Small hiatal hernia.",
+      "Heart size within normal limits. Mild XXXX left upper lobe atelectasis or scarring. No pneumothorax or pleural effusion. Tortuous aorta. Hiatal hernia.",
+      "[<Heart size and pulmonary vascularity within normal limits. There is a large hiatal hernia seen projecting in the retrocardiac region. This is XXXX from prior examination. There is associated atelectasis in the left lung base. No pleural effusion or pneumothorax is identified.",
+      "The heart is top normal in size. The mediastinum is stable. Surgical clips again seen overlying the superior mediastinum.There is an retrocardiac density compatible hiatal hernia. The lungs are mildly hypoinflated. No acute infiltrate or pleural effusion are seen.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Pulmonary vascularity is unremarkable. Morgagni hernia, stable. Lungs are expanded and clear of air space disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels.",
+      "The heart is normal in size. Mild fullness of the left hilum, small interval change from prior exam. Lucencies throughout the chest XXXX representing emphysematous change. Scattered bilateral calcified granulomas. No pneumothorax. Large hiatal hernia, increased from prior exam."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Right middle lobe calcified granuloma is unchanged. Heart and mediastinum unchanged. No change hiatus hernia.",
+      "The heart and mediastinal contours are unchanged. There is a moderate hiatal hernia. The lungs are clear without focal infiltrate. No effusion or pneumothorax.",
+      "Mediastinum is stable. Retrocardiac lucency XXXX represents a large hiatal hernia, unchanged from prior. The lungs are clear, without focal infiltrate or pleural effusion. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities. Stable thoracic XXXX deformity.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Pulmonary vascularity is unremarkable. Morgagni hernia, stable. Lungs are expanded and clear of air space disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels.",
+      "The heart is normal in size with normal appearance of the cardiomediastinal silhouette. There is a hiatal hernia with soft tissue projecting behind the mediastinum. The lungs are clear without focal airspace opacity, pleural effusion, pneumothorax. The osseous structures are intact."
+    ],
+    "key_findings": [
+      "Retrocardiac lucency XXXX represents a large hiatal hernia, unchanged from prior",
+      "There is no pneumothorax",
+      "Right middle lobe calcified granuloma is unchanged",
+      "Visualized bony structures reveal no acute abnormalities",
+      "The heart is normal in size with normal appearance of the cardiomediastinal silhouette",
+      "Both lungs are clear and expanded",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance",
+      "There is a hiatal hernia with soft tissue projecting behind the mediastinum",
+      "Negative for pneumothorax or pleural effusion",
+      "Morgagni hernia, stable"
+    ],
+    "reranker_scores": [
+      2.173097848892212,
+      0.7935619950294495,
+      0.7731778621673584,
+      0.4063737988471985,
+      -0.442501038312912
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "lateral views",
+      "pneumothorax",
+      "heart size",
+      "appearance",
+      "soft tissue",
+      "right middle lobe calcified granuloma",
+      "hiatal hernia",
+      "cardiomediastinal silhouette",
+      "upper",
+      "cardiac silhouette",
+      "atelectasis",
+      "mediastinum",
+      "configuration",
+      "retrocardiac lucency xxxx",
+      "stable"
+    ],
+    "matched_concepts": [
+      "cardiac blur sign",
+      "Pneumothorax",
+      "Atelektase",
+      "stable",
+      "posterior wall of cardia of stomach",
+      "deployed",
+      "central lucency sign",
+      "Hernia ischiadica",
+      "appearance",
+      "lower",
+      "Mediastinum",
+      "Granulomatosis with polyangiitis",
+      "breast tissue",
+      "lateral view",
+      "chest mass"
+    ],
+    "related_terms": [
+      "external granular layer of right occipital lobe",
+      "mid-level",
+      "aortenbedingte Dysphagie",
+      "hinteres Mediastinum",
+      "incarcerated hernia",
+      "basal zone of heart",
+      "intracardiac",
+      "transmesenteric hernia",
+      "uncertain",
+      "true lateral view"
+    ],
+    "similarity_scores": {
+      "lateral view": 0.9709856510162354,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "appearance": 1.0,
+      "breast tissue": 0.7453675270080566,
+      "Granulomatosis with polyangiitis": 0.6079444885253906,
+      "Hernia ischiadica": 0.6754207611083984,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "lower": 0.6409934759140015,
+      "cardiac blur sign": 0.6262970566749573,
+      "Atelektase": 0.6568937301635742,
+      "Mediastinum": 1.0,
+      "deployed": 0.47186821699142456,
+      "central lucency sign": 0.5168677568435669,
+      "stable": 1.0
+    }
+  },
+  "run_id": "7261efe6",
+  "time_taken": 9.4,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.26,
+    "agent4": 8.89
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

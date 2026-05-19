@@ -1,0 +1,181 @@
+{
+  "summary": "There is bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right. The right lung is grossly clear. There is scarring or subsegmental atelectasis at the right lung base and airspace disease consistent with pneumonia in the left lower lobe. Atelectasis and consolidation are also present.",
+  "structured_output": {
+    "impression": "There is bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right. The right lung is grossly clear. There is scarring or subsegmental atelectasis at the right lung base and airspace disease consistent with pneumonia in the left lower lobe. Atelectasis and consolidation are also present.",
+    "plain_english": "Your lungs have some areas of inflammation and fluid buildup, which can be a sign of infection. The right lung looks normal, but the left lung has some areas of inflammation and fluid. There are also some areas of the lung that are not expanding properly, which can be a sign of scarring or blockage. Additionally, there is a sign of pneumonia in the left lower lobe of the lung.",
+    "key_findings": [
+      "Bilateral lower lung airspace disease",
+      "Small to moderate sized bilateral pleural effusions, left greater than right",
+      "Scarring or subsegmental atelectasis at the right lung base",
+      "Airspace disease consistent with pneumonia in the left lower lobe"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6776,
+    "entity_overlap_score": 0.9571,
+    "combined_score": 0.7894,
+    "sentence_results": [
+      {
+        "sentence": "There is bilateral lower lung airspace disease with small to moderate sized bilateral pleural effusions, left greater than right",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8708
+      },
+      {
+        "sentence": "The right lung is grossly clear",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5426
+      },
+      {
+        "sentence": "There is scarring or subsegmental atelectasis at the right lung base and airspace disease consistent with pneumonia in the left lower lobe",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5109
+      },
+      {
+        "sentence": "Atelectasis and consolidation are also present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9132
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Feeding tube passes below the left hemidiaphragm. Left subclavian central line tip is at the upper SVC. Shunt tubing courses along the anterior left hemithorax. There is grossly stable left lower lobe consolidation. Stable mild residual medial right basilar airspace disease. There is no pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification. There are diffuse degenerative changes of the spine.",
+      "Redemonstration of colonic interposition overlying the mediastinum. There are increased bibasilar airspace opacities, left greater than right. No pneumothorax or large pleural effusion.",
+      "Stable cardiomediastinal silhouette. There has been interval removal of right chest tube with increased elevation of the right hemidiaphragm and XXXX right basilar atelectasis. Left basilar consolidation and pleural effusions seen. No XXXX focal consolidation or pneumothorax. There is a stable left PICC with tip overlying the mid SVC and large XXXX feeding tube courses below the diaphragm.",
+      "Consolidation and costophrenic XXXX blunting persists in both lower lobes. Heart and pulmonary XXXX remain normal. No XXXX infiltrates.",
+      "Consolidation and some atelectasis are present in the left lower lobe. Patchy interstitial infiltrates are also present in the right lower lobe. Bilateral costophrenic XXXX blunting is present. Heart and pulmonary XXXX are normal.",
+      "There is obscuration of the left hemidiaphragm, suggesting left retrocardiac airspace disease. This is not identified in the lateral view, which is limited by rotation. No evidence for effusion.",
+      "Cardiac silhouette is enlarged but unchanged. There is left-sided XXXX central line with a XXXX lumen. Poly vasculature is within normal limits. Mediastinum is normal. Bibasilar opacity, left greater than right is appreciated. No pneumothorax.",
+      "Overall low lung lines. There is scarring or subsegmental atelectasis at the right lung base. In the left lower lobe there is airspace disease consistent with pneumonia. No pneumothorax. Heart and mediastinum are stable given the lung volumes. Degenerative changes in the spine.",
+      "Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal.",
+      "Large left lower lobe opacity is present. There does not appear to be significant mediastinal shift. There is no pneumothorax. The cardiac silhouette is not definitively identified and not fully evaluated. The mediastinal contours are unremarkable.",
+      "The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged in the interval. No XXXX infiltrates. Heart size remains large. Tracheostomy tube remains in the trachea. A right central line has its tip at the superior XXXX XXXX.",
+      "There is a left base opacity. The right lung is grossly clear. Heart size is normal. Left venous catheter with tip in the right atrium. There is no pneumothorax.",
+      "Lung volumes are low. Bibasilar consolidation and bilateral costophrenic XXXX blunting are present. Heart size normal. Pulmonary XXXX normal. Shunt tubing traverses the entire image from top to XXXX.",
+      "The opacity at the left lung base appears stable from prior exam. There is elevation of the left hemidiaphragm is stable. The cardiomediastinal silhouette is enlarged but unchanged. XXXX sternotomy XXXX are again noted. There is a large amount of XXXX distending the stomach, which incidentally was also seen on prior exam of 3 years ago. There is no pneumothorax.",
+      "The opacity at the left lung base appears stable from prior exam. There is elevation of the left hemidiaphragm is stable. The cardiomediastinal silhouette is enlarged but unchanged. XXXX sternotomy XXXX are again noted. There is a large amount of XXXX distending the stomach, which incidentally was also seen on prior exam of 3 years ago. There is no pneumothorax.",
+      "There is blunting of the left costophrenic XXXX compatible with a moderate to large left pleural fluid collection. There are areas of airspace opacity within the left lung base which may represent atelectasis or infiltrate. Minimal bandlike atelectasis within the right lung base. Heart size is normal. Left-sided tunneled catheter terminates at the caval atrial junction. Right IJ venous catheter terminates at the proximal SVC.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. There low lung volumes. There is pulmonary vascular congestion and indistinctness. Bibasilar airspace disease is also present. Probable XXXX left pleural effusion. No evidence of pneumothorax. Cardiac silhouette is upper lungs are normally accentuated due to low lung volumes.",
+      "There is bilateral lower lung airspace disease. There are small to moderate sized bilateral pleural effusions, left greater than right. There is no pneumothorax. Mediastinal silhouette normal. Calcified left hilar lymph XXXX.",
+      "Heart is large. Pulmonary XXXX are engorged. Bibasilar interstitial infiltrates and bilateral costophrenic XXXX blunting are present.",
+      "Soft tissue neck. The airway is XXXX. No laryngeal edema. Laryngeal XXXX intact. Cervical spine intact. Chest. The heart is large. Diffuse parahilar and alveolar consolidations are present. Bilateral costophrenic XXXX blunting is present."
+    ],
+    "reranked_reports": [
+      "There is bilateral lower lung airspace disease. There are small to moderate sized bilateral pleural effusions, left greater than right. There is no pneumothorax. Mediastinal silhouette normal. Calcified left hilar lymph XXXX.",
+      "Overall low lung lines. There is scarring or subsegmental atelectasis at the right lung base. In the left lower lobe there is airspace disease consistent with pneumonia. No pneumothorax. Heart and mediastinum are stable given the lung volumes. Degenerative changes in the spine.",
+      "There is a left base opacity. The right lung is grossly clear. Heart size is normal. Left venous catheter with tip in the right atrium. There is no pneumothorax.",
+      "Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal.",
+      "Redemonstration of colonic interposition overlying the mediastinum. There are increased bibasilar airspace opacities, left greater than right. No pneumothorax or large pleural effusion."
+    ],
+    "key_findings": [
+      "Right costophrenic XXXX is blunted",
+      "Heart and mediastinum are stable given the lung volumes",
+      "The right lung is grossly clear",
+      "There are increased bibasilar airspace opacities, left greater than right",
+      "Overall low lung lines",
+      "Degenerative changes in the spine",
+      "Left venous catheter with tip in the right atrium",
+      "There is no pneumothorax",
+      "Redemonstration of colonic interposition overlying the mediastinum",
+      "Mediastinal silhouette normal"
+    ],
+    "reranker_scores": [
+      2.07936692237854,
+      1.2584152221679688,
+      -1.6167229413986206,
+      -3.365910530090332,
+      -4.079824447631836
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "lung",
+      "left greater",
+      "right atrium",
+      "degenerative",
+      "increased",
+      "bibasilar airspace",
+      "volumes",
+      "redemonstration",
+      "colonic interposition",
+      "mediastinum",
+      "spine left venous catheter",
+      "right lung",
+      "mediastinal silhouette normal heart",
+      "right costophrenic",
+      "right"
+    ],
+    "matched_concepts": [
+      "left",
+      "neural network of right atrium",
+      "horizontal fissure of right lung",
+      "airspace",
+      "corrected",
+      "colon transversum",
+      "Shmoo-shaped heart",
+      "Truncus costocervicalis",
+      "Volumen",
+      "white lung",
+      "left first lumbar vein",
+      "Mediastinum",
+      "degenerative brain disorder",
+      "rechter Hippocampus",
+      "increasing"
+    ],
+    "related_terms": [
+      "neural network of left atrium",
+      "left side of chest",
+      "left thoracoepigastric vein",
+      "bildbasierte Filterung",
+      "Tis",
+      "rechter Truncus costocervicalis",
+      "cardiac blur sign",
+      "increasing enhancement",
+      "left costoclavicular space",
+      "Volumenbildgebung"
+    ],
+    "similarity_scores": {
+      "white lung": 0.7816480398178101,
+      "left": 0.7125211954116821,
+      "neural network of right atrium": 0.6996215581893921,
+      "degenerative brain disorder": 0.7844990491867065,
+      "increasing": 0.7636123299598694,
+      "airspace": 0.6577444076538086,
+      "Volumen": 0.737457275390625,
+      "rechter Hippocampus": 0.47457700967788696,
+      "colon transversum": 0.6606484651565552,
+      "Mediastinum": 1.0,
+      "left first lumbar vein": 0.6855405569076538,
+      "horizontal fissure of right lung": 0.7088298797607422,
+      "Shmoo-shaped heart": 0.5685091018676758,
+      "Truncus costocervicalis": 0.5295660495758057,
+      "corrected": 0.4594460725784302
+    }
+  },
+  "run_id": "6d4ae002",
+  "time_taken": 2.88,
+  "agent_times": {
+    "agents_1_2_parallel": 0.44,
+    "agent3": 1.2,
+    "agent4": 0.95
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "summary": "The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema, focal consolidation, pleural effusion, or pneumothorax. The visualized osseous structures are unremarkable in appearance. There are no XXXX of pleural effusion.",
+  "structured_output": {
+    "impression": "The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema, focal consolidation, pleural effusion, or pneumothorax. The visualized osseous structures are unremarkable in appearance. There are no XXXX of pleural effusion.",
+    "key_findings": [
+      "Normal heart size and mediastinal contours",
+      "No focal airspace consolidation",
+      "No pleural effusion or pneumothorax",
+      "Unremarkable osseous structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.669,
+    "entity_overlap_score": 0.9635,
+    "combined_score": 0.7868,
+    "sentence_results": [
+      {
+        "sentence": "The cardiac silhouette and mediastinum size are within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8833
+      },
+      {
+        "sentence": "There is no pulmonary edema, focal consolidation, pleural effusion, or pneumothorax",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9296
+      },
+      {
+        "sentence": "The visualized osseous structures are unremarkable in appearance",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8932
+      },
+      {
+        "sentence": "There are no XXXX of pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8932
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of pleural effusion. There is no evidence of pneumothorax.",
+      "",
+      "",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Heart size is within normal limits. Tortuous thoracic aorta. There is patchy right base airspace disease. No pneumothorax or pleural effusion. There mild degenerative changes throughout the thoracic spine.",
+      "Normal heart size. Clear lungs. No pneumothorax or pleural effusion.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings."
+    ],
+    "retrieved_image_ids": [
+      "1280_IM-0187-1001.dcm",
+      "2105_IM-0736-1001.dcm",
+      "3133_IM-1474-1001.dcm",
+      "1259_IM-0175-1001.dcm",
+      "2651_IM-1136-1001.dcm",
+      "2207_IM-0815-1001.dcm",
+      "3439_IM-1664-1001.dcm",
+      "2120_IM-0747-1001.dcm",
+      "1361_IM-0235-1001.dcm",
+      "1254_IM-0172-1001.dcm"
+    ],
+    "findings": [
+      "Lungs are clear without focal consolidation, pneumothorax, or pleural effusion",
+      "There is no focal consolidation",
+      "No pneumothorax or pleural effusion",
+      "There are no acute bony findings",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+      "There are no XXXX of pleural effusion",
+      "The cardiac silhouette and mediastinum size are within normal limits",
+      "The heart is normal in size",
+      "The mediastinum is unremarkable",
+      "Heart size is within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9661423563957214,
+      0.9658501148223877,
+      0.965375542640686,
+      0.9634566307067871,
+      0.9631004333496094,
+      0.9628558158874512,
+      0.9616989493370056,
+      0.9615528583526611,
+      0.9614154696464539,
+      0.9612870812416077
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. The visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "The cardiomediastinal silhouette is normal in size and contour. Negative for effusion, pneumothorax, or focal airspace consolidation. The lungs are normally aerated.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. No displaced rib fracture.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "Cardiac and mediastinal silhouette are unremarkable. Lungs are clear. No focal consolidation, pneumothorax, or pleural effusion identified. XXXX and soft tissue are unremarkable.",
+      "Cardiac and mediastinal silhouette are unremarkable. Lungs are clear. No focal consolidation, pneumothorax, or pleural effusion identified. XXXX and soft tissue are unremarkable.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is identified.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is identified.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is identified.",
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Chronic appearing right mid clavicle injury. Visualized bony structures otherwise unremarkable.",
+      "Heart size and mediastinal contour within normal limits. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "Heart size and mediastinal contour within normal limits. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality."
+    ],
+    "reranked_reports": [
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. The visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities."
+    ],
+    "key_findings": [
+      "Visualized osseous structures are unremarkable",
+      "The visualized osseous structures are unremarkable in appearance",
+      "The heart size and mediastinal contours appear within normal limits",
+      "No focal airspace consolidation",
+      "Normal heart size and mediastinal contours",
+      "No acute bony abnormalities",
+      "No focal airspace consolidation, pleural effusion or pneumothorax",
+      "No pleural effusion or pneumothorax"
+    ],
+    "reranker_scores": [
+      8.428049087524414,
+      8.357866287231445,
+      7.961502552032471,
+      7.961502552032471,
+      7.961502552032471
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinum size",
+      "appearance",
+      "pleural effusion",
+      "normal heart size",
+      "pulmonary vasculature",
+      "size",
+      "xxxx",
+      "focal airspace",
+      "visualized osseous structures",
+      "heart size",
+      "pneumothorax",
+      "cardiac silhouette",
+      "heart",
+      "mediastinum",
+      "lungs"
+    ],
+    "matched_concepts": [
+      "appearance",
+      "airspace",
+      "Pneumothorax",
+      "white lung",
+      "ventricular volume",
+      "maximum size",
+      "Osteolyse",
+      "wall of heart",
+      "Xanthom",
+      "anatomical line of lung",
+      "Mediastinum",
+      "chest mass",
+      "cardiac blur sign",
+      "Pleuritis"
+    ],
+    "related_terms": [
+      "ventricular volume",
+      "Lungenhilus",
+      "osseous",
+      "basal zone of heart",
+      "Pleuraraum",
+      "reversed appearance sign",
+      "impression",
+      "Komplikation Pneumothorax",
+      "Mediastinum testis",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 1.0,
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "ventricular volume": 0.5436204671859741,
+      "anatomical line of lung": 0.5925896167755127,
+      "maximum size": 0.6791355013847351,
+      "Xanthom": 0.47614017128944397,
+      "airspace": 0.7190420627593994,
+      "Osteolyse": 0.5629610419273376,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "cardiac blur sign": 0.6262970566749573,
+      "wall of heart": 0.6370670795440674,
+      "white lung": 0.7236806154251099
+    }
+  },
+  "run_id": "e53cd4fd",
+  "time_taken": 9.29,
+  "agent_times": {
+    "agents_1_2_parallel": 0.1,
+    "agent3": 0.25,
+    "agent4": 8.88
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

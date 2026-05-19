@@ -1,0 +1,226 @@
+{
+  "summary": "Atelectasis is identified in the right lower lobe. No pneumothorax or pleural effusion is seen. The lungs are free of focal airspace disease. Calcified granuloma is present in the right base.",
+  "structured_output": {
+    "impression": "Atelectasis is identified in the right lower lobe. No pneumothorax or pleural effusion is seen. The lungs are free of focal airspace disease. Calcified granuloma is present in the right base.",
+    "key_findings": [
+      "Atelectasis in the right lower lobe",
+      "Calcified granuloma in the right base",
+      "No pneumothorax or pleural effusion"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8751,
+    "entity_overlap_score": 0.9473,
+    "combined_score": 0.904,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis is identified in the right lower lobe",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8984
+      },
+      {
+        "sentence": "No pneumothorax or pleural effusion is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9605
+      },
+      {
+        "sentence": "The lungs are free of focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9497
+      },
+      {
+        "sentence": "Calcified granuloma is present in the right base",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8408
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. Osseous structures are within normal limits for patient age.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine.",
+      "No focal areas of consolidation. No pleural effusions. No evidence of pneumothorax. Heart size within normal limits. Osseous structures intact.",
+      "The lungs appear clear. There is a calcified granuloma in the right lung base and calcified right hilar lymph XXXX. This was seen well on prior XXXX. There are no suspicious appearing pulmonary nodules or masses. Heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The heart and mediastinal silhouettes are within normal limits. The lungs are clear without focal airspace opacity, large effusion, or pneumothorax. The XXXX are grossly intact. Interval removal of right PICC. Persistent elevation of the left hemidiaphragm.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size within normal limits. There is tortuosity of the descending thoracic aorta, unchanged. There is right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and XXXX pulmonary arterial enlargement visualized on XXXX chest in XXXX. Radiographically, the findings are grossly stable.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a calcified granuloma within the right middle lobe.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine."
+    ],
+    "retrieved_image_ids": [
+      "2374_IM-0935-84550001.dcm",
+      "3472_IM-1688-1001.dcm",
+      "2476_IM-1005-1001.dcm",
+      "3139_IM-1476-1001.dcm",
+      "2874_IM-1280-1001.dcm",
+      "2283_IM-0870-1001.dcm",
+      "3231_IM-1528-1001.dcm",
+      "3213_IM-1518-3001.dcm",
+      "1866_IM-0559-1001.dcm",
+      "3091_IM-1445-1001.dcm"
+    ],
+    "findings": [
+      "The XXXX sternotomy XXXX are intact",
+      "There is tortuosity of the descending thoracic aorta, unchanged",
+      "There is a calcified granuloma within the right middle lobe",
+      "The pulmonary XXXX and mediastinum are within normal limits",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour",
+      "Heart and pulmonary XXXX appear normal",
+      "No pleural effusion or pneumothorax is seen",
+      "Osseous structures intact",
+      "The lungs and pleural spaces show no acute abnormality",
+      "The heart and mediastinal silhouettes are within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9712008833885193,
+      0.9698034524917603,
+      0.9692376255989075,
+      0.9687101244926453,
+      0.9679743051528931,
+      0.9671398401260376,
+      0.9665482044219971,
+      0.9655527472496033,
+      0.9646584987640381,
+      0.9645872116088867
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma are noted. A few XXXX opacities are present consistent with XXXX XXXX of scarring or atelectasis.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. Lungs are mildly hypoinflated with minimal streaky atelectasis or scar in the lung bases. Lungs are otherwise grossly clear of focal airspace disease. There is a stable calcified granuloma in the posterior left midlung. There is no pneumothorax or pleural effusion. There are no acute bony findings.",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring. The lungs are otherwise clear. The heart and mediastinum are normal for age. There is some arthritic changes of the skeletal structures and there has been previous rotator XXXX repair on the right.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left perihilar scarring is noted in the upper lobe. Streaky opacities in the retrocardiac region XXXX reflect mild subsegmental atelectasis. There is no focal infiltrate or pleural effusion.",
+      "The heart is normal in size and contour. There is a focal area of scarring or XXXX atelectasis identified in the lingula. The lungs are otherwise clear without focal infiltrate. There is no pneumothorax or effusion.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is minimal XXXX opacity in the lung bases. The lungs are otherwise grossly clear. There are no acute bony findings.",
+      "The cardiomediastinal silhouette is within normal limits. There is rounded calcified density within the left lower lobe most consistent with granuloma. Remaining lungs are clear without evidence of focal opacification. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "Heart size and pulmonary vascularity appear within normal limits. Calcified granuloma is present in the right base. No pneumothorax or pleural effusion is seen. In the lateral right base is identified an ill-defined somewhat oblong opacity. This was not present on the previous study. The remainder of the lungs appear clear.",
+      "Stable, normal cardiac size, mediastinum, and central pulmonary vasculature. The lungs remain grossly clear, aside from mild biapical pleural-peripheral scarring and minimal chronic interstitial changes. No focal airspace consolidation, pleural effusion, or pneumothorax.",
+      "The cardiac silhouette, upper mediastinum and pulmonary vasculature are within normal limits. There is no acute pulmonary consolidation, large effusion or pneumothorax. There is minimal left basilar atelectasis. There are small bilateral pulmonary nodules measure approximately 5 mm in size in the right midlung and left upper lung XXXX. These are not well appreciated on the lateral projection.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a 1 cm focal opacity in the right lung apex incompletely evaluated by this exam. There is minimal left basilar XXXX opacity compatible with scarring or atelectasis. There are degenerative changes of the spine.",
+      "Normal heart size and mediastinal contours. The lungs are free of any focal airspace disease. In the left lung base, there is a 9 mm nodule that not definitively calcified. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "There are numerous surgical clips at the thoracic inlet. Small areas of XXXX scarring are seen in the left base. The lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "There are numerous surgical clips at the thoracic inlet. Small areas of XXXX scarring are seen in the left base. The lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The heart size and pulmonary vascularity appear within normal limits. Vascular calcification is identified. Calcified granuloma is present in the right lower lobe. No XXXX nodules are seen. No pneumothorax or pleural effusion is seen. No focal airspace disease is identified.",
+      "The lungs and pleural spaces show no acute abnormality. Stable right lower lobe calcified granulomas. Thin XXXX lingular scar, unchanged. Heart size and pulmonary vascularity within normal limits. Surgical clips are visualized in the right upper quadrant.",
+      "Minimal subsegmental atelectasis posteriorly. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour."
+    ],
+    "reranked_reports": [
+      "Heart size and pulmonary vascularity appear within normal limits. Calcified granuloma is present in the right base. No pneumothorax or pleural effusion is seen. In the lateral right base is identified an ill-defined somewhat oblong opacity. This was not present on the previous study. The remainder of the lungs appear clear.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma are noted. A few XXXX opacities are present consistent with XXXX XXXX of scarring or atelectasis.",
+      "The heart size and pulmonary vascularity appear within normal limits. Vascular calcification is identified. Calcified granuloma is present in the right lower lobe. No XXXX nodules are seen. No pneumothorax or pleural effusion is seen. No focal airspace disease is identified.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a 1 cm focal opacity in the right lung apex incompletely evaluated by this exam. There is minimal left basilar XXXX opacity compatible with scarring or atelectasis. There are degenerative changes of the spine."
+    ],
+    "key_findings": [
+      "No focal airspace disease is identified",
+      "There is a 1 cm focal opacity in the right lung apex incompletely evaluated by this exam",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Calcified granuloma is present in the right lower lobe",
+      "No pleural effusion or pneumothorax is seen",
+      "A few XXXX opacities are present consistent with XXXX XXXX of scarring or atelectasis",
+      "The remainder of the lungs appear clear",
+      "Bony structures unremarkable",
+      "There is no pleural effusion or pneumothorax",
+      "Mediastinal contours unremarkable"
+    ],
+    "reranker_scores": [
+      5.396677017211914,
+      4.195569038391113,
+      4.165966987609863,
+      3.525770902633667,
+      2.9761786460876465
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "intact",
+      "opacities",
+      "right middle lobe",
+      "normal",
+      "evaluated",
+      "mediastinal silhouettes",
+      "lungs",
+      "right lower lobe",
+      "heart",
+      "xxxx xxxx of scarring",
+      "mediastinum",
+      "pulmonary xxxx",
+      "acute abnormality a",
+      "cardiomediastinal silhouette",
+      "right lung apex"
+    ],
+    "matched_concepts": [
+      "intact",
+      "Opisthion",
+      "Mediastinum",
+      "surgical scar",
+      "posterior wall of cardia of stomach",
+      "normal",
+      "complete evaluation",
+      "white lung",
+      "Lungenhilus",
+      "abnormal",
+      "left parietal lobe",
+      "Apex der Lunge",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "posterior surface of cardia of stomach",
+      "typical",
+      "satisfactory",
+      "left limbic lobe",
+      "abnormal",
+      "acute abdomen",
+      "left parietal lobe proper",
+      "Lung-RADS 1",
+      "Operkulum",
+      "fractured"
+    ],
+    "similarity_scores": {
+      "intact": 1.0000001192092896,
+      "Opisthion": 0.6137495040893555,
+      "left parietal lobe": 0.8237140774726868,
+      "normal": 1.0,
+      "complete evaluation": 0.7283005714416504,
+      "Mediastinum": 1.0,
+      "white lung": 0.7236806154251099,
+      "wall of heart": 0.6370670795440674,
+      "surgical scar": 0.6694966554641724,
+      "Lungenhilus": 0.6238045692443848,
+      "abnormal": 0.66879802942276,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Apex der Lunge": 0.6782472729682922
+    }
+  },
+  "run_id": "03d7dcff",
+  "time_taken": 9.6,
+  "agent_times": {
+    "agents_1_2_parallel": 0.14,
+    "agent3": 0.3,
+    "agent4": 9.0
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

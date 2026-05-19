@@ -1,0 +1,228 @@
+{
+  "summary": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is identified. The heart size and pulmonary vascularity appear within normal limits. No discrete nodules or adenopathy are noted.",
+  "structured_output": {
+    "impression": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is identified. The heart size and pulmonary vascularity appear within normal limits. No discrete nodules or adenopathy are noted.",
+    "plain_english": "There are no signs of pneumonia or infection in the lungs. The heart is normal in size and there are no signs of heart problems. There are no unusual lumps or swelling in the chest area.",
+    "key_findings": [
+      "No focal airspace disease",
+      "No consolidation",
+      "No edema",
+      "No pleural effusion",
+      "Normal heart size",
+      "Normal pulmonary vascularity"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.542,
+    "entity_overlap_score": 0.9449,
+    "combined_score": 0.7032,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace disease, consolidation, edema, pleural effusion, cardiomegaly, or enlarged cardiomediastinum is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6882
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7385
+      },
+      {
+        "sentence": "No discrete nodules or adenopathy are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8432
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Right apical pleural retraction. Hyperexpansion, flattening of diaphragms, and increased AP diameter consistent with history of COPD. Degenerative disease of the thoracic spine is present.",
+      "There are stable postoperative changes of left thoracotomy and left upper lobectomy. The lungs are clear. No focal airspace consolidation. No suspicious pulmonary mass or nodule is seen. There is no pleural effusion or pneumothorax. Stable elevation of the left hemidiaphragm. Normal heart size and mediastinal contour.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. No definite pneumothorax. No displaced fracture. Small rounded radiopaque density within the posterior superficial subcutaneous fat XXXX represents projectile fragment..",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal. Old rib fractures, healed. Stable increased density overlying the lower mediastinum, unchanged, is XXXX due to hiatal hernia seen on XXXX examination.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. Calcified right upper lobe pulmonary granuloma and calcified right hilar lymph XXXX. The hilar and mediastinal contours are normal. Normal pulmonary vascularity."
+    ],
+    "retrieved_image_ids": [
+      "2404_IM-0952-1001.dcm",
+      "3180_IM-1500-3001.dcm",
+      "1876_IM-0567-1001.dcm",
+      "3807_IM-1917-1001.dcm",
+      "2890_IM-1293-8001.dcm",
+      "520_IM-2131-1001.dcm",
+      "2828_IM-1247-1001.dcm",
+      "665_IM-2240-1001.dcm",
+      "2061_IM-0698-1001.dcm",
+      "1865_IM-0558-2001.dcm"
+    ],
+    "findings": [
+      "Normal heart size and mediastinal contour",
+      "No definite pneumothorax",
+      "Small rounded radiopaque density within the posterior superficial subcutaneous fat XXXX represents projectile fragment",
+      "The lungs are clear, without evidence of infiltrate",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "Pulmonary vascularity is normal",
+      "There is no pneumothorax or effusion",
+      "Lungs are hyperexpanded but clear",
+      "Normal pulmonary vascularity",
+      "No pleural effusions or pneumothoraces"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9397318959236145,
+      0.9337880611419678,
+      0.9335671663284302,
+      0.9323639869689941,
+      0.9290716648101807,
+      0.926363468170166,
+      0.9263474941253662,
+      0.9225408434867859,
+      0.9214152097702026,
+      0.921081006526947
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Right XXXX-a-XXXX remains in XXXX.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Stable right lower lung granuloma. Interval to right clavicle XXXX procedure. Heart size and pulmonary vasculature appear within normal limits. XXXX XXXX are intact.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Heart size and pulmonary vasculature appear within normal limits. XXXX XXXX are intact. There is a small calcified granuloma in the right midlung.",
+      "Surgical XXXX at the distal left clavicle. No acute osseous abnormality. Soft tissue structures are within normal limits. Stable normal cardio mediastinal silhouettes and hilar structures. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. .",
+      "Stable right upper lobe calcified granuloma. No pneumothorax, pleural effusion or airspace consolidation. Normal heart size and pulmonary vasculature. XXXX XXXX are grossly intact. No thoracic XXXX fractures.",
+      "The lungs appear clear. There are no suspicious pulmonary nodules or masses. The heart and pulmonary XXXX appear normal. Mediastinal contours appear normal. There's no pneumothorax.",
+      "The lungs are clear. Heart and pulmonary XXXX appear normal. The pleural spaces are clear and mediastinal contours are normal. Nodular density overlying the anterior left 4th rib XXXX represents a healing rib fracture.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy identified.",
+      "The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted. Degenerative changes are present in the spine.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No nodules or adenopathy is identified.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal . XXXX XXXX intact. Chondral cartilages causing XXXX over the anterior lungs on lateral view.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal. There is stable lucency in the right mid clavicle dating back to XXXX.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No nodules or adenopathy is identified.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy identified.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Right XXXX-a-XXXX remains in XXXX.",
+      "The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted. Degenerative changes are present in the spine."
+    ],
+    "key_findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Lungs are free of focal airspace disease",
+      "No nodules or adenopathy is identified",
+      "Degenerative changes are present in the spine",
+      "Right XXXX-a-XXXX remains in XXXX",
+      "No discrete nodules or adenopathy are noted",
+      "The lungs are free of focal airspace disease",
+      "No discrete nodules or adenopathy identified",
+      "Heart size and pulmonary vascularity appear within normal limits"
+    ],
+    "reranker_scores": [
+      9.452432632446289,
+      9.448720932006836,
+      9.422229766845703,
+      9.385685920715332,
+      9.193198204040527
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "radiopaque",
+      "normal pulmonary vascularity",
+      "posterior superficial subcutaneous fat",
+      "cardiomediastinal silhouettes",
+      "spine right",
+      "identified",
+      "adenopathy",
+      "pleural effusions",
+      "pulmonary vascularity",
+      "infiltrate",
+      "density",
+      "evidence",
+      "focal airspace disease",
+      "heart size"
+    ],
+    "matched_concepts": [
+      "radiopaque",
+      "adenosis",
+      "subcutaneous fat",
+      "Invasion",
+      "pulmonary nodule",
+      "test",
+      "posterior wall of cardia of stomach",
+      "Pleuritis",
+      "airspace",
+      "chest mass",
+      "density",
+      "male",
+      "degenerative brain disorder",
+      "Spinecho",
+      "vascular"
+    ],
+    "related_terms": [
+      "adenomatous",
+      "equal density",
+      "Radiotherapie",
+      "female",
+      "cardiac blur sign",
+      "present",
+      "posterior perirenal fat",
+      "interstitial lung disease",
+      "ventricular volume",
+      "high density"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "radiopaque": 1.0,
+      "pulmonary nodule": 0.583869993686676,
+      "subcutaneous fat": 0.8426564931869507,
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "Spinecho": 0.6689944267272949,
+      "male": 0.48393750190734863,
+      "adenosis": 0.7625417709350586,
+      "Pleuritis": 0.7654919624328613,
+      "vascular": 0.6716591119766235,
+      "Invasion": 0.5937312841415405,
+      "density": 1.0,
+      "test": 0.5190060138702393,
+      "airspace": 0.6171143054962158,
+      "chest mass": 0.6114511489868164
+    }
+  },
+  "run_id": "bf17f858",
+  "time_taken": 11.08,
+  "agent_times": {
+    "agents_1_2_parallel": 0.63,
+    "agent3": 1.12,
+    "agent4": 8.95
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

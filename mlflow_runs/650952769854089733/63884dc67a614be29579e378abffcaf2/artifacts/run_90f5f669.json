@@ -1,0 +1,222 @@
+{
+  "summary": "Pneumothorax is identified as an old finding. No evidence of pleural effusion or pneumothorax is present. Consolidation and lung opacity are not detected. Fracture of the superior-most sternotomy wire is noted.",
+  "structured_output": {
+    "impression": "Pneumothorax is identified as an old finding. No evidence of pleural effusion or pneumothorax is present. Consolidation and lung opacity are not detected. Fracture of the superior-most sternotomy wire is noted.",
+    "key_findings": [
+      "Pneumothorax",
+      "Fracture of the superior-most sternotomy wire"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.4565,
+    "entity_overlap_score": 0.9113,
+    "combined_score": 0.6384,
+    "sentence_results": [
+      {
+        "sentence": "Pneumothorax is identified as an old finding",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4502
+      },
+      {
+        "sentence": "No evidence of pleural effusion or pneumothorax is present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4731
+      },
+      {
+        "sentence": "Consolidation and lung opacity are not detected",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.4585
+      },
+      {
+        "sentence": "Fracture of the superior-most sternotomy wire is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4413
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size is enlarged but stable. Stable sequela prior granulomatous disease. Stable XXXX sternotomy XXXX with fracture of the superior-most sternotomy XXXX.. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Degenerative endplate changes of the spine.",
+      "Stable cardiomediastinal silhouette. Pulmonary vascularity is within normal limits. Lungs are expanded and clear airspace disease. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX to be grossly intact.",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable.",
+      "Clear lungs. Normal heart. No pneumothorax. No pleural effusion. Old right rib fractures.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. No displaced rib fracture.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "The heart and mediastinum are unremarkable. The lung volumes are low. There is a calcified granuloma in the right hilum. Minimal XXXX atelectasis or scarring in the left lower lobe. There is no effusion or pneumothorax.",
+      "",
+      "There is a right IJ central venous catheter with tip overlying the inferior SVC. Cardiac silhouette is normal size. Normal mediastinal contour and pulmonary vasculature. There is a small right pleural effusion. Otherwise, lungs are without focal airspace disease."
+    ],
+    "retrieved_image_ids": [
+      "901_IM-2409-2001.dcm",
+      "3692_IM-1843-1001.dcm",
+      "1092_IM-0063-1001.dcm",
+      "224_IM-0837-1001.dcm",
+      "3073_IM-1434-1001.dcm",
+      "1084_IM-0058-1001.dcm",
+      "3827_IM-1932-1001.dcm",
+      "2489_IM-1016-1001.dcm",
+      "3585_IM-1763-1001.dcm",
+      "153_IM-0343-1001.dcm"
+    ],
+    "findings": [
+      "Otherwise, lungs are without focal airspace disease",
+      "The trachea is midline",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable",
+      "No displaced rib fracture",
+      "Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax",
+      "There is a right IJ central venous catheter with tip overlying the inferior SVC",
+      "Stable cardiomediastinal silhouette",
+      "There is a small right pleural effusion",
+      "Old right rib fractures"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9649097323417664,
+      0.9629296064376831,
+      0.9620344638824463,
+      0.9617534875869751,
+      0.9598599672317505,
+      0.9588759541511536,
+      0.9587546586990356,
+      0.9580268859863281,
+      0.957509458065033,
+      0.9575003385543823
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "key_findings": [
+      "Both lungs are clear and expanded",
+      "Heart and mediastinum normal",
+      "The heart and lungs have XXXX XXXX in the interval"
+    ],
+    "reranker_scores": [
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "inferior svc stable cardiomediastinal silhouette",
+      "lungs",
+      "pneumothorax old right rib fractures",
+      "mediastinum normal lungs",
+      "heart",
+      "rib fracture",
+      "mediastinum",
+      "no displaced",
+      "pleural effusion",
+      "midline",
+      "trachea",
+      "right ij",
+      "focal airspace",
+      "xxxx",
+      "lung xxxx"
+    ],
+    "matched_concepts": [
+      "displaced",
+      "J sign",
+      "Mediastinum",
+      "mid-level",
+      "Barton fracture",
+      "mid myocardium",
+      "Pneumothorax",
+      "Vena trachealis",
+      "Lung-RADS 4X",
+      "Pleuritis",
+      "Xanthom",
+      "airspace",
+      "white lung",
+      "Anteriores Mediastinum",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "B line",
+      "Mediastinum",
+      "Arteriola macularis superior",
+      "comminuted fracture",
+      "focal",
+      "focal bulge",
+      "XR-RF",
+      "Lung-RADS 1",
+      "Lung-RADS 0",
+      "Tracheobronchialbaum"
+    ],
+    "similarity_scores": {
+      "mid myocardium": 0.49520206451416016,
+      "white lung": 0.7236806154251099,
+      "Pneumothorax": 0.6599137187004089,
+      "Anteriores Mediastinum": 0.63963782787323,
+      "wall of heart": 0.6370670795440674,
+      "Barton fracture": 0.6672704219818115,
+      "Mediastinum": 1.0,
+      "displaced": 0.8926313519477844,
+      "Pleuritis": 0.7759748697280884,
+      "mid-level": 0.6091389060020447,
+      "Vena trachealis": 0.817867636680603,
+      "J sign": 0.4531621038913727,
+      "airspace": 0.7190420627593994,
+      "Xanthom": 0.47614017128944397,
+      "Lung-RADS 4X": 0.6921091079711914
+    }
+  },
+  "run_id": "90f5f669",
+  "time_taken": 9.92,
+  "agent_times": {
+    "agents_1_2_parallel": 0.22,
+    "agent3": 0.4,
+    "agent4": 9.09
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

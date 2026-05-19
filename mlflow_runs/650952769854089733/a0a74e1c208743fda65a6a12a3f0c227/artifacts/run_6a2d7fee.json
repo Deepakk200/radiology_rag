@@ -1,0 +1,232 @@
+{
+  "summary": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. The heart and mediastinal silhouettes are within normal limits. There is no focal consolidation, pneumothorax, or effusion identified. The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a distal humeral amputation.",
+  "structured_output": {
+    "impression": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. The heart and mediastinal silhouettes are within normal limits. There is no focal consolidation, pneumothorax, or effusion identified. The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a distal humeral amputation.",
+    "plain_english": "Your lungs are slightly over-inflated and show some signs of long-term lung disease. The heart and surrounding tissues look normal. There are no signs of pneumonia or infection in the lungs. You also have some degenerative changes in your right shoulder and a missing part of your right arm.",
+    "key_findings": [
+      "Chronic lung disease",
+      "Normal heart and mediastinal silhouettes",
+      "No focal consolidation, pneumothorax, or effusion",
+      "Degenerative changes of the right shoulder and distal humeral amputation"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7056,
+    "entity_overlap_score": 0.9527,
+    "combined_score": 0.8044,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.5269
+      },
+      {
+        "sentence": "The heart and mediastinal silhouettes are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8563
+      },
+      {
+        "sentence": "There is no focal consolidation, pneumothorax, or effusion identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9005
+      },
+      {
+        "sentence": "The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a distal humeral amputation",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.918
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The lungs are hyperinflated with mildly coarsened interstitial markings consistent with chronic lung disease. No focal consolidation, pneumothorax, or effusion identified. The mediastinal silhouette is stable and within normal limits for size. There is redemonstration without significant change in right hilar calcified lymph XXXX. The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a XXXX right humerus consistent with distal humeral amputation. No acute bony abnormality identified.",
+      "No focal consolidation. No visualized pneumothorax. No pleural effusions. Heart size normal. The cardiomediastinal silhouette is unremarkable.",
+      "Normal cardiomediastinal silhouette. No airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No acute bony abnormality.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are grossly clear. Underlying emphysematous changes are noted.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Degenerative disease is seen in the thoracic spine and left XXXX XXXX.",
+      "",
+      "Heart size normal. No pleural effusions or pneumothorax. Lungs are clear. Soft tissues and XXXX are unremarkable.",
+      "Well circumscribed 11 mm right upper lobe nodule, unchanged appearance from previous examination 7 years ago. The trachea is midline. Negative for pneumothorax, pleural effusion. The heart size is normal. Redemonstrated syndesmophyte."
+    ],
+    "retrieved_image_ids": [
+      "1371_IM-0239-1001.dcm",
+      "1589_IM-0382-1001.dcm",
+      "2008_IM-0658-1001.dcm",
+      "756_IM-2307-1001.dcm",
+      "889_IM-2401-1001.dcm",
+      "294_IM-1340-3001.dcm",
+      "3849_IM-1947-1001.dcm",
+      "315_IM-1481-1001.dcm",
+      "839_IM-2363-1001.dcm",
+      "3655_IM-1817-1001.dcm"
+    ],
+    "findings": [
+      "The trachea is midline",
+      "The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a XXXX right humerus consistent with distal humeral amputation",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "Normal cardiomediastinal silhouette",
+      "No focal consolidation",
+      "Underlying emphysematous changes are noted",
+      "Negative for pneumothorax, pleural effusion",
+      "No focal consolidation, pneumothorax, or effusion identified",
+      "The visualized osseous structures appear intact",
+      "No acute bony abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9851794242858887,
+      0.9826408624649048,
+      0.9791167974472046,
+      0.9790557622909546,
+      0.9784238934516907,
+      0.977885365486145,
+      0.9766842126846313,
+      0.9758651852607727,
+      0.9756140112876892,
+      0.9754834175109863
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Left basilar subsegmental atelectasis versus scar noted. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Redemonstration of the left basilar patchy atelectasis, unchanged from last exam. Lungs are otherwise clear. No evidence of pneumothorax or pleural effusions present. There is a focal calcified nodules in the left upper lung, stable in appearance from XXXX of XXXX. The cardiomediastinal silhouette is unremarkable. No suspicion bony destruction identified.",
+      "Lungs are clear. There is minimal atelectasis in the left base. No effusion or pneumothorax. Heart and mediastinal contours within normal limits. XXXX density foreign body present in the soft tissues overlying the left lateral chest wall. Visualized osseous structures intact.",
+      "No acute osseous abnormality. The soft tissues are within normal limits. Normal appearing cardiomediastinal silhouette and hilar contours. Left lower lobe XXXX density XXXX representing atelectasis. No focal area of consolidation, pleural effusion, pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is slight elevation of left hemidiaphragm with XXXX left basilar subsegmental atelectasis. The lungs are otherwise grossly clear.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs.",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring. The lungs are otherwise clear. The heart and mediastinum are normal for age. There is some arthritic changes of the skeletal structures and there has been previous rotator XXXX repair on the right.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. There are XXXX opacities in the left XXXX, XXXX subsegmental atelectasis or scar. Otherwise, the lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. Limited bone evaluation reveals no acute abnormality.",
+      "The heart is normal in size. The mediastinum is stable. The lungs are hypoinflated with scarring in the left lung base. There is no focal consolidation or significant effusion.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a 1 cm focal opacity in the right lung apex incompletely evaluated by this exam. There is minimal left basilar XXXX opacity compatible with scarring or atelectasis. There are degenerative changes of the spine.",
+      "There is a subtle left medial base opacity. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left perihilar scarring is noted in the upper lobe. Streaky opacities in the retrocardiac region XXXX reflect mild subsegmental atelectasis. There is no focal infiltrate or pleural effusion.",
+      "The heart and mediastinal silhouettes are within normal limits. The lungs are clear without focal airspace opacity, large effusion, or pneumothorax. The XXXX are grossly intact. Interval removal of right PICC. Persistent elevation of the left hemidiaphragm.",
+      "Heart size is normal. Mild XXXX XXXX atelectasis. Lungs are otherwise clear. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "The heart size is within normal limits. Mild streaky opacities are present in the left lung base. An accessory azygos fissure is noted. No pleural effusion or pneumothorax.",
+      "The cardiac contours are normal. XXXX scarring left base. The lungs are clear. Thoracic spondylosis.",
+      "Minimal subsegmental atelectasis posteriorly. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "The cardiac silhouette, mediastinum, and pulmonary vasculature are unremarkable. There is stable elevation of the left hemidiaphragm. Lungs are clear. No pleural fluid or pneumothorax is appreciated. Cholecystectomy clips are noted in the right upper quadrant.",
+      "There is no focal consolidation, pleural effusion, or pneumothorax. Stable left lower lobe scarring. Normal heart size and pulmonary vascularity. There are degenerative changes of the thoracic spine noted."
+    ],
+    "reranked_reports": [
+      "The heart and mediastinal silhouettes are within normal limits. The lungs are clear without focal airspace opacity, large effusion, or pneumothorax. The XXXX are grossly intact. Interval removal of right PICC. Persistent elevation of the left hemidiaphragm.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "Lungs are clear. There is minimal atelectasis in the left base. No effusion or pneumothorax. Heart and mediastinal contours within normal limits. XXXX density foreign body present in the soft tissues overlying the left lateral chest wall. Visualized osseous structures intact.",
+      "Heart size is normal. Mild XXXX XXXX atelectasis. Lungs are otherwise clear. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. There are XXXX opacities in the left XXXX, XXXX subsegmental atelectasis or scar. Otherwise, the lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. Limited bone evaluation reveals no acute abnormality."
+    ],
+    "key_findings": [
+      "Otherwise, the lungs are expanded and clear of airspace disease",
+      "Mediastinal contours unremarkable",
+      "The heart and mediastinal silhouettes are within normal limits",
+      "Pulmonary vascularity is normal",
+      "No focal consolidation",
+      "Heart and mediastinal contours within normal limits",
+      "Limited bone evaluation reveals no acute abnormality",
+      "Normal pulmonary vascularity",
+      "Negative for pneumothorax or pleural effusion",
+      "Visualized osseous structures intact"
+    ],
+    "reranker_scores": [
+      7.135784149169922,
+      7.078168869018555,
+      6.194769382476807,
+      6.033473014831543,
+      5.767271995544434
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "thorax",
+      "heart",
+      "pleural effusion",
+      "normal pulmonary vascularity",
+      "evaluation",
+      "cardiomediastinal silhouettes",
+      "osseous structures",
+      "right humerus",
+      "no focal consolidation",
+      "consistent with",
+      "visualized",
+      "negative",
+      "airspace disease",
+      "intact"
+    ],
+    "matched_concepts": [
+      "Thorax",
+      "pulmonary nodule",
+      "left humerus",
+      "imaging visualization device",
+      "posterior wall of cardia of stomach",
+      "uncertain",
+      "Pleuritis",
+      "wall of heart",
+      "osseous",
+      "focal enhancement",
+      "intact",
+      "airspace",
+      "negative",
+      "degenerative brain disorder",
+      "complete evaluation"
+    ],
+    "related_terms": [
+      "cardiac blur sign",
+      "unchanged",
+      "female thorax",
+      "satisfactory",
+      "focal",
+      "posterior surface of cardia of stomach",
+      "Degeneration",
+      "Degenerative Erkrankung",
+      "positive",
+      "vascular"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "Thorax": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "Pleuritis": 0.7759748697280884,
+      "pulmonary nodule": 0.583869993686676,
+      "complete evaluation": 0.8203222751617432,
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "osseous": 0.6697268486022949,
+      "left humerus": 0.9271058440208435,
+      "focal enhancement": 0.5852034091949463,
+      "uncertain": 0.5093076229095459,
+      "imaging visualization device": 0.5424134731292725,
+      "negative": 1.0000001192092896,
+      "airspace": 0.7624688744544983,
+      "intact": 1.0000001192092896
+    }
+  },
+  "run_id": "6a2d7fee",
+  "time_taken": 13.5,
+  "agent_times": {
+    "agents_1_2_parallel": 0.5,
+    "agent3": 1.08,
+    "agent4": 11.67
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "summary": "No focal airspace disease, pneumothorax, or pleural effusion is seen. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size.",
+  "structured_output": {
+    "impression": "No focal airspace disease, pneumothorax, or pleural effusion is seen. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size.",
+    "plain_english": "The X-ray shows that there are no signs of pneumonia or infection in the lungs. There is no air leak outside the lungs or fluid buildup in the chest cavity. The heart and lungs appear normal in size. There are no signs of broken bones or other acute problems.",
+    "key_findings": [
+      "No focal airspace disease",
+      "No pneumothorax",
+      "No pleural effusion",
+      "Normal cardiomediastinal silhouette",
+      "Normal pulmonary vasculature"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5532,
+    "entity_overlap_score": 0.9558,
+    "combined_score": 0.7142,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace disease, pneumothorax, or pleural effusion is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5488
+      },
+      {
+        "sentence": "The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6514
+      },
+      {
+        "sentence": "There are no acute bony findings",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6765
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Normal cardiomediastinal silhouette. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no pneumothorax. There is no acute bony abnormality seen.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. There is mild prominence of the interstitial markings which are unchanged.",
+      "",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Clear lungs. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Intact XXXX sternotomy XXXX and CABG markers. Calcified granulomas. Heart size is normal. No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion. T-spine degenerative changes.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. There are small round calcific density nodules consistent with prior granulomatous disease bilaterally. Otherwise, the lungs are clear without evidence of acute infiltrate or effusion. There are no masses seen. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Two-view chest. Both lungs are clear and expanded. Heart and mediastinum normal. Right foot. Hindfoot, midfoot, forefoot XXXX are intact with no fractures or bone destruction."
+    ],
+    "retrieved_image_ids": [
+      "3030_IM-1405-3001.dcm",
+      "2763_IM-1209-1001.dcm",
+      "1418_IM-0267-2002.dcm",
+      "2559_IM-1063-1001.dcm",
+      "2923_IM-1326-1001.dcm",
+      "3407_IM-1647-1001.dcm",
+      "1848_IM-0550-1001.dcm",
+      "3384_IM-1631-1001.dcm",
+      "1532_IM-0344-1001.dcm",
+      "341_IM-1648-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion or pneumothorax is seen",
+      "No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion",
+      "The trachea is midline",
+      "Heart and pulmonary XXXX appear normal",
+      "Normal cardiomediastinal silhouette",
+      "There are small round calcific density nodules consistent with prior granulomatous disease bilaterally",
+      "The visualized bony structures reveal no acute abnormalities",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "There are no masses seen",
+      "There is no pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9743567705154419,
+      0.9730309247970581,
+      0.971316933631897,
+      0.9698882699012756,
+      0.9698160886764526,
+      0.969406247138977,
+      0.9691844582557678,
+      0.969072699546814,
+      0.968583881855011,
+      0.9684032201766968
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "Heart size is normal and cardiomediastinal contours are normal. Lungs are otherwise clear bilaterally without effusion or pneumothorax. Bony structures and soft tissues are unremarkable.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are stable and within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion."
+    ],
+    "key_findings": [
+      "The cardiomediastinal silhouette is normal in size and appearance",
+      "The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion",
+      "There are no acute bony findings",
+      "There are no soft tissue or bony abnormalities",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+      "The lung XXXX are clear",
+      "There is no pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      4.205080986022949,
+      4.205080986022949,
+      4.205080986022949,
+      4.205080986022949,
+      2.690530300140381
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "appearance",
+      "pleural effusion",
+      "heart",
+      "acute abnormalities",
+      "granulomatous disease",
+      "bilaterally",
+      "consistent with",
+      "bony abnormalities",
+      "trachea",
+      "pulmonary",
+      "focal airspace",
+      "pulmonary vascularity",
+      "midline",
+      "pulmonary opacity",
+      "focal airspace disease"
+    ],
+    "matched_concepts": [
+      "appearance",
+      "irregular bone",
+      "Vena trachealis",
+      "pulmonary nodule",
+      "uncertain",
+      "Pleuritis",
+      "wall of heart",
+      "mid-level",
+      "lung imaging observation",
+      "Granulomatosis with polyangiitis",
+      "airspace",
+      "bilateral",
+      "vascular",
+      "acute abdomen"
+    ],
+    "related_terms": [
+      "Lunge",
+      "unchanged",
+      "interstitial lung disease",
+      "focal",
+      "B line",
+      "pulmonary nodule",
+      "impression",
+      "focal bulge",
+      "anatomical anomaly",
+      "egg-on-its-side heart"
+    ],
+    "similarity_scores": {
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "wall of heart": 0.6370670795440674,
+      "acute abdomen": 0.6703261137008667,
+      "Granulomatosis with polyangiitis": 0.8170756101608276,
+      "bilateral": 0.9176393151283264,
+      "uncertain": 0.5093076229095459,
+      "irregular bone": 0.6985049843788147,
+      "Vena trachealis": 0.817867636680603,
+      "pulmonary nodule": 0.6749094128608704,
+      "airspace": 0.6171143054962158,
+      "vascular": 0.6716591119766235,
+      "mid-level": 0.6091389060020447,
+      "lung imaging observation": 0.5244271755218506
+    }
+  },
+  "run_id": "c895162c",
+  "time_taken": 13.25,
+  "agent_times": {
+    "agents_1_2_parallel": 0.37,
+    "agent3": 0.8,
+    "agent4": 11.82
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

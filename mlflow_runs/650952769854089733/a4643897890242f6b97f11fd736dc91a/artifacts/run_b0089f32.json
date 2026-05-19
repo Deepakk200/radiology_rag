@@ -1,0 +1,213 @@
+{
+  "summary": "The patient's mediastinal and hilar lymph nodes appear less prominent than previously, with no suspicious pulmonary nodules or masses.",
+  "structured_output": {
+    "impression": "The patient's mediastinal and hilar lymph nodes appear less prominent than previously, with no suspicious pulmonary nodules or masses.",
+    "key_findings": [
+      "Mediastinal and hilar lymph nodes are less prominent than previously.",
+      "Lungs are clear and expanded.",
+      "Heart size remains normal.",
+      "Calcified hilar lymph nodes suggesting prior granulomatous disease."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5944,
+    "entity_overlap_score": 0.893,
+    "combined_score": 0.7138,
+    "sentence_results": [
+      {
+        "sentence": "The patient's mediastinal and hilar lymph nodes appear less prominent than previously, with no suspicious pulmonary nodules or masses",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6026
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The mediastinal and hilar lymph XXXX are less prominent than previously. Heart size remains normal. Lungs are clear.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Normal heart size and mediastinal contours. No abnormal airspace opacities. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are mild degenerative changes of the thoracic spine.",
+      "",
+      "Heart size within normal limits. Cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. No focal consolidations. No pleural effusions. Bony structures are intact.",
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "retrieved_image_ids": [
+      "2597_IM-1087-1001.dcm",
+      "3560_IM-1745-1001.dcm",
+      "3089_IM-1444-1001.dcm",
+      "508_IM-2125-1001.dcm",
+      "20_IM-0653-1001.dcm",
+      "2073_IM-0707-1001.dcm",
+      "3269_IM-1552-1001.dcm",
+      "2826_IM-1246-1001.dcm",
+      "1410_IM-0260-1001.dcm",
+      "276_IM-1207-1001.dcm"
+    ],
+    "findings": [
+      "There are no nodules or masses",
+      "Cardio mediastinal silhouette is unremarkable",
+      "There are mild degenerative changes of the thoracic spine",
+      "Heart and mediastinum normal",
+      "Heart size within normal limits",
+      "Prominent interstitial markings in the lungs are unchanged",
+      "The lungs are clear bilaterally",
+      "No visible pleural fluid",
+      "The lungs are well expanded and clear",
+      "The mediastinal and hilar lymph XXXX are less prominent than previously"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9814201593399048,
+      0.9754106402397156,
+      0.9738476872444153,
+      0.9732985496520996,
+      0.971519947052002,
+      0.9708375930786133,
+      0.9697260856628418,
+      0.9695630073547363,
+      0.9692429304122925,
+      0.9684650897979736
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The mediastinal and hilar lymph XXXX are less prominent than previously. Heart size remains normal. Lungs are clear.",
+      "Both lungs are clear and expanded. An old calcified granuloma is present in the left upper lobe. Heart and mediastinum normal.",
+      "The lungs are clear. No pleural effusion is seen. The heart is normal. Calcified right hilar and infracarinal lymph XXXX are seen. The skeletal structures are normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified right upper lobe nodule. Heart and mediastinum normal.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Heart size is normal. Stable right paratracheal prominence, consistent with known calcified lymph node, seen on prior CT chest dated XXXX. XXXX are unremarkable.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.",
+      "The lungs appear clear. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. Pleural spaces are clear.",
+      "Heart size is normal. Cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally without pleural effusion or pneumothorax. No pulmonary nodules. Bony structures are intact.",
+      "The lungs appear clear. There are no suspicious pulmonary nodules or masses. The heart and pulmonary XXXX appear normal. Mediastinal contours appear normal. There's no pneumothorax.",
+      "Lungs are clear. A calcified small granuloma is present in the left lower lobe. Heart size normal. Mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The lungs appear clear. There is a calcified granuloma in the right lung base and calcified right hilar lymph XXXX. This was seen well on prior XXXX. There are no suspicious appearing pulmonary nodules or masses. Heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum unremarkable. No change in the mediastinal surgical clips.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are calcified hilar lymph XXXX suggesting prior granulomatous disease. The bony structures of the thorax are intact with no evidence of acute osseous abnormality.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "The mediastinal and hilar lymph XXXX are less prominent than previously. Heart size remains normal. Lungs are clear.",
+      "The lungs appear clear. There is a calcified granuloma in the right lung base and calcified right hilar lymph XXXX. This was seen well on prior XXXX. There are no suspicious appearing pulmonary nodules or masses. Heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are calcified hilar lymph XXXX suggesting prior granulomatous disease. The bony structures of the thorax are intact with no evidence of acute osseous abnormality.",
+      "The lungs appear clear. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. Pleural spaces are clear.",
+      "The lungs are clear. No pleural effusion is seen. The heart is normal. Calcified right hilar and infracarinal lymph XXXX are seen. The skeletal structures are normal."
+    ],
+    "key_findings": [
+      "Calcified right hilar and infracarinal lymph XXXX are seen",
+      "The pleural spaces are clear",
+      "The lungs are well expanded and clear",
+      "The mediastinal and hilar lymph XXXX are less prominent than previously",
+      "There are no focal air space opacities",
+      "The bony structures of the thorax are intact with no evidence of acute osseous abnormality",
+      "There are calcified hilar lymph XXXX suggesting prior granulomatous disease",
+      "Heart and pulmonary XXXX appear normal",
+      "There is no pneumothorax or effusion",
+      "Heart size remains normal"
+    ],
+    "reranker_scores": [
+      8.468512535095215,
+      5.555020809173584,
+      5.34852409362793,
+      5.30573034286499,
+      4.816039085388184
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "focal air space",
+      "cardio mediastinal",
+      "effusion",
+      "infracarinal lymph xxxx",
+      "thorax",
+      "pulmonary xxxx",
+      "unchanged",
+      "nodules",
+      "interstitial markings",
+      "lymph xxxx",
+      "pleural spaces",
+      "intact",
+      "degenerative changes",
+      "thoracic spine"
+    ],
+    "matched_concepts": [
+      "Lungenhilus",
+      "intact",
+      "Lymphographie",
+      "nodular",
+      "anatomical line of pleural cavity",
+      "degenerative brain disorder",
+      "air containing",
+      "unchanged",
+      "material extrusion",
+      "Thorax",
+      "Mediastinaldrainage",
+      "infraauricular lymph node",
+      "interstitial line sign",
+      "chest mass",
+      "thoracic vertebral column"
+    ],
+    "related_terms": [
+      "improved",
+      "Lymphographie",
+      "focal bulge",
+      "transverse stripe sign",
+      "Lymphzele",
+      "Pleuradrainage",
+      "male thorax",
+      "fractured",
+      "interstitial",
+      "Degenerative Erkrankung"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "air containing": 0.6034939885139465,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "material extrusion": 0.5952214002609253,
+      "infraauricular lymph node": 0.7459768056869507,
+      "Thorax": 1.0,
+      "Lungenhilus": 0.6238045692443848,
+      "unchanged": 1.0000001192092896,
+      "nodular": 0.7479239702224731,
+      "interstitial line sign": 0.6308390498161316,
+      "Lymphographie": 0.7712446451187134,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "intact": 1.0000001192092896,
+      "degenerative brain disorder": 0.6440116167068481,
+      "thoracic vertebral column": 0.7975654006004333
+    }
+  },
+  "run_id": "b0089f32",
+  "time_taken": 9.45,
+  "agent_times": {
+    "agents_1_2_parallel": 0.15,
+    "agent3": 0.39,
+    "agent4": 8.84
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

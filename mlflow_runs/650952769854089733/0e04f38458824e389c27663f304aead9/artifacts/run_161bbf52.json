@@ -1,0 +1,237 @@
+{
+  "summary": "A nodular opacity in the right upper lobe between the anterior second and third ribs is present, which could represent focal infiltrate or lung nodule. The heart size and mediastinal contours appear within normal limits. No pleural effusion, pneumothorax, or acute bony abnormality is identified. The bony structures and cardiomediastinal silhouette are stable. Stable calcified hilar and mediastinal lymph XXXX, XXXX decreased in size from prior exam.",
+  "structured_output": {
+    "impression": "A nodular opacity in the right upper lobe between the anterior second and third ribs is present, which could represent focal infiltrate or lung nodule. The heart size and mediastinal contours appear within normal limits. No pleural effusion, pneumothorax, or acute bony abnormality is identified. The bony structures and cardiomediastinal silhouette are stable. Stable calcified hilar and mediastinal lymph XXXX, XXXX decreased in size from prior exam.",
+    "key_findings": [
+      "Nodular opacity in the right upper lobe",
+      "Normal heart size and mediastinal contours",
+      "No pleural effusion or pneumothorax",
+      "Stable bony structures and cardiomediastinal silhouette"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.8296,
+    "entity_overlap_score": 0.9623,
+    "combined_score": 0.8827,
+    "sentence_results": [
+      {
+        "sentence": "A nodular opacity in the right upper lobe between the anterior second and third ribs is present, which could represent focal infiltrate or lung nodule",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8818
+      },
+      {
+        "sentence": "The heart size and mediastinal contours appear within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8758
+      },
+      {
+        "sentence": "No pleural effusion, pneumothorax, or acute bony abnormality is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8834
+      },
+      {
+        "sentence": "The bony structures and cardiomediastinal silhouette are stable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7922
+      },
+      {
+        "sentence": "Stable calcified hilar and mediastinal lymph XXXX, XXXX decreased in size from prior exam",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8385
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There is hyperexpansion. The heart size is normal. There is no pleural effusion or pneumothorax. Two circular densities overlying the right ribs which were not present in the XXXX CT. No focal infiltrates",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "No pneumothorax or pleural effusion. Normal cardiac contours. Clear lungs bilaterally. Redemonstration of transmetatarsal amputation. No evidence of acute fracture-dislocations. No evidence of any bony erosions or osseous infections.",
+      "Scattered calcified pulmonary nodules, XXXX represents calcified granulomas. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Stable calcified hilar and mediastinal lymph XXXX, XXXX decreased in size from prior exam. Heart size is normal. XXXX are unremarkable.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Normal heart size and mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable.",
+      "Chest. Normal heart size. Mediastinal silhouette is unremarkable. No focal infiltrates or masses. No pneumothorax or visible pleural fluid. No free intraperitoneal air in the diaphragm. Osseous structures unremarkable. Abdomen: There are no dilated loops of bowel to suggest obstruction. No air-fluid levels or free intraperitoneal air. No suspicious calcifications. There is XXXX XXXX curvature of the thoracolumbar spine. Otherwise the osseous structures are grossly unremarkable.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age.."
+    ],
+    "retrieved_image_ids": [
+      "1759_IM-0495-1001.dcm",
+      "3322_IM-1588-1001.dcm",
+      "1574_IM-0374-1001.dcm",
+      "1770_IM-0504-1001.dcm",
+      "2949_IM-1348-1001.dcm",
+      "3314_IM-1586-1001.dcm",
+      "1141_IM-0096-1001.dcm",
+      "508_IM-2125-1001.dcm",
+      "3729_IM-1864-1001.dcm",
+      "3939_IM-2010-1001.dcm"
+    ],
+    "findings": [
+      "There is no pleural effusion or pneumothorax",
+      "Osseous structures unremarkable",
+      "Osseous structures are within normal limits for patient age",
+      "Two circular densities overlying the right ribs which were not present in the XXXX CT",
+      "Mediastinal silhouette is unremarkable",
+      "No focal infiltrates or masses",
+      "The cardiomediastinal silhouette is within normal limits for size and contour",
+      "Heart and mediastinum normal",
+      "Visualized osseous structures are unremarkable",
+      "The heart size is normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9727386832237244,
+      0.972165048122406,
+      0.970738410949707,
+      0.9693138599395752,
+      0.9681769013404846,
+      0.9669830799102783,
+      0.9667413830757141,
+      0.9657793045043945,
+      0.964385449886322,
+      0.9643807411193848
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "No pneumothorax, pleural effusion, or focal airspace disease. Heart size normal. Cardiomediastinal silhouette stable. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact.",
+      "No pneumothorax, pleural effusion, or focal airspace disease. Heart size normal. Stable cardiomediastinal silhouette. Nodular opacities consistent with chronic granulomatous disease. Bony structures intact.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications in the paratracheal region. Mild streaky scarring in the right upper lobe. No active pneumonia. Bony structures are intact.",
+      "Heart size normal. No pneumothorax, large pleural effusion, or focal airspace disease. Bony structures appear intact. Calcified right hilar nodules consistent with chronic granulomatous disease.",
+      "Mediastinal contours are normal. Heart size is within normal limits. Multiple scattered calcified pulmonary nodules, XXXX sequela of prior granulomatous disease. Otherwise lungs are clear.. There is no pneumothorax or large pleural effusion. No bony abnormality.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Scattered bilateral calcified pulmonary nodules. No acute bone abnormality.",
+      "The lungs and pleural spaces show no acute abnormality. Stable right lower lobe calcified granulomas. Thin XXXX lingular scar, unchanged. Heart size and pulmonary vascularity within normal limits. Surgical clips are visualized in the right upper quadrant.",
+      "Heart size and mediastinal contours are within normal limits. Diffuse bilateral calcified sequelae of prior granulomatous infection. No pulmonary vascular congestion. No XXXX edema. No focal consolidation. There is no visible pleural effusion or pneumothorax. There is mild anterior wedging of a lower thoracic vertebral body, approximately T11 level.",
+      "Heart size and pulmonary vascularity appear within normal limits. Calcified granuloma is present in the right base. No pneumothorax or pleural effusion is seen. In the lateral right base is identified an ill-defined somewhat oblong opacity. This was not present on the previous study. The remainder of the lungs appear clear.",
+      "There is a 1 cm nodule within one of the lung bases, seen only on the lateral view. There is a calcified right hilar lymph node and right granuloma. Heart size is normal. No pneumothorax.",
+      "there is a rounded opacity in the right lower zone measuring 2.0 cm which is XXXX to be in the posterobasal segment. There is of uncertain etiology but would benefit from followup at XXXX some concern for neoplasm. A XXXX is recommended. No airspace disease, effusion or cavitary nodule. Normal heart size and mediastinum. Visualized XXXX of the chest XXXX are within normal limits.",
+      "Heart size and mediastinal contour within normal limits. Multiple calcified granulomas in the bilateral XXXX and lung parenchyma. No focal airspace consolidation, pneumothorax, or large pleural effusion. No acute osseous abnormality.",
+      "There is scattered calcified granulomas. The lungs are otherwise grossly clear. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "There is a 6 mm nodular opacity in the right upper lobe. This appears XXXX from the prior study. The lungs otherwise appear clear. No pleural effusion or pneumothorax is seen. Heart size and mediastinal contour appear within normal limits.",
+      "Size is normal limits. Cardiomediastinal silhouette has normal contour. There is a vague opacity in the right infrahilar region. There is also a 5 mm well circumscribed nodule in the right upper lung XXXX. It is not well visualized on lateral view.",
+      "Cardiomediastinal silhouette is within normal limits. No focal consolidation. There is right lower lobe scarring. No pneumothorax or large pleural effusion. Granulomas present. No acute bony abnormalities.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. There is a right middle lobe nodule which is denser than adjacent XXXX is most XXXX calcified. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Degenerative endplate changes of the spine.",
+      "Two nodules are noted in the right XXXX XXXX measuring 13 mm and one measuring 16 mm in diameter. The smaller one appears to be within the right upper lobe and the large XXXX appears to be within the left lower lobe. No focal consolidation and no other pulmonary nodules are identified. However, if a full evaluation for lung nodules is desired consider XXXX for further evaluation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size and mediastinal contours appear within normal limits. There is a vague 1.6 cm nodular opacity in the right upper lobe between the anterior second and third ribs, which could represent focal infiltrate or lung nodule. No pleural effusion. No pneumothorax. No acute bony abnormality."
+    ],
+    "reranked_reports": [
+      "Heart size and mediastinal contours appear within normal limits. There is a vague 1.6 cm nodular opacity in the right upper lobe between the anterior second and third ribs, which could represent focal infiltrate or lung nodule. No pleural effusion. No pneumothorax. No acute bony abnormality.",
+      "No pneumothorax, pleural effusion, or focal airspace disease. Heart size normal. Stable cardiomediastinal silhouette. Nodular opacities consistent with chronic granulomatous disease. Bony structures intact.",
+      "No pneumothorax, pleural effusion, or focal airspace disease. Heart size normal. Cardiomediastinal silhouette stable. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact.",
+      "Heart size normal. No pneumothorax, large pleural effusion, or focal airspace disease. Bony structures appear intact. Calcified right hilar nodules consistent with chronic granulomatous disease.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact."
+    ],
+    "key_findings": [
+      "Calcified right hilar nodules consistent with chronic granulomatous disease",
+      "No pneumothorax, large pleural effusion, or focal airspace disease",
+      "Bony structures intact",
+      "Heart size and mediastinal contours appear within normal limits",
+      "Cardiomediastinal silhouette stable",
+      "No pneumothorax, pleural effusion, or focal airspace disease",
+      "Stable cardiomediastinal silhouette",
+      "Nodular densities consistent with chronic granulomatous disease",
+      "Nodular opacities consistent with chronic granulomatous disease",
+      "Bony structures appear intact"
+    ],
+    "reranker_scores": [
+      4.054071426391602,
+      3.2285654544830322,
+      3.1939311027526855,
+      3.1564037799835205,
+      3.0040433406829834
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "mediastinal silhouette",
+      "bony structures",
+      "masses",
+      "size",
+      "osseous",
+      "pleural effusion",
+      "cardiomediastinal silhouette",
+      "chronic granulomatous disease",
+      "right ribs",
+      "intact",
+      "densities",
+      "nodular"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "bony structure of thorax",
+      "maximum size",
+      "Granulomatosis with polyangiitis",
+      "posterior wall of cardia of stomach",
+      "set of upper ribs",
+      "Silhouettenzeichen",
+      "intact",
+      "wall of heart",
+      "nodular",
+      "chest mass",
+      "Pleuritis",
+      "density",
+      "osseous",
+      "Masse"
+    ],
+    "related_terms": [
+      "Granulomatose",
+      "ventricular volume",
+      "irregular mass",
+      "Lymphomatoide Granulomatose",
+      "Pleuraraum",
+      "Komplikation Pneumothorax",
+      "Mediastinalraum",
+      "posterior ends of ribs",
+      "Mediastinum",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "Silhouettenzeichen": 0.6053991317749023,
+      "bony structure of thorax": 0.7584715485572815,
+      "Masse": 0.6663259267807007,
+      "maximum size": 0.6791355013847351,
+      "osseous": 0.9999999403953552,
+      "Pleuritis": 0.7759748697280884,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Granulomatosis with polyangiitis": 0.7751940488815308,
+      "set of upper ribs": 0.7309246063232422,
+      "intact": 1.0000001192092896,
+      "density": 0.8733077049255371,
+      "nodular": 1.0000001192092896
+    }
+  },
+  "run_id": "161bbf52",
+  "time_taken": 10.06,
+  "agent_times": {
+    "agents_1_2_parallel": 0.81,
+    "agent3": 1.47,
+    "agent4": 7.36
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

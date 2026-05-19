@@ -1,0 +1,134 @@
+{
+  "summary": "The patient has stable cardiac and mediastinal contours with prior granulomatous disease and no acute changes.",
+  "structured_output": {
+    "impression": "The patient has stable cardiac and mediastinal contours with prior granulomatous disease and no acute changes.",
+    "key_findings": [
+      "Cardiac and mediastinal contours are within normal limits.",
+      "Prior granulomatous disease.",
+      "The lungs are otherwise clear.",
+      "Bony structures are intact."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.868,
+    "entity_overlap_score": 0.9098,
+    "combined_score": 0.8847,
+    "sentence_results": [
+      {
+        "sentence": "The patient has stable cardiac and mediastinal contours with prior granulomatous disease and no acute changes",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8821
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy.",
+      "Heart size is normal and cardiomediastinal silhouette is normal. There are scattered calcified granulomas throughout both lung XXXX. Lungs are clear bilaterally otherwise. No bony or soft tissue abnormalities.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Stable calcified granulomas. Bony thorax is unremarkable.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications and mediastinum. The lungs are clear. Bony structures are intact.",
+      "The lungs appear clear. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. Pleural spaces are clear.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Normal heart size and mediastinal contours. Clear lungs besides scattered calcified granulomas. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The heart is normal in size and contour. Scattered calcifications are noted, compatible with prior granulomatous disease. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are without focal consolidation, pneumothorax, or pleural effusion. Calcified left hilar lymph XXXX. A calcified granuloma is seen in the left lower lobe. Bony thorax is unremarkable.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are calcified hilar lymph XXXX suggesting prior granulomatous disease. The bony structures of the thorax are intact with no evidence of acute osseous abnormality.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. There are small round calcific density nodules consistent with prior granulomatous disease bilaterally. Otherwise, the lungs are clear without evidence of acute infiltrate or effusion. There are no masses seen. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "There is a calcified granuloma in the right midlung zone. Lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal. Surgical clips are present in the right upper quadrant.",
+      "Lungs are clear without focal infiltrates. Calcified right upper lobe granuloma unchanged from prior. No pneumothorax or pleural effusion. Normal heart size. Normal pulmonary vascularity. Bony thorax intact.",
+      "The lungs appear clear. There are calcified nodules projecting in the right upper lung. Mediastinal contours appear normal. The heart pulmonary XXXX appear normal. Pleural spaces are clear. Surgical clips are identified in the right neck and left mediastinum.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. there are residuals of prior granulomatous infection. Lungs otherwise clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine."
+    ],
+    "reranked_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy."
+    ],
+    "key_findings": [
+      "The lungs are otherwise clear",
+      "Prior granulomatous disease",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Prior cholecystectomy",
+      "Bony structures are intact",
+      "Granulomatous calcifications are present"
+    ],
+    "reranker_scores": [
+      9.277505874633789,
+      9.277505874633789,
+      9.221424102783203,
+      9.221424102783203,
+      8.751323699951172
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiac",
+      "prior",
+      "bony structures",
+      "mediastinal contours",
+      "lungs",
+      "granulomatous disease",
+      "granulomatous calcifications"
+    ],
+    "matched_concepts": [
+      "Segment des anterioren Mediastinums",
+      "coarse calcification",
+      "white lung",
+      "cardiac radiology",
+      "posterior",
+      "Granulomatosis with polyangiitis",
+      "bony structure of thorax"
+    ],
+    "related_terms": [
+      "Lungenhilus",
+      "typically benign calcification",
+      "Granulomatose",
+      "cardiac acquisition",
+      "coarse heterogeneous calcification",
+      "previous",
+      "anatomical structure",
+      "Lunge",
+      "Lymphomatoide Granulomatose",
+      "intrapericardial"
+    ],
+    "similarity_scores": {
+      "cardiac radiology": 0.7298696041107178,
+      "posterior": 0.5809527039527893,
+      "bony structure of thorax": 0.7584715485572815,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "white lung": 0.7236806154251099,
+      "Granulomatosis with polyangiitis": 0.8170756101608276,
+      "coarse calcification": 0.7062774896621704
+    }
+  },
+  "run_id": "1be87d48",
+  "time_taken": 0.64,
+  "agent_times": {
+    "agents_1_2_parallel": 0.14,
+    "agent3": 0.12,
+    "agent4": 0.31
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

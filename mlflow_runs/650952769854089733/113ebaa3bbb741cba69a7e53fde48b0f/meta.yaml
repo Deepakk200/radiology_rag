@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/nagir/Desktop/radiology_rag/mlflow_runs/650952769854089733/113ebaa3bbb741cba69a7e53fde48b0f/artifacts
+end_time: 1772779127102
+entry_point_name: ''
+experiment_id: '650952769854089733'
+lifecycle_stage: active
+run_id: 113ebaa3bbb741cba69a7e53fde48b0f
+run_name: luxuriant-cat-268
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772779126491
+status: 3
+tags: []
+user_id: nagir

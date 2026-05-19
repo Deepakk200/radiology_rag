@@ -1,0 +1,230 @@
+{
+  "summary": "The lungs are well expanded with calcified granuloma posteriorly in the medial right lower lobe and mild degenerative changes of the thoracic spine with some mild loss of T4 and T7 vertebral bodies. No focal consolidation, pleural effusion, or pneumothorax identified. The cardiomediastinal contours are within normal limits. A right-sided chest catheter tip is at the level of the mid SVC.",
+  "structured_output": {
+    "impression": "The lungs are well expanded with calcified granuloma posteriorly in the medial right lower lobe and mild degenerative changes of the thoracic spine with some mild loss of T4 and T7 vertebral bodies. No focal consolidation, pleural effusion, or pneumothorax identified. The cardiomediastinal contours are within normal limits. A right-sided chest catheter tip is at the level of the mid SVC.",
+    "key_findings": [
+      "Calcified granuloma posteriorly in the medial right lower lobe",
+      "Mild degenerative changes of the thoracic spine with some mild loss of T4 and T7 vertebral bodies",
+      "Right-sided chest catheter tip at the level of the mid SVC"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.6964,
+    "entity_overlap_score": 0.9601,
+    "combined_score": 0.8019,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are well expanded with calcified granuloma posteriorly in the medial right lower lobe and mild degenerative changes of the thoracic spine with some mild loss of T4 and T7 vertebral bodies",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.7123
+      },
+      {
+        "sentence": "No focal consolidation, pleural effusion, or pneumothorax identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.3942
+      },
+      {
+        "sentence": "The cardiomediastinal contours are within normal limits",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.4595
+      },
+      {
+        "sentence": "A right-sided chest catheter tip is at the level of the mid SVC",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.7167
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. [Pulmonary vascularity is within normal limits>]. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. No pneumothorax.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Negative for pneumoperitoneum. Bony thorax and soft tissue grossly unremarkable",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and lung volumes. No pleural effusion. There are right upper quadrant surgical clips, perhaps from cholecystectomy.",
+      "",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2542_IM-1053-1001.dcm",
+      "2314_IM-0889-1001.dcm",
+      "2516_IM-1036-1001.dcm",
+      "30_IM-1385-1001.dcm",
+      "100_IM-0002-1001.dcm",
+      "3585_IM-1763-1001.dcm",
+      "3460_IM-1681-1001.dcm",
+      "1883_IM-0572-1001.dcm",
+      "703_IM-2267-1001.dcm",
+      "985_IM-2472-1001.dcm"
+    ],
+    "findings": [
+      "The cardiomediastinal contours are within normal limits",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest",
+      "Both lungs are clear and expanded",
+      "No focal alveolar consolidation, no definite pleural effusion seen",
+      "The visualized osseous structures and upper abdomen are unremarkable",
+      "Negative for pneumoperitoneum",
+      "Frontal and lateral views of the chest show normal size and configuration of the cardiac silhouette",
+      "The lungs are clear without infiltrate",
+      "There is no effusion or pneumothorax",
+      "[Pulmonary vascularity is within normal limits>]"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9721922278404236,
+      0.9700688123703003,
+      0.9679720401763916,
+      0.9666863083839417,
+      0.9655371904373169,
+      0.9646153450012207,
+      0.9638006091117859,
+      0.963787853717804,
+      0.9636633396148682,
+      0.9635398387908936
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There is a dual-lumen right internal jugular central venous catheter, the distal tip projects over the right atrium. There is no apparent pneumothorax. There is no focal lung opacity or pleural effusion. There is stable right upper lung lucency. The cardiopulmonary mediastinal silhouettes are stable. The visualized osseous structures appear within normal limits.",
+      "Right chest central venous line is noted with tip in the mid SVC. There is no pneumothorax. Heart size is normal. No large pleural effusions. No acute focal airspace opacification.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality. The distal tip of a right IJ dual-lumen central venous catheter is at the XXXX which junction.",
+      "Lungs are clear. No focal consolidation, effusion, or pneumothorax. Interval resolution of left effusion. Central venous dialysis catheter unchanged in position. Heart and mediastinal contours are normal. Osseous structures intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left subclavian central catheter tip in distal SVC. No pneumothorax. The lungs are clear.",
+      "There are biapical opacities, possibly scarring. Lungs otherwise appear clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. Right-sided chest XXXX catheter tip is at the lower SVC. Several right axillary surgical clips are noted. There are postoperative changes of right mastectomy.",
+      "The heart is top normal in size. The mediastinum is stable. There is a small retrocardiac density which may be secondary to small hiatal hernia. Left IJ catheter tip at cavoatrial junction. No pneumothorax is seen. The lungs are clear.",
+      "A right-sided chest XXXX remains in XXXX with the distal tip at the level of the mid SVC. The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pulmonary nodules or mass lesions identified. No pneumothorax or pleural effusion. Mild degenerative changes of the thoracic spine.",
+      "There are bilateral pulmonary nodules whose appearances suggest metastatic disease to lungs. In the right lung, there is a 1.9 x 2.1 cm nodule overlying the posterior right 6th rib. There is a 1.0 x 1.2 cm nodule XXXX above this in the interspace between the posterior 5th and 6th ribs on the right. There is a 1.0 x 1.1 cm nodule projecting through the left 9th and 10th interspaces on the PA view. If not already performed, contrast-enhanced XXXX would be XXXX suited to evaluate these findings. There are no focal airspace opacities to suggest pneumonia. To the stomach contours appear grossly clear. Heart size and pulmonary XXXX appear normal. There are left-sided axillary clips. There is a right internal jugular central catheter, the distal tip in right atrium.",
+      "There is a right chest XXXX with catheter tip at the cavoatrial junction. Heart size is at the upper limits of normal. Lungs are grossly clear. No pleural effusion or pneumothorax. There are diffuse degenerative changes of the spine.",
+      "The heart is normal in size. The mediastinum is within normal limits. Aorta is tortuous. Right chest XXXX tip is visualized at the proximal right atrium. The lungs are grossly clear. No pneumothorax is seen. There are deformities of the left lateral 7th and 8th ribs possibly healing or old fractures.",
+      "The heart is normal in size. The mediastinum is unremarkable. The right chest XXXX tip is visualized in the mid SVC. There is no pneumothorax. The lungs are clear.",
+      "There is a left-sided PICC with tip at the caval atrial junction. The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. Stable short segment catheter tubing overlying the left XXXX, XXXX to reside within anterior chest soft tissues on recent chest CT. Stable remote posttraumatic changes of multiple right ribs.",
+      "Cardiac and mediastinal contours are within normal limits. Right chest XXXX tip in the low SVC. Right granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "No focal consolidation, effusion, or pneumothorax. Normal heart size. Stable left subclavian chest XXXX catheter tip in mid SVC. Lungs are well expanded. Calcified granuloma posteriorly in the medial right lower lobe. Postsurgical changes of anterior lower cervical spine fusion. Thoracic spine demonstrates mild degenerative changes with some mild XXXX loss of T4 and T7 vertebral bodies.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. A right-sided Mediport catheter is noted. No pleural effusion is identified.",
+      "The heart is borderline in size. The aorta is mildly tortuous. XXXX right IJ catheter is in XXXX with tip in proximal right atrium/cavoatrial junction. There is no pneumothorax. Lungs are grossly clear. There is no large effusion.",
+      "There is a right IJ central venous catheter with tip overlying the inferior SVC. Cardiac silhouette is normal size. Normal mediastinal contour and pulmonary vasculature. There is a small right pleural effusion. Otherwise, lungs are without focal airspace disease.",
+      "Central venous catheter tip in the right atrium. Heart size and shape are normal. Trachea and XXXX bronchi appear normal. The lungs are reasonably well expanded. There XXXX and patchy nodular densities in both lower lung XXXX more marked on the right than the left. There is scattered areas of bronchial wall thickening, well-seen in the left upper lobe. There is loss of definition of part of the left heart XXXX. No effusions no pneumothorax.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC."
+    ],
+    "reranked_reports": [
+      "No focal consolidation, effusion, or pneumothorax. Normal heart size. Stable left subclavian chest XXXX catheter tip in mid SVC. Lungs are well expanded. Calcified granuloma posteriorly in the medial right lower lobe. Postsurgical changes of anterior lower cervical spine fusion. Thoracic spine demonstrates mild degenerative changes with some mild XXXX loss of T4 and T7 vertebral bodies.",
+      "A right-sided chest XXXX remains in XXXX with the distal tip at the level of the mid SVC. The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pulmonary nodules or mass lesions identified. No pneumothorax or pleural effusion. Mild degenerative changes of the thoracic spine.",
+      "There are biapical opacities, possibly scarring. Lungs otherwise appear clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. Right-sided chest XXXX catheter tip is at the lower SVC. Several right axillary surgical clips are noted. There are postoperative changes of right mastectomy.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC.",
+      "Central venous catheter tip in the right atrium. Heart size and shape are normal. Trachea and XXXX bronchi appear normal. The lungs are reasonably well expanded. There XXXX and patchy nodular densities in both lower lung XXXX more marked on the right than the left. There is scattered areas of bronchial wall thickening, well-seen in the left upper lobe. There is loss of definition of part of the left heart XXXX. No effusions no pneumothorax."
+    ],
+    "key_findings": [
+      "There is scattered areas of bronchial wall thickening, well-seen in the left upper lobe",
+      "Trachea and XXXX bronchi appear normal",
+      "No focal consolidation, effusion, or pneumothorax",
+      "Several right axillary surgical clips are noted",
+      "There is loss of definition of part of the left heart XXXX",
+      "Heart size and shape are normal",
+      "No focal airspace consolidation",
+      "No pleural effusion or pneumothorax",
+      "Right-sided chest XXXX catheter tip is at the lower SVC",
+      "Thoracic spine demonstrates mild degenerative changes with some mild XXXX loss of T4 and T7 vertebral bodies"
+    ],
+    "reranker_scores": [
+      3.341295003890991,
+      2.741713523864746,
+      2.703922986984253,
+      2.1883091926574707,
+      2.14553165435791
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "no focal consolidation",
+      "mild",
+      "catheter tip",
+      "vertebral bodies",
+      "xxxx",
+      "lateral views",
+      "pneumoperitoneum",
+      "pneumothorax",
+      "heart size",
+      "well-seen",
+      "infiltrate",
+      "normal size",
+      "shape",
+      "lateral radiographs",
+      "no definite"
+    ],
+    "matched_concepts": [
+      "definite",
+      "Pneumothorax",
+      "mild",
+      "Invasion",
+      "maximum size",
+      "L2 vertebral body",
+      "focal enhancement",
+      "impression",
+      "curved",
+      "stereotactic radiography",
+      "Xanthom",
+      "lateral view",
+      "chest mass",
+      "Pneumoperitoneum",
+      "suprapubic catheter"
+    ],
+    "related_terms": [
+      "focal asymmetry",
+      "benign",
+      "average diameter",
+      "drop-shaped",
+      "XR-RF",
+      "Xenetix",
+      "Infiltrationsweg",
+      "Pneumoperikard",
+      "lateral decubitus view",
+      "incomplete"
+    ],
+    "similarity_scores": {
+      "focal enhancement": 0.5852034091949463,
+      "mild": 1.0,
+      "suprapubic catheter": 0.6956345438957214,
+      "L2 vertebral body": 0.8340246677398682,
+      "Xanthom": 0.47614017128944397,
+      "lateral view": 0.9709856510162354,
+      "Pneumoperitoneum": 1.0000001192092896,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "impression": 0.3749893307685852,
+      "Invasion": 0.5937312841415405,
+      "maximum size": 0.6754903793334961,
+      "curved": 0.6750222444534302,
+      "stereotactic radiography": 0.5969891548156738,
+      "definite": 0.8574750423431396
+    }
+  },
+  "run_id": "544a8904",
+  "time_taken": 11.64,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.27,
+    "agent4": 11.14
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

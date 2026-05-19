@@ -1,0 +1,230 @@
+{
+  "summary": "No acute bony abnormalities are identified. The lungs are clear without signs of pneumonia or infection. The heart and mediastinum appear normal. There are scattered calcified granulomas.",
+  "structured_output": {
+    "impression": "No acute bony abnormalities are identified. The lungs are clear without signs of pneumonia or infection. The heart and mediastinum appear normal. There are scattered calcified granulomas.",
+    "plain_english": "We didn't find any signs of a recent injury or break in your bones. Your lungs look healthy and there's no sign of pneumonia or infection. Your heart and the area around it look normal. We did find some small, harmless calcium deposits in your lungs.",
+    "key_findings": [
+      "No acute bony abnormalities",
+      "Clear lungs without signs of pneumonia or infection",
+      "Normal heart and mediastinum",
+      "Scattered calcified granulomas"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7512,
+    "entity_overlap_score": 0.9367,
+    "combined_score": 0.8254,
+    "sentence_results": [
+      {
+        "sentence": "No acute bony abnormalities are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5584
+      },
+      {
+        "sentence": "The lungs are clear without signs of pneumonia or infection",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5167
+      },
+      {
+        "sentence": "The heart and mediastinum appear normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6623
+      },
+      {
+        "sentence": "There are scattered calcified granulomas",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6391
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The heart is normal in size. The mediastinum is stable. Calcified right paratracheal lymph XXXX are seen. Aorta is atherosclerotic. The lungs are mildly hypoinflated without focal consolidation. There is no pleural effusion.",
+      "The lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable.",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. There are XXXX multilevel degenerative changes of the thoracic spine.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. There is right greater than left biapical bullous emphysema. No focal consolidation, pleural effusion, or pneumothorax identified. There are XXXX degenerative changes of the thoracic spine.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX and soft tissues are unremarkable.",
+      "Lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette. There are postoperative changes of cervical spine fusion."
+    ],
+    "retrieved_image_ids": [
+      "1503_IM-0329-5001.dcm",
+      "3612_IM-1785-1001.dcm",
+      "2993_IM-1380-1001.dcm",
+      "782_IM-2324-1001.dcm",
+      "3241_IM-1534-1001.dcm",
+      "3628_IM-1796-1001.dcm",
+      "3521_IM-1719-4001.dcm",
+      "1467_IM-0302-1001.dcm",
+      "510_IM-2126-1001.dcm",
+      "982_IM-2470-1001.dcm"
+    ],
+    "findings": [
+      "XXXX and soft tissues are unremarkable",
+      "The lungs focal airspace consolidation",
+      "The lungs are clear without focal consolidation, effusion, or pneumothorax",
+      "The cardiomediastinal contours are within normal limits",
+      "Normal cardiomediastinal silhouette",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette",
+      "Visualized osseous structures of the thorax are without acute abnormality",
+      "Pulmonary vascularity is within normal limits",
+      "The lungs are clear bilaterally",
+      "No XXXX focal airspace consolidation or pleural effusion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9335399270057678,
+      0.9278503656387329,
+      0.927524209022522,
+      0.9268248081207275,
+      0.9267897605895996,
+      0.9265186190605164,
+      0.9254195690155029,
+      0.9250726699829102,
+      0.9246903657913208,
+      0.9239209890365601
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Acromioclavicular arthritis is present, XXXX severe.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. Arthritic changes are seen throughout the spine and both XXXX.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures show several old rib fractures unchanged in the prior study on the left.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is an old healed fracture through the right 8th rib.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax demonstrate healed, remote bilateral rib fractures without acute abnormality.",
+      "Lucency crosses the 10th left posterior rib. Visualized portions of the thoracic spine are unremarkable. Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion.",
+      "Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Postsurgical changes of the cervical spine are present.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality. A right humeral intramedullary XXXX is noted incidentally, without evidence of XXXX complicating features.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. There is no pleural effusion or pneumothorax. Old right-sided rib deformities are noted.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes in the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is no pulmonary nodule identified. There is a left humerus prosthesis partly demonstrated.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. First rib fracture not well demonstrated on XXXX study..",
+      "The lungs are clear. Heart and pulmonary XXXX appear normal. The pleural spaces are clear and mediastinal contours are normal. Nodular density overlying the anterior left 4th rib XXXX represents a healing rib fracture.",
+      "There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation XXXX is noted.",
+      "There is a single calcified granuloma in the right lung base. The lungs are otherwise grossly clear bilaterally. There is no pneumothorax or pleural effusion. Cardiac and mediastinal silhouettes are normal. There are cholecystectomy clips in the right upper quadrant of the abdomen. Small T-spine osteophytes are noted.",
+      "The lungs are clear. No pleural effusion is seen. The heart and mediastinum are normal. Arthritic changes of the spine are present."
+    ],
+    "reranked_reports": [
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation XXXX is noted.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. There is no pleural effusion or pneumothorax. Old right-sided rib deformities are noted.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "Lucency crosses the 10th left posterior rib. Visualized portions of the thoracic spine are unremarkable. Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion."
+    ],
+    "key_findings": [
+      "Normal heart size and mediastinal contour",
+      "Right humeral internal fixation XXXX is noted",
+      "There are scattered calcified granulomas",
+      "Lucency crosses the 10th left posterior rib",
+      "old left rib fractures",
+      "The lungs are otherwise clear",
+      "There is no pneumothorax or large pleural effusion",
+      "No pleural effusions or pneumothoraces",
+      "The heart is normal in size",
+      "There is no pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      7.786766529083252,
+      7.351421356201172,
+      6.664646625518799,
+      6.601131916046143,
+      5.776780128479004
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "thorax",
+      "scattered",
+      "pleural effusion",
+      "heart",
+      "visualized osseous structures",
+      "bilaterally",
+      "pleural effusions",
+      "focal airspace",
+      "pulmonary vascularity",
+      "normal cardiomediastinal",
+      "chest",
+      "focal consolidation",
+      "cardiomediastinal contours",
+      "acute abnormality",
+      "pneumothorax"
+    ],
+    "matched_concepts": [
+      "vascular",
+      "Thorax",
+      "scattered",
+      "mid myocardium",
+      "abnormal",
+      "Pleuritis",
+      "wall of heart",
+      "chest mass",
+      "focal enhancement",
+      "segment of central retinal vein",
+      "airspace",
+      "Pneumothorax",
+      "bilateral",
+      "Osteolyse"
+    ],
+    "related_terms": [
+      "medial vein of lateral ventricle",
+      "Komplikation Pneumothorax",
+      "interstitial lung disease",
+      "female thorax",
+      "female chest wall",
+      "abnormal implant contour",
+      "focal",
+      "pulmonary nodule",
+      "partially solid",
+      "focal bulge"
+    ],
+    "similarity_scores": {
+      "Thorax": 1.0,
+      "scattered": 0.9999999403953552,
+      "Pleuritis": 0.7654919624328613,
+      "wall of heart": 0.6370670795440674,
+      "Osteolyse": 0.5629610419273376,
+      "bilateral": 0.9176393151283264,
+      "airspace": 0.7190420627593994,
+      "vascular": 0.6716591119766235,
+      "mid myocardium": 0.5287913084030151,
+      "chest mass": 0.7648900151252747,
+      "focal enhancement": 0.6507872343063354,
+      "segment of central retinal vein": 0.5810155868530273,
+      "abnormal": 0.6981486082077026,
+      "Pneumothorax": 1.0000001192092896
+    }
+  },
+  "run_id": "55e1c609",
+  "time_taken": 13.43,
+  "agent_times": {
+    "agents_1_2_parallel": 0.2,
+    "agent3": 0.52,
+    "agent4": 12.47
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

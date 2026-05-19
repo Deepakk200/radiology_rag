@@ -1,0 +1,226 @@
+{
+  "summary": "The patient's chest X-ray shows a normal heart size, clear lungs, and intact bony structures. A small hiatal hernia is noted. No pneumothorax, pleural effusion, or focal airspace disease is observed.",
+  "structured_output": {
+    "impression": "The patient's chest X-ray shows a normal heart size, clear lungs, and intact bony structures. A small hiatal hernia is noted. No pneumothorax, pleural effusion, or focal airspace disease is observed.",
+    "key_findings": [
+      "Normal heart size",
+      "Clear lungs",
+      "Intact bony structures",
+      "Small hiatal hernia",
+      "No pneumothorax",
+      "No pleural effusion",
+      "No focal airspace disease"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.7446,
+    "entity_overlap_score": 0.9369,
+    "combined_score": 0.8215,
+    "sentence_results": [
+      {
+        "sentence": "The patient's chest X-ray shows a normal heart size, clear lungs, and intact bony structures",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7269
+      },
+      {
+        "sentence": "A small hiatal hernia is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8825
+      },
+      {
+        "sentence": "No pneumothorax, pleural effusion, or focal airspace disease is observed",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7901
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact. Small hiatal hernia.",
+      "Heart size is normal. Stable mediastinal contour. No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion. Mild thoracic spine degenerative change.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The heart is normal in size and contour. The lung volumes are low with bronchovascular crowding. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine."
+    ],
+    "retrieved_image_ids": [
+      "1672_IM-0443-4001.dcm",
+      "299_IM-1377-1001.dcm",
+      "1054_IM-0040-1001.dcm",
+      "644_IM-2223-1001.dcm",
+      "890_IM-2403-1001.dcm",
+      "1764_IM-0498-1001.dcm",
+      "3223_IM-1523-1001.dcm",
+      "3857_IM-1952-1001.dcm",
+      "1354_IM-0230-1001.dcm",
+      "3426_IM-1656-1001.dcm"
+    ],
+    "findings": [
+      "There is no focal air space opacity to suggest a pneumonia",
+      "There are minimal degenerative changes of the spine",
+      "No focal airspace consolidation, suspicious pulmonary opacity, pneumothorax, or pleural effusion",
+      "No pleural effusions or pneumothoraces",
+      "Stable mediastinal contour",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "Osseous structures are within normal limits for patient age",
+      "The cardiac contours are normal",
+      "Prior granulomatous disease",
+      "Cardiac and mediastinal contours are within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9794903993606567,
+      0.9784277677536011,
+      0.9746549129486084,
+      0.9735605120658875,
+      0.9730758666992188,
+      0.9730724692344666,
+      0.9727696776390076,
+      0.9725940227508545,
+      0.9725015163421631,
+      0.9723778963088989
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact.",
+      "No pneumothorax, pleural effusion , or focal airspace disease. Heart size within normal limits. Cardiomediastinal silhouette is clear. Bony structures appear intact.",
+      "The heart and cardiomediastinal silhouette are stable in size and contour. There is no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "The heart and cardiomediastinal silhouette are normal in size and contour. There is no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "The cardiomediastinal silhouette is normal in size and contour. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart and mediastinal contours are normal. Osseous structures intact.",
+      "Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart and mediastinal contours are normal. Osseous structures intact.",
+      "The heart and cardiomediastinal silhouette or normal in size and contour. There is no focal air space opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "The heart and cardiomediastinal silhouette are normal in size and shape. There is no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Heart size and cardiomediastinal contours are normal. Lungs are clear without focal air space opacity, pleural effusion, or pneumothorax. Osseous structures are intact.",
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion.",
+      "The cardiac silhouette, upper mediastinum and pulmonary vasculature are within normal limits. There is no acute air space infiltrate, pleural effusion or pneumothorax. The visualized osseous structures are intact.",
+      "The heart size and mediastinal silhouette are within normal limits. No pneumothorax or pleural effusions. The lungs are clear. No focal consolidations. The osseous structures are intact.",
+      "The heart size and cardiomediastinal silhouette are normal. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Heart size within normal limits. Cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. No focal consolidations. No pleural effusions. Bony structures are intact."
+    ],
+    "reranked_reports": [
+      "Heart size is normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact.",
+      "No pneumothorax, pleural effusion , or focal airspace disease. Heart size within normal limits. Cardiomediastinal silhouette is clear. Bony structures appear intact.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact.",
+      "The heart and cardiomediastinal silhouette are normal in size and shape. There is no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "The heart and cardiomediastinal silhouette are normal in size and contour. There is no focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact."
+    ],
+    "key_findings": [
+      "The osseous structures are intact",
+      "Bony structures appear intact",
+      "Cardiomediastinal silhouette is clear",
+      "Bony structures intact",
+      "There is no focal airspace opacity, pleural effusion, or pneumothorax",
+      "No pneumothorax, pleural effusion, or focal airspace disease",
+      "The heart and cardiomediastinal silhouette are normal in size and contour",
+      "Heart size within normal limits",
+      "The heart and cardiomediastinal silhouette are normal in size and shape",
+      "No pneumothorax, pleural effusion , or focal airspace disease"
+    ],
+    "reranker_scores": [
+      8.552864074707031,
+      7.99997615814209,
+      7.900612831115723,
+      6.728457450866699,
+      6.674796104431152
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "shape",
+      "cardiac contours",
+      "focal air space",
+      "suspicious",
+      "pulmonary opacity",
+      "no pneumothorax",
+      "contour heart size",
+      "spine",
+      "cardiomediastinal silhouette",
+      "size",
+      "osseous structures",
+      "focal airspace disease",
+      "intact",
+      "degenerative changes",
+      "pneumothoraces"
+    ],
+    "matched_concepts": [
+      "osseous",
+      "intact",
+      "degenerative brain disorder",
+      "maximum size",
+      "air containing",
+      "airspace",
+      "suspicious",
+      "posterior wall of cardia of stomach",
+      "Pneumothorax",
+      "curved",
+      "Spinecho",
+      "median cubital vein",
+      "medial vein of lateral ventricle",
+      "lung imaging observation"
+    ],
+    "related_terms": [
+      "medium",
+      "focal bulge",
+      "enlarged",
+      "Osteolyse",
+      "H vertebra",
+      "Shmoo-shaped heart",
+      "medial vein of left lateral ventricle",
+      "fractured",
+      "benign",
+      "Degenerative Erkrankung"
+    ],
+    "similarity_scores": {
+      "curved": 0.6750222444534302,
+      "medial vein of lateral ventricle": 0.5933061838150024,
+      "air containing": 0.6034939885139465,
+      "suspicious": 1.0000001192092896,
+      "lung imaging observation": 0.5244271755218506,
+      "Pneumothorax": 0.899139404296875,
+      "median cubital vein": 0.5243988037109375,
+      "Spinecho": 0.7487227916717529,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "maximum size": 0.6791355013847351,
+      "osseous": 0.6697268486022949,
+      "airspace": 0.6171143054962158,
+      "intact": 1.0000001192092896,
+      "degenerative brain disorder": 0.6440116167068481
+    }
+  },
+  "run_id": "ff7a9531",
+  "time_taken": 8.05,
+  "agent_times": {
+    "agents_1_2_parallel": 0.09,
+    "agent3": 0.19,
+    "agent4": 7.67
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

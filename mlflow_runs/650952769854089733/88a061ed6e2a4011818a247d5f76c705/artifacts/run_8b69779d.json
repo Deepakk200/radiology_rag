@@ -1,0 +1,233 @@
+{
+  "summary": "The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis is noted. The heart size is within normal limits.",
+  "structured_output": {
+    "impression": "The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis is noted. The heart size is within normal limits.",
+    "key_findings": [
+      "Hyperinflated lungs",
+      "Flattening of the diaphragms",
+      "Tapering of the distal pulmonary vasculature",
+      "No focal consolidation",
+      "Thoracic spondylosis",
+      "Normal heart size"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6034,
+    "entity_overlap_score": 0.9415,
+    "combined_score": 0.7386,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6801
+      },
+      {
+        "sentence": "There is no focal consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4802
+      },
+      {
+        "sentence": "Thoracic spondylosis is noted",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.818
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8185
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. Slight thoracolumbar curvature is noted.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "There is scattered calcified granulomas. The lungs are otherwise grossly clear. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The heart is normal in size. The mediastinum is unremarkable. Mild emphysematous changes are noted. The lungs are otherwise clear.",
+      "Chest. Both lungs are clear and expanded with no pleural air collections or parenchymal consolidations. Heart and mediastinum remain normal. Lumbosacral spine. XXXX, disc spaces, and alignment are normal. Sacrum and sacroiliac joints are normal.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are well expanded without consolidation or edema. No pneumothorax or pleural effusion. Visualized osseous structures are unremarkable.",
+      "Trachea is midline. Normal heart. Clear lungs. No pneumothorax. No pleural effusion.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits. There are mild thoracic spine degenerative changes.",
+      "The trachea is midline. Negative for pneumothorax, pleural effusion, or focal airspace consolidation. The heart size is normal.",
+      "The heart is top normal in size. The mediastinum is stable. There is a small retrocardiac density which may be secondary to small hiatal hernia. Left IJ catheter tip at cavoatrial junction. No pneumothorax is seen. The lungs are clear."
+    ],
+    "retrieved_image_ids": [
+      "2305_IM-0882-1001.dcm",
+      "3240_IM-1534-1001.dcm",
+      "537_IM-2143-1001.dcm",
+      "3297_IM-1575-1001.dcm",
+      "66_IM-2236-1001.dcm",
+      "1199_IM-0133-1001.dcm",
+      "1178_IM-0121-1001.dcm",
+      "1815_IM-0527-1001.dcm",
+      "1788_IM-0513-1001.dcm",
+      "3462_IM-1683-1001.dcm"
+    ],
+    "findings": [
+      "The heart is top normal in size",
+      "The cardiomediastinal contours are grossly unremarkable",
+      "Mild emphysematous changes are noted",
+      "Both lungs are clear and expanded with no pleural air collections or parenchymal consolidations",
+      "The mediastinum is stable",
+      "There is no pneumothorax or large pleural effusion",
+      "The heart is normal in size",
+      "No pneumothorax or pleural effusion",
+      "Negative for pneumothorax, pleural effusion, or focal airspace consolidation",
+      "The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9735957384109497,
+      0.9727233648300171,
+      0.9726564288139343,
+      0.9720377922058105,
+      0.9719938039779663,
+      0.9708505868911743,
+      0.9703965187072754,
+      0.9702495336532593,
+      0.9681813716888428,
+      0.9680033922195435
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits for size. Pulmonary vasculature is within normal limits. No focal consolidations, effusions, or pneumothoraces. No acute bony abnormality.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size is within normal limits.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits.",
+      "Heart size is within normal limits. No focal airspace disease. No pneumothorax or effusion.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "Heart size and mediastinal contours are within normal limits. There is no pneumothorax, pleural effusion, focal airspace consolidation.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion."
+    ],
+    "reranked_reports": [
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion.",
+      "Heart size and mediastinal contours are within normal limits. There is no pneumothorax, pleural effusion, focal airspace consolidation.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion."
+    ],
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No focal consolidation, pneumothorax or pleural effusion",
+      "Heart size is within normal limits",
+      "Heart size and mediastinal contours are within normal limits",
+      "No pneumothorax or pleural effusion",
+      "Mediastinal contours are within normal limits",
+      "There is no pneumothorax, pleural effusion, focal airspace consolidation",
+      "No pleural effusion or pneumothorax",
+      "No focal airspace consolidations",
+      "Heart size and mediastinal contour are within normal limits"
+    ],
+    "reranker_scores": [
+      9.43435287475586,
+      8.919530868530273,
+      7.9459452629089355,
+      6.41348123550415,
+      6.41348123550415
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "emphysematous changes",
+      "mild",
+      "mediastinal contour",
+      "pneumothorax",
+      "heart size",
+      "pleural air",
+      "hyperinflated",
+      "distal pulmonary vasculature",
+      "focal consolidation",
+      "focal airspace consolidation",
+      "flattening",
+      "mediastinal contours",
+      "mediastinum",
+      "diaphragms",
+      "stable"
+    ],
+    "matched_concepts": [
+      "sub-diaphragm region",
+      "Pneumothorax",
+      "mild",
+      "Pleuritis",
+      "Flatter-",
+      "stable",
+      "airspace",
+      "focal enhancement",
+      "Segment des anterioren Mediastinums",
+      "emphysematous",
+      "Mediastinum",
+      "anatomical line of lung",
+      "hyperinflated",
+      "chest mass",
+      "Mediastinaldrainage"
+    ],
+    "related_terms": [
+      "benign",
+      "hypoinflated",
+      "hinteres Mediastinum",
+      "Mediastinaldrainage",
+      "Pleurapunktion",
+      "overinflated",
+      "distal",
+      "Emphysem",
+      "focal enhancement",
+      "rechtes diaphragmatisches Peritoneum"
+    ],
+    "similarity_scores": {
+      "emphysematous": 0.7866261005401611,
+      "mild": 1.0,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "Pleuritis": 0.7639054656028748,
+      "hyperinflated": 1.0,
+      "anatomical line of lung": 0.5736680030822754,
+      "focal enhancement": 0.6507872343063354,
+      "airspace": 0.5926249623298645,
+      "Flatter-": 0.7684024572372437,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "Mediastinum": 1.0,
+      "sub-diaphragm region": 0.7700855731964111,
+      "stable": 1.0
+    }
+  },
+  "run_id": "8b69779d",
+  "time_taken": 9.25,
+  "agent_times": {
+    "agents_1_2_parallel": 0.1,
+    "agent3": 0.27,
+    "agent4": 8.79
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "summary": "The lungs are hyperexpanded with pleural-parenchymal scarring. The heart is normal in size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The cardiomediastinal silhouette is normal in size and contour.",
+  "structured_output": {
+    "impression": "The lungs are hyperexpanded with pleural-parenchymal scarring. The heart is normal in size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The cardiomediastinal silhouette is normal in size and contour.",
+    "key_findings": [
+      "Hyperexpanded lungs",
+      "Pleural-parenchymal scarring",
+      "Normal heart size",
+      "Unremarkable mediastinum",
+      "Tortuous, calcified thoracic aorta"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7136,
+    "entity_overlap_score": 0.9456,
+    "combined_score": 0.8064,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hyperexpanded with pleural-parenchymal scarring",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.6262
+      },
+      {
+        "sentence": "The heart is normal in size",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.53
+      },
+      {
+        "sentence": "The mediastinum is unremarkable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5636
+      },
+      {
+        "sentence": "A tortuous, calcified thoracic aorta is present",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.7008
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is normal in size and contour",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6814
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "The cardiomediastinal silhouette is normal in size and contour. Biapical fibronodular thickening/scarring. Hyperexpanded lungs without focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.",
+      "Trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures show no acute abnormalities. Lateral view reveals mild degenerative changes of the thoracic spine.",
+      "Heart size and cardiomediastinal silhouette are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Osseous structures are grossly intact.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are normal.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "915_IM-2418-2002.dcm",
+      "2172_IM-0786-1001.dcm",
+      "3723_IM-1860-1001.dcm",
+      "1396_IM-0252-2001.dcm",
+      "2445_IM-0981-2002.dcm",
+      "200_IM-0653-1001.dcm",
+      "1007_IM-0008-1001.dcm",
+      "1330_IM-0213-1001.dcm",
+      "986_IM-2473-2002.dcm",
+      "1450_IM-0291-1001.dcm"
+    ],
+    "findings": [
+      "The visualized bony structures show no acute abnormalities",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "Osseous structures are grossly intact",
+      "Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax",
+      "The cardiomediastinal silhouette is normal in size and contour",
+      "Hyperexpanded lungs without focal consolidation, pneumothorax or large pleural effusion",
+      "The mediastinum is unremarkable",
+      "There is no pneumothorax",
+      "No acute bony abnormality",
+      "The lungs are clear, without evidence of acute infiltrate or effusion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9762541055679321,
+      0.9753460884094238,
+      0.9734845161437988,
+      0.9729369878768921,
+      0.9728378057479858,
+      0.9727457165718079,
+      0.9723250269889832,
+      0.9722608327865601,
+      0.9722583293914795,
+      0.9722408056259155
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated. There is biapical scarring. No acute infiltrate or pleural effusion seen.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated with XXXX XXXX opacities compatible with pleural-parenchymal scarring. There is no acute infiltrate or effusion.",
+      "There is hyperexpansion. The heart size is normal. There is no pleural effusion or pneumothorax. Two circular densities overlying the right ribs which were not present in the XXXX CT. No focal infiltrates",
+      "The heart size and pulmonary vascularity appear within normal limits. There has been clearing of left base airspace opacities. The lungs now appear clear. No pneumothorax or pleural effusion is seen. The lungs appear hyperexpanded consistent with emphysema.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. Biapical scarring noted. No pleural effusions or pneumothoraces.",
+      "The heart size and pulmonary vascular appear within normal limits. The lungs appear hyperexpanded consistent with emphysema. Calcified lymph XXXX and granuloma are noted. No acute appearing focal airspace disease is seen. No pleural effusion or pneumothorax is noted.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are hyperexpanded. Scattered granuloma. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "Lungs are hyperinflated with flattening of the diaphragms and increased AP chest diameter, compatible with emphysema. There is no evidence of focal infiltrate, pneumothorax, pleural effusion, or identified mass lesion. There is normal cardiomediastinal contours.",
+      "Heart size and mediastinal contours appear within normal limits. Hyperinflated lungs with flattening of diaphragms, compatible with emphysema. No focal consolidation, pleural effusion or pneumothorax. No acute bony abnormality.",
+      "The lungs appear hyperexpanded suggesting emphysema. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. Calcified granuloma is identified. No pneumothorax or pleural effusion is seen.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated with flattening of the hemidiaphragms. Coarsened interstitial testes appear chronic and compatible with emphysema. There is minimal XXXX scarring or atelectasis in the left lung base. The lungs are otherwise clear of focal infiltrate, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded. No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated.",
+      "The lungs are hyperexpanded consistent with emphysema. Pectus carinatum is noted. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. Calcified granuloma are noted. Vascular calcification is noted.",
+      "The heart is normal in size. The mediastinum is unremarkable. Emphysematous changes are identified. The lungs are otherwise grossly clear.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "The heart is normal size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The lungs are hyperexpanded, consistent with emphysema. There is no pleural effusion, pneumothorax, or focal airspace disease. The XXXX are unremarkable.",
+      "Lungs are hyperexpanded. Bullae are present in the upper lobes. No focal infiltrates or masses in the lungs. Heart size normal.",
+      "Heart size within normal limits. There is mild hyperexpansion with flattening diaphragms and bronchovascular crowding in the lung bases compatible with emphysema. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax.",
+      "The heart is not enlarged. The bilateral pulmonary arteries appear enlarged. The lungs are hyperexpanded the hemidiaphragms are flattened. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The lungs are hyperexpanded. There is a large rounded lucency in the right upper lung, XXXX large emphysematous XXXX. There are XXXX biapical opacities, XXXX scarring. No focal airspace consolidation to suggest pneumonia. There is no pleural effusion. No pneumothorax. Normal heart size. There are minimal degenerative changes of the spine."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated with XXXX XXXX opacities compatible with pleural-parenchymal scarring. There is no acute infiltrate or effusion.",
+      "The heart is normal size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The lungs are hyperexpanded, consistent with emphysema. There is no pleural effusion, pneumothorax, or focal airspace disease. The XXXX are unremarkable.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated. There is biapical scarring. No acute infiltrate or pleural effusion seen.",
+      "The heart is normal in size. The mediastinum is unremarkable. Emphysematous changes are identified. The lungs are otherwise grossly clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded. No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated."
+    ],
+    "key_findings": [
+      "The heart is normal size",
+      "The lungs are hyperinflated",
+      "There is no pneumothorax the lungs are hyperinflated",
+      "The lungs are otherwise grossly clear",
+      "Possibility of tuberculosis should be excluded",
+      "Emphysematous changes are identified",
+      "There is no pleural effusion, pneumothorax, or focal airspace disease",
+      "There is no acute infiltrate or effusion",
+      "The heart is normal in size",
+      "The mediastinum is unremarkable"
+    ],
+    "reranker_scores": [
+      7.688105583190918,
+      7.3522539138793945,
+      6.535747051239014,
+      6.183635711669922,
+      6.072735786437988
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "visualized bony structures",
+      "focal airspace",
+      "evidence",
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "pleural effusion",
+      "size",
+      "contour",
+      "cardiomediastinal silhouette",
+      "effusion",
+      "emphysematous changes",
+      "intact",
+      "tuberculosis",
+      "osseous structures"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "double contour sign",
+      "Pneumothorax",
+      "bony structure of thorax",
+      "emphysematous",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "tuberculous arthritis",
+      "intact",
+      "wall of heart",
+      "material extrusion",
+      "chest mass",
+      "test",
+      "osseous",
+      "Pleuritis"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "ventricular volume",
+      "Kontusion",
+      "Tuberculum",
+      "Pleuraraum",
+      "Segment des Cingulums",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax",
+      "posterior surface of cardia of stomach",
+      "medium"
+    ],
+    "similarity_scores": {
+      "bony structure of thorax": 0.6450297832489014,
+      "airspace": 0.7190420627593994,
+      "test": 0.5190060138702393,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "double contour sign": 0.7162997722625732,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "material extrusion": 0.5952214002609253,
+      "emphysematous": 0.7866261005401611,
+      "intact": 1.0000001192092896,
+      "tuberculous arthritis": 0.6045024991035461,
+      "osseous": 0.6697268486022949
+    }
+  },
+  "run_id": "8022e478",
+  "time_taken": 9.04,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.48,
+    "agent4": 8.12
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

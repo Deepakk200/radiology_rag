@@ -1,0 +1,247 @@
+{
+  "summary": "A minimally displaced fracture is present on right rib 4. There is a small amount of pleural fluid deep to the fracture. No pleural air collection is noted. The lungs are clear and expanded. The heart and mediastinum are normal. Atelectasis and consolidation are not detected. Pleural effusion and pneumothorax are not present.",
+  "structured_output": {
+    "impression": "A minimally displaced fracture is present on right rib 4. There is a small amount of pleural fluid deep to the fracture. No pleural air collection is noted. The lungs are clear and expanded. The heart and mediastinum are normal. Atelectasis and consolidation are not detected. Pleural effusion and pneumothorax are not present.",
+    "plain_english": "We found a small crack in one of your ribs, which is not a serious injury. There is a small amount of fluid in the space around your lungs, but it's not a sign of infection or a problem. Your lungs are clear and healthy, and your heart and chest area look normal. We didn't find any signs of pneumonia or infection in your lungs, and there is no air in the space around your lungs that could cause a problem.",
+    "key_findings": [
+      "Minimally displaced fracture on right rib 4",
+      "Small amount of pleural fluid deep to the fracture",
+      "No pleural air collection",
+      "Lungs are clear and expanded",
+      "Heart and mediastinum are normal"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.4351,
+    "entity_overlap_score": 0.9364,
+    "combined_score": 0.6356,
+    "sentence_results": [
+      {
+        "sentence": "A minimally displaced fracture is present on right rib 4",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6154
+      },
+      {
+        "sentence": "There is a small amount of pleural fluid deep to the fracture",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6145
+      },
+      {
+        "sentence": "No pleural air collection is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5253
+      },
+      {
+        "sentence": "The lungs are clear and expanded",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5326
+      },
+      {
+        "sentence": "The heart and mediastinum are normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5901
+      },
+      {
+        "sentence": "Atelectasis and consolidation are not detected",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.5659
+      },
+      {
+        "sentence": "Pleural effusion and pneumothorax are not present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.3769
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion. Cervical fusion XXXX. Degenerative changes of the spine and the acromioclavicular joints.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Mild cardiomegaly. Small area of platelike atelectasis in left mid lung. No pneumothorax or pleural effusion. Soft tissue and bony structures unremarkable.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    ],
+    "retrieved_image_ids": [
+      "1824_IM-0535-1001.dcm",
+      "2989_IM-1376-1001.dcm",
+      "1224_IM-0150-1001.dcm",
+      "3067_IM-1430-1001.dcm",
+      "3133_IM-1474-1001.dcm",
+      "2466_IM-0997-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "1760_IM-0497-1001.dcm",
+      "1911_IM-0593-1001.dcm",
+      "2120_IM-0747-1001.dcm"
+    ],
+    "findings": [
+      "Lungs are clear without focal consolidation, pneumothorax, or pleural effusion",
+      "Both lungs are clear and expanded",
+      "Mediastinal contours are within normal limits",
+      "Bony thorax is unremarkable",
+      "Small area of platelike atelectasis in left mid lung",
+      "Soft tissue and bony structures unremarkable",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "Pulmonary vascularity is within normal limits",
+      "The heart is normal in size",
+      "No acute bony abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9787094593048096,
+      0.9748555421829224,
+      0.974011242389679,
+      0.9739289283752441,
+      0.973486065864563,
+      0.973017692565918,
+      0.9729557037353516,
+      0.9725559949874878,
+      0.9716699123382568,
+      0.9714361429214478
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Chest. The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Left knee. The right total knee prosthesis remains in XXXX. The medial compartment is markedly narrow. Large osteophytes are present on the left femur and tibial lateral plateaus.",
+      "Chest. A minimally displaced fracture is present on right rib 4. The small amount of pleural fluid is XXXX deep to the fracture. No pleural air collection. Both lungs clear and expanded. Heart and mediastinum normal. Note XXXX of a levoscoliosis of the thoracolumbar spine. Right shoulder. XXXX, soft tissues, and alignment are normal. Right humerus. XXXX and soft tissues are intact.",
+      "Lungs are clear. Heart size normal. Scattered thoracic spine spurring.",
+      "Clear lungs. Normal heart. No pneumothorax. No pleural effusion. Old right rib fractures.",
+      "Heart size normal. Tortuous aorta. Sequela primary granulomatous disease. Lungs clear. Minimal spurring in the thoracic spine.",
+      "Heart size normal. Tortuous aorta. Sequela primary granulomatous disease. Lungs clear. Minimal spurring in the thoracic spine.",
+      "Normal heart size. Aortic calcification. Granulomatous nodule left midlung, stable. No acute pulmonary abnormalities. Thoracic spondylosis.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Pulmonary vascularity is unremarkable. Morgagni hernia, stable. Lungs are expanded and clear of air space disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures show several old rib fractures unchanged in the prior study on the left.",
+      "On the right there is marked narrowing of the hip joint space uniformly throughout. Osteophyte formation is present with some sclerosis and subchondral cyst formation vertically along the superior acetabulum and femoral head. I do not see evidence for fracture or destructive process. AP view of the femur shows no femoral XXXX destructive process or other significant abnormality. For of the Left hip shows near-complete obliteration of the joint space with severe subchondral sclerosis and cystic formation in both the superior acetabulum and superior aspect of the femoral head. No fracture or destructive process is identified. Surgical markers were XXXX in the images and left hip for the purpose of surgical planning. PA and lateral chest show the lungs to be clear. There may be some hyperinflation. No pleural effusion is identified. The heart is normal in size. There are calcified mediastinal lymph XXXX. The skeletal structures appear normal.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Heart size and vascularity normal. Lungs clear. No effusions or pneumothorax. Limited degenerative change of the spine",
+      "The lungs are clear. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are normal. There are sclerotic lesions within the XXXX, better visualized on the comparison XXXX scan. There are several bilateral rib fractures with evidence of the callus formation. The appearance is similar to the prior chest radiograph.",
+      "Left XXXX XXXX noted with tip approximating the high SVC, stable. No pleural effusions. No pneumothorax. Heart size is normal limits. Degenerative changes thoracic spine.",
+      "The The cardiac silhouette and pulmonary vascularity are normal. Atherosclerotic changes are present in the thoracic aorta. The lungs are clear with no evidence of pleural effusion or pneumothorax . Deformity of multiple left anterior ribs are present from previous fractures. Lumbar scoliosis is noted.",
+      "The lungs are clear. There are calcified left hilar lymph XXXX. The heart and mediastinum are normal. The skeletal structures are notable for an old apparent fracture at T12-L1 or congenital fusion unchanged from the prior study.",
+      "Cardiac and mediastinal contours are within normal limits. Large calcified granulomas in the right hilum. The lungs are otherwise clear. Prior anterior cervical fusion.",
+      "The cardiac silhouette and pulmonary vascularity are normal. The lungs are clear. There is no evidence of pleural effusion. Postoperative changes are noted in the mediastinum and lower cervical spine.",
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "Chest. Both lungs clear and expanded. Heart and mediastinum normal. Ankle. Soft tissue XXXX is present around the malleoli. XXXX intact. Mortise radiographically stable."
+    ],
+    "reranked_reports": [
+      "Chest. The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Left knee. The right total knee prosthesis remains in XXXX. The medial compartment is markedly narrow. Large osteophytes are present on the left femur and tibial lateral plateaus.",
+      "Chest. Both lungs clear and expanded. Heart and mediastinum normal. Ankle. Soft tissue XXXX is present around the malleoli. XXXX intact. Mortise radiographically stable.",
+      "Chest. A minimally displaced fracture is present on right rib 4. The small amount of pleural fluid is XXXX deep to the fracture. No pleural air collection. Both lungs clear and expanded. Heart and mediastinum normal. Note XXXX of a levoscoliosis of the thoracolumbar spine. Right shoulder. XXXX, soft tissues, and alignment are normal. Right humerus. XXXX and soft tissues are intact.",
+      "Normal heart size and mediastinal contours. Lungs are clear. There is no pneumothorax or pleural effusion. Postoperative changes seen in the left humerus. No acute bony abnormalities.",
+      "The The cardiac silhouette and pulmonary vascularity are normal. Atherosclerotic changes are present in the thoracic aorta. The lungs are clear with no evidence of pleural effusion or pneumothorax . Deformity of multiple left anterior ribs are present from previous fractures. Lumbar scoliosis is noted."
+    ],
+    "key_findings": [
+      "Both lungs are clear and expanded",
+      "XXXX and soft tissues are intact",
+      "The small amount of pleural fluid is XXXX deep to the fracture",
+      "Lumbar scoliosis is noted",
+      "A minimally displaced fracture is present on right rib 4",
+      "Atherosclerotic changes are present in the thoracic aorta",
+      "Heart and mediastinum normal",
+      "Soft tissue XXXX is present around the malleoli",
+      "No acute bony abnormalities",
+      "Large osteophytes are present on the left femur and tibial lateral plateaus"
+    ],
+    "reranker_scores": [
+      6.960994720458984,
+      3.045459747314453,
+      2.9238529205322266,
+      2.829291820526123,
+      2.2169461250305176
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiomediastinal silhouettes",
+      "bony thorax",
+      "small area",
+      "heart",
+      "lungs",
+      "tibial lateral plateaus",
+      "right rib 4",
+      "left femur",
+      "lung",
+      "mediastinum normal",
+      "pleural effusion",
+      "platelike atelectasis",
+      "acute bony abnormality",
+      "malleoli",
+      "pleural fluid"
+    ],
+    "matched_concepts": [
+      "posterior wall of cardia of stomach",
+      "left femur",
+      "left tibial plateau",
+      "Mediastinum",
+      "Pleuritis",
+      "plate-like",
+      "posterior rib",
+      "irregular bone",
+      "wall of heart",
+      "bony structure of thorax",
+      "white lung",
+      "additional area",
+      "malleolus medialis"
+    ],
+    "related_terms": [
+      "set of lower ribs",
+      "Pleurapunktion",
+      "aortenbedingte Dysphagie",
+      "Thorax",
+      "bony structure of thorax",
+      "hinteres Mediastinum",
+      "Malleolus lateralis",
+      "Lungenfissur",
+      "lateral tibial spine",
+      "left hip bone"
+    ],
+    "similarity_scores": {
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "bony structure of thorax": 0.8836028575897217,
+      "additional area": 0.6727643013000488,
+      "wall of heart": 0.6370670795440674,
+      "white lung": 0.7816480398178101,
+      "left tibial plateau": 0.8930538296699524,
+      "posterior rib": 0.6827442049980164,
+      "left femur": 1.000000238418579,
+      "Mediastinum": 0.7641913890838623,
+      "Pleuritis": 0.8084579706192017,
+      "plate-like": 0.6055546998977661,
+      "irregular bone": 0.6588200926780701,
+      "malleolus medialis": 0.6835172176361084
+    }
+  },
+  "run_id": "7b0f0d35",
+  "time_taken": 11.88,
+  "agent_times": {
+    "agents_1_2_parallel": 0.37,
+    "agent3": 0.32,
+    "agent4": 11.09
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

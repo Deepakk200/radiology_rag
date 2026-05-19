@@ -1,0 +1,227 @@
+{
+  "summary": "The patient has no acute abnormalities and mild degenerative changes in the thoracic and cervical spine. The lungs are clear, and there is no evidence of pneumothorax or pleural effusion. The heart size and pulmonary vascularity are within normal limits.",
+  "structured_output": {
+    "impression": "The patient has no acute abnormalities and mild degenerative changes in the thoracic and cervical spine. The lungs are clear, and there is no evidence of pneumothorax or pleural effusion. The heart size and pulmonary vascularity are within normal limits.",
+    "key_findings": [
+      "Elevated right hemidiaphragm",
+      "XXXX atelectasis in the right lung base",
+      "Degenerative changes of the thoracic spine",
+      "Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view",
+      "Left-sided rib deformities consistent with old fractures",
+      "Mild degenerative changes about the thoracolumbar junction"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.4937,
+    "entity_overlap_score": 0.9386,
+    "combined_score": 0.6717,
+    "sentence_results": [
+      {
+        "sentence": "The patient has no acute abnormalities and mild degenerative changes in the thoracic and cervical spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7277
+      },
+      {
+        "sentence": "The lungs are clear, and there is no evidence of pneumothorax or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5884
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7631
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "Stable cardiomediastinal silhouette. Elevated right hemidiaphragm. XXXX atelectasis in the right lung base. No focal pulmonary consolidation, pleural effusion or pneumothorax. No acute bony abnormality. Degenerative changes of the thoracic spine.",
+      "The lungs are hypoventilated. There is no focal airspace opacity. The cardiomediastinal silhouette is normal in size. There is no pneumothorax or large pleural effusion.",
+      "The cardiac silhouette and mediastinal contours are within normal limits. There is no focal opacity. There is no pneumothorax. There is no large pleural effusion.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. The heart size and cardiomediastinal silhouette are grossly unremarkable.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal in size and contour. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "retrieved_image_ids": [
+      "2591_IM-1083-1001.dcm",
+      "1889_IM-0577-1001.dcm",
+      "3682_IM-1834-1001.dcm",
+      "3617_IM-1789-1001.dcm",
+      "2910_IM-1314-1001.dcm",
+      "2692_IM-1164-1001.dcm",
+      "3131_IM-1473-1001.dcm",
+      "241_IM-0955-1001.dcm",
+      "3528_IM-1725-2002.dcm",
+      "3288_IM-1569-1001.dcm"
+    ],
+    "findings": [
+      "No focal lung consolidation",
+      "There are no nodules or masses",
+      "Cardio mediastinal silhouette is unremarkable",
+      "The visualized bony structures reveal no acute abnormalities",
+      "Stable cardiomediastinal silhouette",
+      "The mediastinum is unremarkable",
+      "Degenerative changes of the thoracic spine",
+      "No visualized pneumothorax",
+      "The heart is normal in size",
+      "No acute bony abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9721851348876953,
+      0.9708706140518188,
+      0.9702638983726501,
+      0.9689152836799622,
+      0.9686384201049805,
+      0.9654502868652344,
+      0.9652783274650574,
+      0.9652482867240906,
+      0.964815080165863,
+      0.9647003412246704
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal cardiac contour. Clear lung XXXX bilaterally. No pleural effusion or pneumothorax. Degenerative seen throughout cervical spine.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Thoracic spondylosis.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Mild spondylosis.",
+      "The cardio mediastinal silhouette, pulmonary vascular pattern are within normal limits. No pneumothorax. No pneumonia. No pleural effusion. Mild degenerative changes mid thoracic spine.",
+      "Cardiomediastinal contour and pulmonary vascularity within normal limits. Clear lungs. No pleural effusion or pneumothorax. Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view. Left-sided rib deformities consistent with old fractures. Mild degenerative changes about the thoracolumbar junction.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The heart size is normal. There is normal cardiomediastinal silhouette. Lungs are clear bilaterally. Thoracic spine shows anterior osteophyte formation.",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Mild degenerative changes of the thoracic spine without acute bony abnormality. Prominent right epicardial fat XXXX",
+      "Normal heart size, mediastinal and aortic contours. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusion. Scattered calcified granuloma. Degenerative changes the spine.",
+      "The cardiac silhouette pulmonary vascularity are normal. The lungs are clear. There is no evidence of pleural effusion or pneumothorax. Mild degenerative changes are present in the XXXX spine.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. Arthritic changes are seen throughout the spine and both XXXX.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis."
+    ],
+    "reranked_reports": [
+      "Normal cardiac contour. Clear lung XXXX bilaterally. No pleural effusion or pneumothorax. Degenerative seen throughout cervical spine.",
+      "Cardiomediastinal contour and pulmonary vascularity within normal limits. Clear lungs. No pleural effusion or pneumothorax. Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view. Left-sided rib deformities consistent with old fractures. Mild degenerative changes about the thoracolumbar junction.",
+      "Normal heart size, mediastinal and aortic contours. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusion. Scattered calcified granuloma. Degenerative changes the spine.",
+      "The cardiac silhouette pulmonary vascularity are normal. The lungs are clear. There is no evidence of pleural effusion or pneumothorax. Mild degenerative changes are present in the XXXX spine.",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Mild degenerative changes of the thoracic spine without acute bony abnormality. Prominent right epicardial fat XXXX"
+    ],
+    "key_findings": [
+      "No pleural effusion or pneumothorax",
+      "Mild degenerative changes are present in the XXXX spine",
+      "Normal cardiac contour",
+      "Normal heart size, mediastinal and aortic contours",
+      "Cardiomediastinal contour and pulmonary vascularity within normal limits",
+      "Degenerative seen throughout cervical spine",
+      "Normal pulmonary vascularity",
+      "The cardiac silhouette pulmonary vascularity are normal",
+      "Clear lung XXXX bilaterally",
+      "Mild age-indeterminate anterior wedging of a lower thoracic or upper lumbar vertebra on lateral view"
+    ],
+    "reranker_scores": [
+      7.024382591247559,
+      6.4322509765625,
+      5.242119789123535,
+      5.11024808883667,
+      4.4792280197143555
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinum",
+      "thoracic spine no visualized pneumothorax",
+      "degenerative",
+      "cervical spine",
+      "anterior",
+      "normal heart size",
+      "acute abnormalities",
+      "pulmonary vascularity",
+      "mild",
+      "aortic",
+      "size",
+      "nodules",
+      "lower thoracic",
+      "visualized bony structures",
+      "mediastinal silhouette"
+    ],
+    "matched_concepts": [
+      "twelfth thoracic vertebra",
+      "degenerative brain disorder",
+      "nodular",
+      "maximum size",
+      "Aortitis",
+      "bony structure of thorax",
+      "anterior",
+      "vascular",
+      "Pneumothorax",
+      "cervical segment of spinal cord",
+      "Silhouettenzeichen",
+      "Mediastinum",
+      "acute abdomen",
+      "ventricular volume",
+      "mild"
+    ],
+    "related_terms": [
+      "acute",
+      "pulmonary nodule",
+      "medium",
+      "enlarged",
+      "fifth cervical vertebra",
+      "chest mass",
+      "pre-aortic",
+      "benign",
+      "Degenerative Erkrankung",
+      "Mediastinum"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 1.0,
+      "Pneumothorax": 0.746313214302063,
+      "degenerative brain disorder": 0.7844990491867065,
+      "cervical segment of spinal cord": 0.7995458841323853,
+      "anterior": 1.0,
+      "ventricular volume": 0.5436204671859741,
+      "acute abdomen": 0.6703261137008667,
+      "vascular": 0.6716591119766235,
+      "mild": 1.0,
+      "Aortitis": 0.8475885987281799,
+      "maximum size": 0.6791355013847351,
+      "nodular": 0.7479239702224731,
+      "twelfth thoracic vertebra": 0.705935001373291,
+      "bony structure of thorax": 0.6450297832489014,
+      "Silhouettenzeichen": 0.6053991317749023
+    }
+  },
+  "run_id": "e8a29dd6",
+  "time_taken": 10.03,
+  "agent_times": {
+    "agents_1_2_parallel": 0.29,
+    "agent3": 0.76,
+    "agent4": 8.76
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

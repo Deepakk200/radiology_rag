@@ -1,0 +1,212 @@
+{
+  "summary": "The patient has a stable calcified granuloma in the left lung and a small nodule in the left lower lobe, with no signs of pneumothorax, pleural effusion, or other abnormalities.",
+  "structured_output": {
+    "impression": "The patient has a stable calcified granuloma in the left lung and a small nodule in the left lower lobe, with no signs of pneumothorax, pleural effusion, or other abnormalities.",
+    "key_findings": [
+      "Normal heart size and mediastinal silhouette",
+      "Clear lungs with no focal consolidation or air space opacities",
+      "8mm nodule in the left lower lobe",
+      "Calcified granuloma in the left lung",
+      "No pneumothorax or pleural effusion"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6831,
+    "entity_overlap_score": 0.9291,
+    "combined_score": 0.7815,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a stable calcified granuloma in the left lung and a small nodule in the left lower lobe, with no signs of pneumothorax, pleural effusion, or other abnormalities",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6716
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Calcified granulomata are present in the right middle lobe and right upper lobe. These are unchanged since the previous examination. Both lungs are free of active infiltrates. Heart size normal.",
+      "",
+      "The heart size is within normal limits. Trachea is midline. No pleural effusions or pneumothorax. Cardiomediastinal contours are normal. There is focal consolidation in the posterior segment of the right lower lobe. No bony or soft tissue abnormalities.",
+      "Low lung volumes. No focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "1911_IM-0593-1001.dcm",
+      "1824_IM-0535-1001.dcm",
+      "134_IM-0219-1001.dcm",
+      "3133_IM-1474-1001.dcm",
+      "1226_IM-0150-1001.dcm",
+      "2356_IM-0920-1001.dcm",
+      "1440_IM-0284-1001.dcm",
+      "1258_IM-0175-1001.dcm",
+      "2108_IM-0738-1001.dcm",
+      "1651_IM-0427-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusions or pneumothorax",
+      "Heart and mediastinum normal",
+      "Calcified granulomata are present in the right middle lobe and right upper lobe",
+      "Cardiac and mediastinal contours are unremarkable",
+      "No bony or soft tissue abnormalities",
+      "Pulmonary vascularity is within normal limits",
+      "The heart size is within normal limits",
+      "No focal air space opacities, pleural effusion, or pneumothorax",
+      "No focal consolidation, effusion, or pneumothorax",
+      "Bony thorax and soft tissues grossly unremarkable"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9816840291023254,
+      0.9799965620040894,
+      0.9733429551124573,
+      0.9718316197395325,
+      0.9710043668746948,
+      0.9708719253540039,
+      0.9697495698928833,
+      0.9694042205810547,
+      0.9688262343406677,
+      0.9681281447410583
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion. There is an obliquely oriented XXXX lucency through the posterior right 12th rib.",
+      "Heart and mediastinal contours are unremarkable. The pulmonary vasculature is normal in appearance. The lung parenchyma is clear, without focal infiltrate. There are no pleural effusions, and there is no pneumothorax. The visualized bony structures are grossly unremarkable. No displaced rib fractures. Right nipple ring noted.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion. No bony abnormality. Vague density in right mid lung, XXXX related to scapular tip and superimposed ribs. Not visualized on lateral exam.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "Normal heart size and mediastinal contours. Stable calcification in the left upper lobe, XXXX representing a granuloma. No focal airspace opacities. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. The lungs are free of any focal airspace disease. In the left lung base, there is a 9 mm nodule that not definitively calcified. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The heart size and mediastinal contours appear within normal limits. Calcified granuloma in the left midlung. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "The cardiac and mediastinal contours are within normal limits. The lungs are well-inflated and clear. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma. There is no pneumothorax or effusion. Bony structures of the thorax are intact with minimal early degenerative change.",
+      "The lungs are clear bilaterally without focal consolidation, pneumothorax, or effusion. Calcified granuloma noted in the right midlung. The heart size is within normal limits. No acute bony abnormality is identified.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Stable small right basilar calcified granuloma. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The cardiac and mediastinal silhouettes are normal. The lungs are well-expanded and clear. There is no focal airspace opacity. There is no pneumothorax or effusion. There is irregularity of the 7th posterior right rib with underlying pleural thickening.",
+      "Normal heart size, mediastinal and aortic contours. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusion. Scattered calcified granuloma. Degenerative changes the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is corticated irregularity of the right posterior 5th rib, XXXX secondary to old rib fracture. There are no gross acute bony findings.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. No suspicious pulmonary nodules or masses. Bony thorax and soft tissues grossly unremarkable.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable irregularity of the posterior left 6th rib which XXXX represents an old fracture..",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion. XXXX foreign body in the posterior soft tissues appear stable.",
+      "Heart size and cardiomediastinal silhouette are normal. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Osseous structures are grossly intact.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. The bony structures of the thorax are intact with no evidence of acute osseous abnormality.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality.."
+    ],
+    "reranked_reports": [
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "The cardiac and mediastinal contours are within normal limits. The lungs are well-inflated and clear. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma. There is no pneumothorax or effusion. Bony structures of the thorax are intact with minimal early degenerative change.",
+      "Normal heart size, mediastinal and aortic contours. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusion. Scattered calcified granuloma. Degenerative changes the spine.",
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion. No bony abnormality. Vague density in right mid lung, XXXX related to scapular tip and superimposed ribs. Not visualized on lateral exam.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable."
+    ],
+    "key_findings": [
+      "Bony structures of the thorax are intact with minimal early degenerative change",
+      "No pneumothorax or pleural effusions",
+      "Mediastinal contours are within normal limits",
+      "There is no evidence of pneumothorax or large pleural effusion",
+      "No focal consolidation, pneumothorax or pleural effusion",
+      "The lungs are well-inflated and clear",
+      "Heart size is within normal limits",
+      "Degenerative changes the spine",
+      "Scattered calcified granuloma",
+      "Not visualized on lateral exam"
+    ],
+    "reranker_scores": [
+      7.373771667480469,
+      6.598944187164307,
+      6.489459991455078,
+      6.365591526031494,
+      5.979028701782227
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "lateral exam",
+      "heart size",
+      "well-inflated",
+      "focal air space",
+      "degenerative",
+      "soft tissue abnormalities",
+      "focal consolidation",
+      "no pneumothorax",
+      "effusion",
+      "spine",
+      "pulmonary vascularity",
+      "thorax",
+      "no focal consolidation",
+      "bony thorax",
+      "not visualized"
+    ],
+    "matched_concepts": [
+      "degenerative brain disorder",
+      "focal enhancement",
+      "lateral",
+      "air containing",
+      "material extrusion",
+      "imaging visualization device",
+      "bony structure of thorax",
+      "vascular",
+      "extreme fibroglandular tissue",
+      "Pneumothorax",
+      "Thorax",
+      "Spinecho",
+      "deflated",
+      "chest mass"
+    ],
+    "related_terms": [
+      "pulmonary nodule",
+      "fibroglandular tissue",
+      "focal bulge",
+      "Substantia intermedia lateralis",
+      "irregular connective tissue",
+      "H vertebra",
+      "male thorax",
+      "visual system",
+      "Thorax",
+      "Degenerative Erkrankung"
+    ],
+    "similarity_scores": {
+      "lateral": 0.691477358341217,
+      "chest mass": 0.6114511489868164,
+      "deflated": 0.5695815086364746,
+      "air containing": 0.6034939885139465,
+      "degenerative brain disorder": 0.7844990491867065,
+      "extreme fibroglandular tissue": 0.6271132230758667,
+      "focal enhancement": 0.5852034091949463,
+      "Pneumothorax": 0.9076151847839355,
+      "material extrusion": 0.5952214002609253,
+      "Spinecho": 0.7487227916717529,
+      "vascular": 0.6716591119766235,
+      "Thorax": 1.0,
+      "bony structure of thorax": 0.8836028575897217,
+      "imaging visualization device": 0.48077264428138733
+    }
+  },
+  "run_id": "e5d3ac13",
+  "time_taken": 9.31,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.18,
+    "agent4": 8.89
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "summary": "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+  "structured_output": {
+    "impression": "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+    "key_findings": [
+      "The cardiomediastinal silhouette is within normal limits.",
+      "The lungs are clear without areas of focal consolidation.",
+      "No pneumothorax or large pleural effusion.",
+      "No acute bone abnormality."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9647,
+    "entity_overlap_score": 0.9529,
+    "combined_score": 0.96,
+    "sentence_results": [
+      {
+        "sentence": "The cardiomediastinal silhouette is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9648
+      },
+      {
+        "sentence": "The lungs are clear without areas of focal consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9633
+      },
+      {
+        "sentence": "No pneumothorax or large pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9593
+      },
+      {
+        "sentence": "No acute bone abnormality",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.959
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No focal lung opacity, pleural effusion or pneumothorax. Cardiomediastinal silhouette is unremarkable.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture. Bilateral nipple jewelry.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. The XXXX are unremarkable.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Cholecystectomy clips are present.",
+      "The lungs and pleural spaces show no acute abnormality. Nodular densities projecting over the posterior 9th ribs bilaterally are consistent with nipple shadows. Lungs are hyperexpanded. Heart size and pulmonary vascularity within normal limits.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture. Bilateral nipple jewelry.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC.",
+      "No focal consolidation, pneumothorax or definite pleural effusion. Heart size and pulmonary vascularity within normal limits, no mediastinal widening characteristic in appearance of vascular injury. Right paratracheal calcifications suggest a previous granulomatous process. No acute osseous injury XXXX demonstrated.",
+      "Normal heart size. Diffuse bilateral reticulonodular interstitial opacities. There are no XXXX of a large pleural effusion. There is no evidence of pneumothorax. Heart is not enlarged. XXXX are unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "1938_IM-0608-1001.dcm",
+      "3716_IM-1856-1001.dcm",
+      "3373_IM-1623-1001.dcm",
+      "3480_IM-1691-1001.dcm",
+      "1722_IM-0476-1001.dcm",
+      "136_IM-0233-1001.dcm",
+      "3716_IM-1856-3001.dcm",
+      "2778_IM-1218-1001.dcm",
+      "398_IM-2039-1001.dcm",
+      "3243_IM-1535-0001-0001.dcm"
+    ],
+    "findings": [
+      "Heart is not enlarged",
+      "Diffuse bilateral reticulonodular interstitial opacities",
+      "Bilateral nipple jewelry",
+      "Cholecystectomy clips are present",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+      "There are no focal areas of consolidation",
+      "There is no evidence of pneumothorax",
+      "There is no pneumothorax or pleural effusion",
+      "Heart size and pulmonary vascularity within normal limits, no mediastinal widening characteristic in appearance of vascular injury",
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9026849269866943,
+      0.8896186947822571,
+      0.888384222984314,
+      0.8803092241287231,
+      0.8793637156486511,
+      0.8719154596328735,
+      0.8707540035247803,
+      0.8700097799301147,
+      0.8698106408119202,
+      0.8695526719093323
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The lungs are without focal air space opacity. There is no pneumothorax or large pleural effusion. The cardiomediastinal silhouette is normal in size and contour.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "The cardiomediastinal silhouette is normal in size and contour. Lungs are clear without focal areas of consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax large pleural effusion.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "The cardiac silhouette and mediastinal contours are within normal limits. There is no focal opacity. There is no pneumothorax. There is no large pleural effusion.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The lungs are clear, and without focal air space opacity. Cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "The cardiac silhouette mediastinal contours are within normal limits. There is no pneumothorax. There is no large pleural effusion. There is no focal opacity.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The cardiomediastinal silhouette is within normal limits. The lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits. Lungs are clear without areas of focal consolidation. No pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is normal in size and contour. Lungs are clear without focal areas of consolidation. No pneumothorax or large pleural effusion. No acute bone abnormality."
+    ],
+    "key_findings": [
+      "Lungs are clear without areas of focal consolidation",
+      "The cardiomediastinal silhouette is within normal limits",
+      "Lungs are clear without focal areas of consolidation",
+      "No acute bone abnormality",
+      "The cardiomediastinal silhouette is normal in size and contour",
+      "No pneumothorax or large pleural effusion",
+      "The lungs are clear without areas of focal consolidation"
+    ],
+    "reranker_scores": [
+      9.672724723815918,
+      9.672724723815918,
+      9.510143280029297,
+      9.510143280029297,
+      8.715020179748535
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "pneumothorax",
+      "adenopathy",
+      "mediastinal widening",
+      "vascular injury",
+      "effusions",
+      "clips",
+      "size",
+      "nodules",
+      "lungs",
+      "cholecystectomy",
+      "bilateral",
+      "focal consolidation",
+      "diffuse",
+      "acute",
+      "nipple jewelry"
+    ],
+    "matched_concepts": [
+      "vascular",
+      "Pneumothorax",
+      "Kontusion",
+      "nodular",
+      "bilateral",
+      "adenosis",
+      "Diffuse Intimaverdickung",
+      "acute",
+      "white lung",
+      "Setzen eines Clips",
+      "percutaneous cholecystostomy",
+      "anterior mediastinal space",
+      "maximum size",
+      "nipple sign",
+      "focal enhancement"
+    ],
+    "related_terms": [
+      "Nodulus",
+      "Cholesteatom",
+      "left nipple",
+      "vascular access",
+      "accessory breast",
+      "focal",
+      "Anteriores Mediastinum",
+      "cholecystokinetic agent",
+      "Lungenhilus",
+      "adenomatous"
+    ],
+    "similarity_scores": {
+      "Pneumothorax": 1.0000001192092896,
+      "adenosis": 0.7625417709350586,
+      "anterior mediastinal space": 0.6089227199554443,
+      "vascular": 0.7372726202011108,
+      "Kontusion": 0.5804893970489502,
+      "Setzen eines Clips": 0.6278074979782104,
+      "maximum size": 0.6791355013847351,
+      "nodular": 0.7479239702224731,
+      "white lung": 0.7236806154251099,
+      "percutaneous cholecystostomy": 0.6613709330558777,
+      "bilateral": 1.0,
+      "focal enhancement": 0.6507872343063354,
+      "Diffuse Intimaverdickung": 0.7316114902496338,
+      "acute": 1.0,
+      "nipple sign": 0.6584665775299072
+    }
+  },
+  "run_id": "17da15a0",
+  "time_taken": 1.41,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.49,
+    "agent4": 0.49
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

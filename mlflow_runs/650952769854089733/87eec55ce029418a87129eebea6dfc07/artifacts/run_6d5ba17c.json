@@ -1,0 +1,223 @@
+{
+  "summary": "A well-circumscribed 11 mm right upper lobe nodule is present, unchanged in appearance from a previous examination 7 years ago. The lungs are clear with no focal airspace consolidation. No pleural effusion or pneumothorax is identified. The heart size and mediastinal contour are normal. Pleural spaces are clear.",
+  "structured_output": {
+    "impression": "A well-circumscribed 11 mm right upper lobe nodule is present, unchanged in appearance from a previous examination 7 years ago. The lungs are clear with no focal airspace consolidation. No pleural effusion or pneumothorax is identified. The heart size and mediastinal contour are normal. Pleural spaces are clear.",
+    "key_findings": [
+      "Well-circumscribed 11 mm right upper lobe nodule",
+      "Lungs are clear",
+      "No pleural effusion or pneumothorax",
+      "Heart size and mediastinal contour are normal"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5775,
+    "entity_overlap_score": 0.9548,
+    "combined_score": 0.7284,
+    "sentence_results": [
+      {
+        "sentence": "A well-circumscribed 11 mm right upper lobe nodule is present, unchanged in appearance from a previous examination 7 years ago",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7953
+      },
+      {
+        "sentence": "The lungs are clear with no focal airspace consolidation",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8046
+      },
+      {
+        "sentence": "No pleural effusion or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8664
+      },
+      {
+        "sentence": "The heart size and mediastinal contour are normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.699
+      },
+      {
+        "sentence": "Pleural spaces are clear",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7324
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are normal.",
+      "Well circumscribed 11 mm right upper lobe nodule, unchanged appearance from previous examination 7 years ago. The trachea is midline. Negative for pneumothorax, pleural effusion. The heart size is normal. Redemonstrated syndesmophyte.",
+      "The lungs are clear. There is hyperexpansion of the lungs suggesting underlying emphysema. The heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Heart size and mediastinal contours appear within normal limits. There is a vague 1.6 cm nodular opacity in the right upper lobe between the anterior second and third ribs, which could represent focal infiltrate or lung nodule. No pleural effusion. No pneumothorax. No acute bony abnormality.",
+      "The cardiomediastinal silhouette is normal in size and contour. Biapical fibronodular thickening/scarring. Hyperexpanded lungs without focal consolidation, pneumothorax or large pleural effusion. Negative for acute bone abnormality.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "Normal cardiac size and contour, unremarkable mediastinal silhouette. Normal pulmonary XXXX. Lungs clear, no airspace disease, pleural effusion, or pneumothorax.",
+      "",
+      "Cardiomediastinal silhouette are normal in size and contour. Again demonstrated are biapical bullous emphysematous changes. No focal consolidation, pneumothorax, or pleural effusion. Mild multilevel degenerative changes of the thoracic spine.",
+      "Lungs are XXXX. XXXX opacities are present in the left lung base. Heart size normal. Mediastinum normal."
+    ],
+    "retrieved_image_ids": [
+      "986_IM-2473-2002.dcm",
+      "3655_IM-1817-1001.dcm",
+      "2364_IM-0927-1001.dcm",
+      "3303_IM-1580-3001.dcm",
+      "2172_IM-0786-1001.dcm",
+      "2146_IM-0766-2002.dcm",
+      "3289_IM-1570-1001.dcm",
+      "2712_IM-1179-2001.dcm",
+      "2769_IM-1212-1001.dcm",
+      "1439_IM-0282-1001.dcm"
+    ],
+    "findings": [
+      "Negative for pneumothorax, pleural effusion",
+      "There is hyperexpansion of the lungs suggesting underlying emphysema",
+      "Mediastinal contours are normal",
+      "The trachea is midline",
+      "Normal pulmonary XXXX",
+      "Pleural spaces are clear",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "No focal consolidation, pneumothorax, or pleural effusion",
+      "Cardiomediastinal silhouette are normal in size and contour"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9766687750816345,
+      0.9739136695861816,
+      0.9732532501220703,
+      0.9728399515151978,
+      0.9717614650726318,
+      0.9717533588409424,
+      0.9716634750366211,
+      0.9712716341018677,
+      0.9712234735488892,
+      0.970856785774231
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size and vascularity normal. Mediastinal contour normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally.There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally.There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally.There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Heart size and vascularity normal. External contour normal. Lungs clear. No pleural effusions or pneumothoraces.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX and soft tissues are unremarkable.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX and soft tissues are unremarkable."
+    ],
+    "reranked_reports": [
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour."
+    ],
+    "key_findings": [
+      "No pleural effusions or pneumothoraces",
+      "Heart and mediastinum of normal size and contour"
+    ],
+    "reranker_scores": [
+      8.621180534362793,
+      8.621180534362793,
+      8.621180534362793,
+      8.621180534362793,
+      8.621180534362793
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "heart",
+      "pneumothoraces",
+      "pneumothorax",
+      "bony structures",
+      "no focal consolidation",
+      "pleural effusion cardiomediastinal",
+      "trachea",
+      "pleural effusion",
+      "size",
+      "contour",
+      "normal pulmonary xxxx",
+      "emphysema mediastinal contours",
+      "intact",
+      "pleural effusions"
+    ],
+    "matched_concepts": [
+      "focal enhancement",
+      "Pneumothorax",
+      "double contour sign",
+      "bony structure of thorax",
+      "Vena trachealis",
+      "interstitial emphysema",
+      "maximum size",
+      "idiopathic pulmonary fibrosis",
+      "wall of heart",
+      "intact",
+      "Pleuritis",
+      "mid-level"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "Pneumonitis",
+      "pericardial pleura",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "Segment des Cingulums",
+      "Komplikation Pneumothorax",
+      "centrilobular emphysema",
+      "Spannungspneumothorax",
+      "B line"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 1.0000001192092896,
+      "bony structure of thorax": 0.7584715485572815,
+      "focal enhancement": 0.5852034091949463,
+      "Pleuritis": 0.7654919624328613,
+      "Vena trachealis": 0.817867636680603,
+      "maximum size": 0.6791355013847351,
+      "double contour sign": 0.7162997722625732,
+      "idiopathic pulmonary fibrosis": 0.5958815217018127,
+      "interstitial emphysema": 0.7163533568382263,
+      "intact": 1.0000001192092896
+    }
+  },
+  "run_id": "6d5ba17c",
+  "time_taken": 10.74,
+  "agent_times": {
+    "agents_1_2_parallel": 0.24,
+    "agent3": 0.47,
+    "agent4": 9.83
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

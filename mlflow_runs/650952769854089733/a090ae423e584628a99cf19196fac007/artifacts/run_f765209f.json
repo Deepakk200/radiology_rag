@@ -1,0 +1,229 @@
+{
+  "summary": "The patient has no focal airspace consolidations, pneumothorax, or pleural effusion. The heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine. The lungs are free of any focal infiltrates.",
+  "structured_output": {
+    "impression": "The patient has no focal airspace consolidations, pneumothorax, or pleural effusion. The heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine. The lungs are free of any focal infiltrates.",
+    "key_findings": [
+      "No focal airspace consolidations",
+      "No pneumothorax or pleural effusion",
+      "Normal heart size and mediastinal contour",
+      "Multilevel degenerative changes of the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8483,
+    "entity_overlap_score": 0.9494,
+    "combined_score": 0.8887,
+    "sentence_results": [
+      {
+        "sentence": "The patient has no focal airspace consolidations, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9313
+      },
+      {
+        "sentence": "The heart size and mediastinal contour are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8299
+      },
+      {
+        "sentence": "There are multilevel degenerative changes of the spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.633
+      },
+      {
+        "sentence": "The lungs are free of any focal infiltrates",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6971
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "",
+      "Heart size, mediastinal and aortic contours are within normal limits. Normal pulmonary vasculature. The lungs are clear. No visible pneumothorax or large pleural effusion. Elevated right hemidiaphragm. Mild degenerative changes of the spine.",
+      "Heart size normal. No focal airspace consolidations. No pneumothorax or effusion. Degenerative changes in the midthoracic spine.",
+      "",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy.",
+      "",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Clear lungs bilaterally. Normal cardiac contours. No pneumothorax or pleural effusion."
+    ],
+    "retrieved_image_ids": [
+      "2229_IM-0831-1001.dcm",
+      "3640_IM-1804-1001.dcm",
+      "3110_IM-1460-1001.dcm",
+      "555_IM-2156-1001.dcm",
+      "3850_IM-1948-1001.dcm",
+      "1473_IM-0306-1001.dcm",
+      "2381_IM-0941-1001.dcm",
+      "83_IM-2358-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "1882_IM-0571-1001.dcm"
+    ],
+    "findings": [
+      "No visible pneumothorax",
+      "No visible pneumothorax or large pleural effusion",
+      "No acute bone abnormality",
+      "The lungs are free of any focal infiltrates",
+      "No pneumothorax or effusion",
+      "Mild degenerative changes of the spine",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "There are no nodules or masses",
+      "The cardiomediastinal silhouette is within normal limits for size and contour"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9768043756484985,
+      0.9755786657333374,
+      0.9750728011131287,
+      0.9745612144470215,
+      0.973665177822113,
+      0.973663330078125,
+      0.9730437397956848,
+      0.9726240634918213,
+      0.971833348274231,
+      0.9716806411743164
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion. There are degenerative changes of the midthoracic spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.",
+      "No focal areas of consolidation. Heart size normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine.",
+      "Heart size and mediastinal contour are within normal limits. There is no focal airspace consolidation or suspicious pulmonary opacity. No pneumothorax or large pleural effusion. Mild degenerative change of the thoracic spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette. There are minimal degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The cardiomediastinal silhouette is within normal limits for size. Pulmonary vasculature is within normal limits. No focal consolidations, effusions, or pneumothoraces. Mild degeneration of the thoracic spine without acute bony abnormality.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine.",
+      "Heart size is normal. No focal consolidations. There are degenerative changes throughout the midlower thoracic spine. No pneumothorax or pleural effusion.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the thoracic spine. There is a slight XXXX deformity of the lower thoracic body which is age-indeterminate.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. Mild degenerative changes of the thoracic spine.",
+      "The heart and mediastinum are normal in size and contour. There is no focal airspace opacity, pleural effusion, or pneumothorax. There are degenerative changes in the thoracic spine."
+    ],
+    "reranked_reports": [
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion. There are degenerative changes of the midthoracic spine.",
+      "Heart size and mediastinal contour are within normal limits. There is no focal airspace consolidation or suspicious pulmonary opacity. No pneumothorax or large pleural effusion. Mild degenerative change of the thoracic spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine."
+    ],
+    "key_findings": [
+      "There are degenerative changes of the spine",
+      "No pneumothorax or pleural effusion",
+      "No pleural effusion or pneumothorax",
+      "There are multilevel degenerative changes of the spine",
+      "There are no focal areas of consolidation",
+      "Mild degenerative changes of the thoracic spine",
+      "There is no focal airspace consolidation or suspicious pulmonary opacity",
+      "Heart size is within normal limits",
+      "No pneumothorax or large pleural effusion",
+      "Heart size and mediastinal contour are within normal limits"
+    ],
+    "reranker_scores": [
+      8.771026611328125,
+      8.085848808288574,
+      7.677844047546387,
+      7.565862655639648,
+      6.866425037384033
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "focal airspace",
+      "suspicious",
+      "heart size",
+      "nodules",
+      "pneumothorax",
+      "bony structures",
+      "masses",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "effusion",
+      "contour",
+      "focal areas",
+      "focal infiltrates"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "double contour sign",
+      "Pneumothorax",
+      "focal",
+      "bony structure of thorax",
+      "degenerative brain disorder",
+      "suspicious",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "material extrusion",
+      "nodular",
+      "chest mass",
+      "Pleuritis",
+      "Masse"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "Degeneration",
+      "focal enhancement",
+      "ventricular volume",
+      "irregular mass",
+      "Kontusion",
+      "Pleuraraum",
+      "Segment des Cingulums",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "airspace": 0.7190420627593994,
+      "suspicious": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "nodular": 0.7479239702224731,
+      "Pneumothorax": 1.0000001192092896,
+      "bony structure of thorax": 0.7584715485572815,
+      "Masse": 0.6663259267807007,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "material extrusion": 0.5952214002609253,
+      "double contour sign": 0.7162997722625732,
+      "focal": 0.7220609188079834
+    }
+  },
+  "run_id": "f765209f",
+  "time_taken": 8.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.77,
+    "agent3": 0.8,
+    "agent4": 6.31
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

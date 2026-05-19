@@ -1,0 +1,223 @@
+{
+  "summary": "Normal heart size and clear lungs are noted. No pneumothorax or pleural effusion is identified. Calcified granulomas are present in the mediastinum. Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette.",
+  "structured_output": {
+    "impression": "Normal heart size and clear lungs are noted. No pneumothorax or pleural effusion is identified. Calcified granulomas are present in the mediastinum. Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette.",
+    "key_findings": [
+      "Normal heart size",
+      "Clear lungs",
+      "No pneumothorax",
+      "No pleural effusion",
+      "Calcified granulomas in the mediastinum"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8266,
+    "entity_overlap_score": 0.9442,
+    "combined_score": 0.8736,
+    "sentence_results": [
+      {
+        "sentence": "Normal heart size and clear lungs are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9422
+      },
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9429
+      },
+      {
+        "sentence": "Calcified granulomas are present in the mediastinum",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9444
+      },
+      {
+        "sentence": "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9423
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and aeration of the lungs. No pleural effusion. There are XXXX spine marginal osteophytes.",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable.",
+      "The heart is normal in size. The mediastinum is stable. The lungs are clear.",
+      "No pleural effusion, pneumothorax or focal airspace opacities. Cardiomediastinal silhouette is within normal limits. The trachea is midline. No free subdiaphragmatic air. The included osseous structures are grossly intact.",
+      "Normal heart size, mediastinal and aortic contours. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusion. Scattered calcified granuloma. Degenerative changes the spine.",
+      "Lungs are clear bilaterally, with no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. Calcified densities within the right paratracheal region and left perihilar region, may represent calcified granulomas. There is a round opacity measuring 2 cm in diameter within the posterior mediastinum. XXXX are unremarkable.",
+      "The previously seen right-sided PICC has been removed. The heart size is normal. Lungs are clear. There is no pneumothorax or large pleural effusion. Bony structures are within normal limits."
+    ],
+    "retrieved_image_ids": [
+      "3780_IM-1896-3003.dcm",
+      "1540_IM-0351-1001.dcm",
+      "1532_IM-0344-1001.dcm",
+      "1553_IM-0360-1001.dcm",
+      "1092_IM-0063-1001.dcm",
+      "1903_IM-0586-1001.dcm",
+      "708_IM-2271-1001.dcm",
+      "810_IM-2343-1001.dcm",
+      "2222_IM-0826-1001.dcm",
+      "1674_IM-0445-1001.dcm"
+    ],
+    "findings": [
+      "Normal pulmonary vascularity",
+      "Calcified densities within the right paratracheal region and left perihilar region, may represent calcified granulomas",
+      "There is no pneumothorax or large pleural effusion",
+      "The trachea is midline",
+      "Normal heart size, mediastinal and aortic contours",
+      "The previously seen right-sided PICC has been removed",
+      "No acute osseous findings",
+      "Heart and mediastinum normal",
+      "The heart size is normal",
+      "Both lungs are clear and expanded"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9807357788085938,
+      0.9771283864974976,
+      0.9761731028556824,
+      0.9755484461784363,
+      0.9741153120994568,
+      0.9737602472305298,
+      0.9736263751983643,
+      0.9732778072357178,
+      0.9728595018386841,
+      0.9725130796432495
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "Heart size is normal. The lungs are clear. No pneumothorax or pleural effusion.",
+      "Lungs are clear. Heart size normal. The XXXX are unremarkable.",
+      "Lungs are clear. Heart size normal. The XXXX are unremarkable.",
+      "Lungs are clear. Heart size normal. The XXXX are unremarkable.",
+      "Heart size normal. No pleural effusions or pneumothorax. Lungs are clear. Soft tissues and XXXX are unremarkable.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. The pleural spaces are clear.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. Heart size and mediastinal contours are normal. No osseous abnormalities.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The lungs appear clear. The heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Heart size and vascularity normal. Lungs are clear. No effusions. No pneumothorax. Visualized osseous structures unremarkable."
+    ],
+    "reranked_reports": [
+      "Heart size is normal. The lungs are clear. No pneumothorax or pleural effusion.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax."
+    ],
+    "key_findings": [
+      "No pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      8.907291412353516,
+      8.438882827758789,
+      8.438882827758789,
+      8.438882827758789,
+      8.438882827758789
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "left perihilar region",
+      "midline",
+      "mediastinum normal",
+      "normal heart size",
+      "calcified granulomas",
+      "mediastinal",
+      "normal pulmonary vascularity",
+      "aortic",
+      "right paratracheal region",
+      "picc",
+      "right-sided",
+      "heart",
+      "heart size",
+      "lungs",
+      "trachea"
+    ],
+    "matched_concepts": [
+      "Granulomatose",
+      "white lung",
+      "left side",
+      "ventricular volume",
+      "Vena trachealis",
+      "Mediastinalraum",
+      "proximal zone of right thigh",
+      "Untere Kleinhirnwurmarterie der PICA",
+      "wall of heart",
+      "Mediastinum",
+      "Aortitis",
+      "chest mass",
+      "perihilar",
+      "pulmonary nodule",
+      "mid-level"
+    ],
+    "related_terms": [
+      "left subcallosal area",
+      "ventricular volume",
+      "Granulomatosis with polyangiitis",
+      "Lungenhilus",
+      "left lateral view",
+      "typically benign calcification",
+      "vascular",
+      "C7/T1",
+      "C6/C7",
+      "Tracheostomietubus"
+    ],
+    "similarity_scores": {
+      "perihilar": 0.656129002571106,
+      "mid-level": 0.6091389060020447,
+      "Mediastinum": 0.7641913890838623,
+      "ventricular volume": 0.5436204671859741,
+      "Granulomatose": 0.6428734064102173,
+      "Mediastinalraum": 0.817318320274353,
+      "pulmonary nodule": 0.583869993686676,
+      "Aortitis": 0.8475885987281799,
+      "proximal zone of right thigh": 0.6256148219108582,
+      "Untere Kleinhirnwurmarterie der PICA": 0.442651629447937,
+      "left side": 0.7934181094169617,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "white lung": 0.7236806154251099,
+      "Vena trachealis": 0.817867636680603
+    }
+  },
+  "run_id": "a7fff14b",
+  "time_taken": 3.82,
+  "agent_times": {
+    "agents_1_2_parallel": 0.37,
+    "agent3": 0.57,
+    "agent4": 2.66
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

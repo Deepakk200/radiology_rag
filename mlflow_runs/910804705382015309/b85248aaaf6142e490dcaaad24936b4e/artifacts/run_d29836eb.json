@@ -1,0 +1,224 @@
+{
+  "summary": "Atelectasis and consolidation are present in the right upper lobe with possible mass, and focal airspace disease is seen in the left midlung. No pleural effusion or pneumothorax is identified. The cardiac silhouette is within normal limits.",
+  "structured_output": {
+    "impression": "Atelectasis and consolidation are present in the right upper lobe with possible mass, and focal airspace disease is seen in the left midlung. No pleural effusion or pneumothorax is identified. The cardiac silhouette is within normal limits.",
+    "key_findings": [
+      "Atelectasis in the right upper lobe",
+      "Consolidation in the right upper lobe",
+      "Focal airspace disease in the left midlung"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6669,
+    "entity_overlap_score": 0.9319,
+    "combined_score": 0.7729,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis and consolidation are present in the right upper lobe with possible mass, and focal airspace disease is seen in the left midlung",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7575
+      },
+      {
+        "sentence": "No pleural effusion or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6805
+      },
+      {
+        "sentence": "The cardiac silhouette is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8287
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality.",
+      "",
+      "Diffuse, right greater than left, interstitial opacities. Central vascular congestion. No pneumothorax or focal consolidation. No pleural effusion. Heart size normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable. Calcified left hilar XXXX.",
+      "The lungs are without focal air space opacity. There is no pneumothorax or large pleural effusion. The cardiomediastinal silhouette is normal in size and contour.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality. No acute displaced rib fractures.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Lungs are clear. No pleural effusion or pneumothorax. Cardiomediastinal silhouette is normal. There are minimal degenerative changes of the spine."
+    ],
+    "retrieved_image_ids": [
+      "1000_IM-0003-1001.dcm",
+      "3911_IM-1987-1001.dcm",
+      "3884_IM-1971-1001.dcm",
+      "2171_IM-0786-1001.dcm",
+      "3099_IM-1450-1001.dcm",
+      "881_IM-2396-1001.dcm",
+      "3059_IM-1425-1001.dcm",
+      "3025_IM-1400-1001.dcm",
+      "1540_IM-0351-1001.dcm",
+      "2767_IM-1212-1001.dcm"
+    ],
+    "findings": [
+      "Calcified left hilar XXXX",
+      "There is no focal consolidation, pleural effusion, or pneumothoraces",
+      "XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease",
+      "Cardiomediastinal silhouette is within normal limits",
+      "Cardio mediastinal silhouette is unremarkable",
+      "Cardiomediastinal silhouette is normal",
+      "The lungs are clear bilaterally",
+      "Bony thorax and soft tissues grossly unremarkable",
+      "Lungs are clear bilaterally",
+      "No acute osseous findings"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      1.0,
+      0.9691470861434937,
+      0.9673795700073242,
+      0.9672670960426331,
+      0.9671204090118408,
+      0.9658855199813843,
+      0.9656919240951538,
+      0.9656548500061035,
+      0.9654494524002075,
+      0.9654484987258911
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality.",
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No pneumothorax or pleural effusion. A wedge-shaped opacity has developed in the right upper lobe. There is also XXXX patchy opacification identified in the left upper lobe. No acute bony abnormality.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. There is right upper lobe airspace disease.. There is a rounded nodular opacity in the left upper lung measuring approximately 7 mm which may represent further sequela of infectious process versus other pathology. Osseous structures are within normal limits for patient age.",
+      "Right upper lobe airspace disease consistent with pneumonia given patient's history. The lungs are otherwise clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size is stable. There is focal airspace consolidation in the lateral aspect of the right upper lobe. There is no pneumothorax or effusion. No acute bony abnormalities.",
+      "Large medial right upper lobe mass lesion, measuring approximately 5.8 cm x 6.0 cm in diameter. No pneumothorax. No pleural effusions. Lungs clear. Heart size within normal limits. Degenerative changes thoracic spine.",
+      "The cardiomediastinal silhouette is normal in size and contour. Masslike opacification of right apex. No pneumothorax or large pleural effusion. XXXX are grossly normal.",
+      "Heart size and mediastinal contours are unchanged. Stable right upper lobe scarring with pleural thickening. No XXXX consolidation. No visible pleural effusion or pneumothorax.",
+      "The heart size and pulmonary vascularity appear within normal limits. Left XXXX-a-XXXX is in XXXX. No pleural effusion or pneumothorax is seen. Right upper lobe area of dense opacity is seen in the medial right apex. On a previous outside XXXX scan (XXXX), the right upper lobe was consolidated. Comparison to the XXXX XXXX from that exam shows this opacity to have decreased. No films were available, however, for direct comparison.",
+      "There is stable cavity in the right apex, XXXX related to prior tuberculosis infection. There is increased opacity in the left upper lobe, peripherally. There is pulmonary hyperexpansion. There is no large effusion or pneumothorax.",
+      "The heart is normal in size. There is right paratracheal density concerning for lymphadenopathy. There are patchy right upper lobe streaky opacities. The remainder of the lungs are clear. There is no pleural effusion.",
+      "The cardiomediastinal silhouette is stable in appearance. There are extensive fibrotic changes in the right lung with rightward shift of the trachea, similar to the previous exam. The left lung is well-aerated without focal airspace consolidation, pleural effusions or pneumothorax. There is left apical pleural-parenchymal scarring. No acute bony findings.",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study. There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study. There is no evidence of XXXX, focal airspace disease. There is no pneumothorax or pleural effusion. Heart size is normal.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. There is XXXX airspace opacity in the mid right lung radiating from the right hilum to the pleura and bordered inferiorly by the fissures. The XXXX fissure is convex upward. There is right base patchy airspace opacity. This appears chronic and may be due to scarring. There is no significant pleural effusion.",
+      "Heart size and pulmonary vascularity appear within normal limits. Right PICC line is in XXXX. The tip has moved into the left innominate vein. There has been interval development of several ill-defined focal opacities in the left and right mid lung zones. No pneumothorax or pleural effusion is seen.",
+      "The heart is normal in size and contour. There is focal airspace disease in the right middle lobe. There is no pneumothorax or effusion.",
+      "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe. In addition, on the PA view, an 8 mm opacity is adjacent to the left XXXX of the heart. This opacity cannot be well identified on the lateral view. It may be artifactual, but another mass on the left cannot be excluded. Mediastinum is normal with no evidence for adenopathy. Heart size normal. Note XXXX of an unchanged hiatal hernia.",
+      "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe. In addition, on the PA view, an 8 mm opacity is adjacent to the left XXXX of the heart. This opacity cannot be well identified on the lateral view. It may be artifactual, but another mass on the left cannot be excluded. Mediastinum is normal with no evidence for adenopathy. Heart size normal. Note XXXX of an unchanged hiatal hernia.",
+      "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe. In addition, on the PA view, an 8 mm opacity is adjacent to the left XXXX of the heart. This opacity cannot be well identified on the lateral view. It may be artifactual, but another mass on the left cannot be excluded. Mediastinum is normal with no evidence for adenopathy. Heart size normal. Note XXXX of an unchanged hiatal hernia."
+    ],
+    "reranked_reports": [
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality.",
+      "There is XXXX increased opacity within the right upper lobe with possible mass and associated area of atelectasis or focal consolidation. The cardiac silhouette is within normal limits. XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease. No pleural effusion or pneumothorax. No acute bone abnormality.",
+      "The heart size and pulmonary vascularity appear within normal limits. Left XXXX-a-XXXX is in XXXX. No pleural effusion or pneumothorax is seen. Right upper lobe area of dense opacity is seen in the medial right apex. On a previous outside XXXX scan (XXXX), the right upper lobe was consolidated. Comparison to the XXXX XXXX from that exam shows this opacity to have decreased. No films were available, however, for direct comparison.",
+      "There is stable cavity in the right apex, XXXX related to prior tuberculosis infection. There is increased opacity in the left upper lobe, peripherally. There is pulmonary hyperexpansion. There is no large effusion or pneumothorax.",
+      "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe. In addition, on the PA view, an 8 mm opacity is adjacent to the left XXXX of the heart. This opacity cannot be well identified on the lateral view. It may be artifactual, but another mass on the left cannot be excluded. Mediastinum is normal with no evidence for adenopathy. Heart size normal. Note XXXX of an unchanged hiatal hernia."
+    ],
+    "key_findings": [
+      "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe",
+      "Note XXXX of an unchanged hiatal hernia",
+      "There is no large effusion or pneumothorax",
+      "There is increased opacity in the left upper lobe, peripherally",
+      "XXXX opacity in the left midlung overlying the posterior left 5th rib may represent focal airspace disease",
+      "There is stable cavity in the right apex, XXXX related to prior tuberculosis infection",
+      "Right upper lobe area of dense opacity is seen in the medial right apex",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pleural effusion or pneumothorax",
+      "In addition, on the PA view, an 8 mm opacity is adjacent to the left XXXX of the heart"
+    ],
+    "reranker_scores": [
+      8.808357238769531,
+      8.808357238769531,
+      3.392148017883301,
+      2.491454601287842,
+      2.3819632530212402
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "heart",
+      "peripherally",
+      "cardiomediastinal silhouette",
+      "dense",
+      "tuberculosis infection",
+      "cardio mediastinal",
+      "xxxx",
+      "increased",
+      "in addition",
+      "left midlung",
+      "left xxxx",
+      "soft tissues",
+      "hiatal hernia",
+      "lungs"
+    ],
+    "matched_concepts": [
+      "peripheral nerve",
+      "density",
+      "Xanthom",
+      "Inion",
+      "chest mass",
+      "left",
+      "increasing",
+      "Mediastinaldrainage",
+      "left side of midbrain",
+      "Hernia ischiadica",
+      "white lung",
+      "breast tissue",
+      "tuberculous arthritis",
+      "posterior wall of cardia of stomach",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "mid myocardium",
+      "peripheral retention",
+      "left side",
+      "Lunge",
+      "additional day",
+      "left supinator",
+      "Vena cardiaca media",
+      "ventricular volume",
+      "egg-on-its-side heart",
+      "transmesenteric hernia"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "wall of heart": 0.6370670795440674,
+      "peripheral nerve": 0.5777026414871216,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "density": 0.7856746912002563,
+      "tuberculous arthritis": 0.6323230862617493,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "Xanthom": 0.47614017128944397,
+      "increasing": 0.7636123299598694,
+      "Inion": 0.5103657245635986,
+      "left side of midbrain": 0.6378123760223389,
+      "left": 0.7453606128692627,
+      "breast tissue": 0.7073448896408081,
+      "Hernia ischiadica": 0.6754207611083984,
+      "white lung": 0.7236806154251099
+    }
+  },
+  "run_id": "d29836eb",
+  "time_taken": 4.4,
+  "agent_times": {
+    "agents_1_2_parallel": 1.39,
+    "agent3": 0.45,
+    "agent4": 1.45
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

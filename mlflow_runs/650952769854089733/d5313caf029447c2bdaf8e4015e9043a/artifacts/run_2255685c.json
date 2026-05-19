@@ -1,0 +1,221 @@
+{
+  "summary": "Cardiomegaly with persistent bibasilar opacities consistent with atelectasis and/or infiltrate, and diffusely coarsened interstitial markings indicative of chronic lung disease. Left lower lobe airspace disease, XXXX atelectasis.",
+  "structured_output": {
+    "impression": "Cardiomegaly with persistent bibasilar opacities consistent with atelectasis and/or infiltrate, and diffusely coarsened interstitial markings indicative of chronic lung disease. Left lower lobe airspace disease, XXXX atelectasis.",
+    "key_findings": [
+      "Cardiomegaly",
+      "Bibasilar opacities",
+      "Atelectasis",
+      "Infiltrate",
+      "Chronic lung disease",
+      "Diffusely coarsened interstitial markings"
+    ],
+    "confidence": "MEDIUM",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7378,
+    "entity_overlap_score": 0.9394,
+    "combined_score": 0.8184,
+    "sentence_results": [
+      {
+        "sentence": "Cardiomegaly with persistent bibasilar opacities consistent with atelectasis and/or infiltrate, and diffusely coarsened interstitial markings indicative of chronic lung disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6065
+      },
+      {
+        "sentence": "Left lower lobe airspace disease, XXXX atelectasis",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5388
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Normal heart size. Clear lungs without pneumothorax or pleural effusion.",
+      "Interval performance of anterior cervical spinal fusion, XXXX intact without complicating features. There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate. No XXXX focal consolidations, pneumothorax, or pleural effusions. The visualized osseous structures demonstrate mild multilevel degenerative disc disease of the thoracolumbar spine, without acute osseous abnormality.",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view. No definite pleural effusion seen, no typical findings of pulmonary edema. Considering differences in technical factors XXXX stable cardiomediastinal silhouette with normal heart size.",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view. No definite pleural effusion seen, no typical findings of pulmonary edema. Considering differences in technical factors XXXX stable cardiomediastinal silhouette with normal heart size.",
+      "Right subclavian catheter, distal tip posterior to the head of the clavicle, the level of the subclavian vein. Low lung volumes. No pleural effusion. Left lower lobe airspace disease, XXXX atelectasis. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal . XXXX XXXX intact.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size upper limits of normal. Low lung volumes with mild bronchovascular crowding and right basilar airspace disease. No pneumothorax or effusions.",
+      "There are low lung volumes with bronchovascular crowding. There is patchy left lower lobe airspace disease. There are XXXX opacities in the right mid lung, XXXX subsegmental atelectasis. No significant pleural effusion. No pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification.",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show normal size and configuration of the cardiac silhouette. Normal pulmonary vasculature and central airways. There is interstitial prominence and is basilar patchy air space opacity. No focal airspace consolidation or pleural effusion.",
+      "Right dual-lumen internal jugular central venous catheter seen with tip overlying the cavoatrial junction. Heart size at the upper limits of normal. Low lung volumes with bronchovascular crowding. Patchy bibasilar air airspace opacities right greater than left. No visualized pneumothorax. Prominence of the mediastinum consistent with history of sarcoid."
+    ],
+    "retrieved_image_ids": [
+      "1205_IM-0138-1001.dcm",
+      "612_IM-2199-1001.dcm",
+      "1015_IM-0001-1001.dcm",
+      "1015_IM-0013-1001.dcm",
+      "2062_IM-0699-0001-0001.dcm",
+      "1508_IM-0330-1001.dcm",
+      "1171_IM-0116-1001.dcm",
+      "3411_IM-1649-0001-0001.dcm",
+      "2239_IM-0836-1001.dcm",
+      "601_IM-2192-1001.dcm"
+    ],
+    "findings": [
+      "There are XXXX opacities in the right mid lung, XXXX subsegmental atelectasis",
+      "Low lung volumes with mild bronchovascular crowding and right basilar airspace disease",
+      "There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show normal size and configuration of the cardiac silhouette",
+      "Heart and mediastinum normal",
+      "Heart size upper limits of normal",
+      "Both lungs are clear and expanded",
+      "There are low lung volumes with bronchovascular crowding",
+      "There is aortic atherosclerotic vascular calcification",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9013680219650269,
+      0.8985716104507446,
+      0.8969056606292725,
+      0.8969056606292725,
+      0.8957075476646423,
+      0.8948177099227905,
+      0.8893581628799438,
+      0.8892671465873718,
+      0.8858467936515808,
+      0.8851578831672668
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions.",
+      "Cardiomegaly. Interstitial opacities consistent with edema in the lower lobes. No pneumothorax. No large pleural effusion.",
+      "Unchanged cardiomegaly. There is continued interstitial prominence bilaterally. Unchanged vascular appearance. There is patchy retrocardiac opacity. Negative for pneumothorax.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.",
+      "The heart is enlarged. There is pulmonary vascular congestion with diffusely increased interstitial and mild patchy airspace opacities. The distribution XXXX pulmonary edema. There is no pneumothorax or large pleural effusion. There are no acute bony findings.",
+      "Stable enlarged cardiac silhouette. Persistent bilateral lower lobe airspace disease, not significantly XXXX compared to prior. No pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Cardiomegaly is noted. No pleural effusions. No pneumothorax. There is perihilar prominence and interstitial opacification.",
+      "There is mild cardiomegaly. Aorta is heavily calcified and tortuous, consistent with atherosclerotic disease. There are diffuse increased interstitial opacities identified. This may be secondary to edema, or alternatively atypical infection. No large effusion or visualized pneumothorax. Osteopenia of the spine is identified.",
+      "There are patchy alveolar and interstitial opacities within the lung bases bilaterally representing an infectious etiology versus chronic lung disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac silhouette is enlarged. There are atherosclerotic calcifications of the aortic XXXX. There are degenerative changes throughout the thoracic spine.",
+      "The heart is large. In the interval, pulmonary venous engorgement has developed. Also, bibasilar interstitial infiltrates are present.",
+      "Mediastinal contours are normal. Blunting of the left costophrenic XXXX. Increased interstitial opacities.. There is no pneumothorax or large pleural effusion.",
+      "There is enlargement of the cardiac silhouette. There is a focal opacity within the right upper lung. There is dense calcification of the thoracic aorta. There is no pneumothorax. There is no large pleural effusion.",
+      "Stable cardiomegaly and mediastinal contour. Increased interstitial lung markings are seen, possibly due to volume overload. There is improved aeration of the lung bases with small residual left basilar effusion. No XXXX focal consolidation or pneumothorax. Stable tunneled dialysis catheter. Visualized osseous structures appear intact.",
+      "Intact XXXX sternotomy XXXX. Stable cardiomegaly with grossly unchanged rightward mediastinal shift. Unchanged appearance of left perihilar calcified lymph XXXX and left basilar calcified granuloma. Relatively unchanged appearance of prominent interstitial markings with patchy bibasilar atelectasis. The negative for pneumothorax, focal infiltrate, or large pleural effusion. No acute bony abnormalities.",
+      "The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged in the interval. No XXXX infiltrates. Heart size remains large. Tracheostomy tube remains in the trachea. A right central line has its tip at the superior XXXX XXXX.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "Increased interstitial lung changes with superimposed pulmonary edema. Cardiomegaly. Negative for effusion or pneumothorax. Degenerative changes of the thoracic spine.",
+      "Low lung volumes are noted. Allowing for technical factors the heart size is XXXX normal. The mediastinum is unremarkable. There is increased bilateral predominantly perihilar interstitial opacity, XXXX consistent with pulmonary edema. There is no pneumothorax or pleural effusion. The XXXX are unremarkable.",
+      "Cardiomediastinal silhouette stable with atherosclerosis of the thoracic aorta. Diffusely coarsened interstitial markings are noted consistent with chronic lung disease, with worsened patchy opacities and a left apex and right base. No pneumothorax or pleural effusion. No acute bony abnormality."
+    ],
+    "reranked_reports": [
+      "Cardiomediastinal silhouette stable with atherosclerosis of the thoracic aorta. Diffusely coarsened interstitial markings are noted consistent with chronic lung disease, with worsened patchy opacities and a left apex and right base. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The heart is enlarged. There is pulmonary vascular congestion with diffusely increased interstitial and mild patchy airspace opacities. The distribution XXXX pulmonary edema. There is no pneumothorax or large pleural effusion. There are no acute bony findings.",
+      "There are patchy alveolar and interstitial opacities within the lung bases bilaterally representing an infectious etiology versus chronic lung disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac silhouette is enlarged. There are atherosclerotic calcifications of the aortic XXXX. There are degenerative changes throughout the thoracic spine.",
+      "Unchanged cardiomegaly. There is continued interstitial prominence bilaterally. Unchanged vascular appearance. There is patchy retrocardiac opacity. Negative for pneumothorax.",
+      "Low lung volumes are noted. Allowing for technical factors the heart size is XXXX normal. The mediastinum is unremarkable. There is increased bilateral predominantly perihilar interstitial opacity, XXXX consistent with pulmonary edema. There is no pneumothorax or pleural effusion. The XXXX are unremarkable."
+    ],
+    "key_findings": [
+      "There is no pneumothorax or large pleural effusion",
+      "Cardiomediastinal silhouette stable with atherosclerosis of the thoracic aorta",
+      "The cardiac silhouette is enlarged",
+      "The distribution XXXX pulmonary edema",
+      "The mediastinum is unremarkable",
+      "Diffusely coarsened interstitial markings are noted consistent with chronic lung disease, with worsened patchy opacities and a left apex and right base",
+      "No acute bony abnormality",
+      "There is patchy retrocardiac opacity",
+      "There is increased bilateral predominantly perihilar interstitial opacity, XXXX consistent with pulmonary edema",
+      "There is pulmonary vascular congestion with diffusely increased interstitial and mild patchy airspace opacities"
+    ],
+    "reranker_scores": [
+      1.3018274307250977,
+      -0.2923915386199951,
+      -0.33093559741973877,
+      -1.4414291381835938,
+      -2.044285774230957
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "worsened",
+      "interstitial markings",
+      "right base no acute bony abnormality",
+      "retrocardiac opacity",
+      "right mid lung",
+      "heart",
+      "bibasilar",
+      "mild bronchovascular crowding",
+      "distribution",
+      "perihilar",
+      "pleural effusion",
+      "frontal",
+      "cardiomediastinal silhouette",
+      "bilateral",
+      "xxxx atelectasis"
+    ],
+    "matched_concepts": [
+      "biphase",
+      "interstitial line sign",
+      "Hauteingangsdosis",
+      "Frontalpol",
+      "bilateral",
+      "posterior wall of cardia of stomach",
+      "frontal operculum",
+      "left side of chest",
+      "wall of heart",
+      "perihilar",
+      "Pleuritis",
+      "bronchovascular",
+      "anterior zone of base of right patella",
+      "density",
+      "healed"
+    ],
+    "related_terms": [
+      "irregular bone",
+      "Perikardkonstriktion",
+      "Bildfehler",
+      "decubitus bilateral position",
+      "Pleuraraum",
+      "Subsegmentaler Bronchus",
+      "horizontal fissure of right lung",
+      "Bronchopneumogramm",
+      "Os frontale",
+      "posterior surface of cardia of stomach"
+    ],
+    "similarity_scores": {
+      "healed": 0.4656437337398529,
+      "interstitial line sign": 0.6308390498161316,
+      "anterior zone of base of right patella": 0.5606634616851807,
+      "frontal operculum": 0.5718825459480286,
+      "left side of chest": 0.6643339395523071,
+      "wall of heart": 0.6370670795440674,
+      "biphase": 0.6516458988189697,
+      "bronchovascular": 0.688287079334259,
+      "density": 0.5228263139724731,
+      "perihilar": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "Frontalpol": 0.8635852336883545,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "bilateral": 1.0,
+      "Hauteingangsdosis": 0.49429816007614136
+    }
+  },
+  "run_id": "2255685c",
+  "time_taken": 9.33,
+  "agent_times": {
+    "agents_1_2_parallel": 0.32,
+    "agent3": 0.98,
+    "agent4": 7.53
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

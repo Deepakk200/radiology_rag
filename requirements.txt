@@ -1,0 +1,42 @@
+# ── Core ML ──
+torch==2.2.0
+transformers==4.40.0
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0
+
+# ── BioViL-T ( — chest X-ray specific) ─
+hi-ml-multimodal
+
+# ── LangChain ──────────────────────────
+langchain==0.2.6
+langchain-core==0.2.10
+langchain-community==0.2.6
+langchain-groq==0.1.6
+
+# ── scispaCy NER  ────────────────────
+scispacy==0.5.4
+
+# ── Evaluation  ───────────────────────
+bert-score
+rouge-score==0.1.2
+
+# ── Experiment Tracking ───────────────────
+mlflow
+
+# ── Async Support ──────────────────
+nest-asyncio
+
+# ── Data & Utils ───────────────────
+Pillow==10.3.0
+pandas==2.2.2
+numpy==1.26.4
+tqdm==4.66.4
+python-dotenv==1.0.1
+scikit-learn==1.4.2
+datasets==2.20.0
+
+# ── API ──────────────────────────────
+groq==0.9.0
+
+# ── Pydantic ->for structured output ─────────────────
+pydantic==2.7.0

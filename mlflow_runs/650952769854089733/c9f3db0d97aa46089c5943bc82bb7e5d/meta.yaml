@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/nagir/Desktop/radiology_rag/mlflow_runs/650952769854089733/c9f3db0d97aa46089c5943bc82bb7e5d/artifacts
+end_time: 1771855105941
+entry_point_name: ''
+experiment_id: '650952769854089733'
+lifecycle_stage: active
+run_id: c9f3db0d97aa46089c5943bc82bb7e5d
+run_name: bedecked-chimp-989
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771855105610
+status: 3
+tags: []
+user_id: nagir

@@ -1,0 +1,231 @@
+{
+  "summary": "Atelectasis is present in the left basilar subsegment. No focal airspace consolidation, pleural effusion, or pneumothorax is seen. Mild degenerative changes are present in the spine. The heart size and pulmonary vascularity appear within normal limits.",
+  "structured_output": {
+    "impression": "Atelectasis is present in the left basilar subsegment. No focal airspace consolidation, pleural effusion, or pneumothorax is seen. Mild degenerative changes are present in the spine. The heart size and pulmonary vascularity appear within normal limits.",
+    "plain_english": "We found that one part of your lung is not fully inflated, which is called atelectasis. This can happen for many reasons, and it's not necessarily a cause for concern. We also saw some signs of wear and tear in your spine, which is normal as we age. The rest of your lungs and heart look normal.",
+    "key_findings": [
+      "Atelectasis in the left basilar subsegment",
+      "No focal airspace consolidation",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Mild degenerative changes in the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6904,
+    "entity_overlap_score": 0.9448,
+    "combined_score": 0.7922,
+    "sentence_results": [
+      {
+        "sentence": "Atelectasis is present in the left basilar subsegment",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9417
+      },
+      {
+        "sentence": "No focal airspace consolidation, pleural effusion, or pneumothorax is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9773
+      },
+      {
+        "sentence": "Mild degenerative changes are present in the spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9268
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9501
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Low lung volumes are present. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Mild degenerative changes are present in the spine.",
+      "The heart size and mediastinal contours appear within normal limits. There are low lung volumes with left basilar subsegmental atelectasis. No focal airspace consolidation, effusions or pneumothorax. No acute bony abnormalities.",
+      "",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are clear bilaterally. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Acromioclavicular arthritis is present, XXXX severe.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Scoliosis and degenerative changes are present in the spine.",
+      "Heart size and mediastinal contours are within normal limits. No focal airspace consolidation. No suspicious pulmonary nodules or masses. No evidence of pleural effusion or pneumothorax. No evidence of acute osseous abnormality."
+    ],
+    "retrieved_image_ids": [
+      "1295_IM-0194-3003.dcm",
+      "2402_IM-0951-1001.dcm",
+      "149_IM-0315-1001.dcm",
+      "1837_IM-0541-1001.dcm",
+      "3329_IM-1594-1001.dcm",
+      "1028_IM-0022-1001.dcm",
+      "920_IM-2423-1001.dcm",
+      "3422_IM-1656-1001.dcm",
+      "2966_IM-1359-1001.dcm",
+      "799_IM-2333-1001.dcm"
+    ],
+    "findings": [
+      "The lungs are clear bilaterally",
+      "There are low lung volumes with left basilar subsegmental atelectasis",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Scoliosis and degenerative changes are present in the spine",
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses",
+      "No bony or soft tissue abnormalities",
+      "Cardiac and mediastinal contours are within normal limits",
+      "The lungs are free of focal airspace disease",
+      "No focal airspace consolidation",
+      "Low lung volumes are present"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9598449468612671,
+      0.9582285284996033,
+      0.9561068415641785,
+      0.9559483528137207,
+      0.9554294943809509,
+      0.9549175500869751,
+      0.9540120959281921,
+      0.9537605047225952,
+      0.9536223411560059,
+      0.9534445405006409
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits. Stable tortuosity of the thoracic aorta. No focal consolidation, pleural effusion, or pneumothorax is identified. No acute osseous abnormality identified.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is noted. Degenerative changes are noted in the spine. The descending thoracic aorta is mildly tortuous. The mediastinum appears somewhat prominent.",
+      "The heart size and pulmonary vascularity appear within normal limits. The thoracic aorta is prominent with calcification within the aorta. Azygos lobe is noted. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes noted in the spine.",
+      "The heart is normal in size. The aorta is tortuous and ectatic. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Heart size and pulmonary vascularity appear within normal limits. Descending thoracic aorta is tortuous. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine.",
+      "Heart size and mediastinal contours are stable. Stable calcification of the thoracic aorta. Pulmonary vasculature is within normal limits. There is no focal air space opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is demonstrated.",
+      "Normal heart size and mediastinal contours. Atherosclerotic calcifications of the thoracic aorta. No focal airspace opacity. No pleural effusion or pneumothorax. The visualized bony structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. Calcified aortic XXXX. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable appearance.",
+      "Heart size is within normal limits. Aorta is tortuous. Remainder of the cardiomediastinal silhouette is normal. Lungs are clear bilaterally without pleural effusion or pneumothorax. No bony abnormalities.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Vascular calcification is noted.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Vascular calcification is noted.",
+      "The heart is normal in size. The mediastinum is unremarkable. Atherosclerotic calcifications of the aortic XXXX are noted. The lungs are clear.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Tortuosity of the thoracic aorta. Visualized osseous structures of the thorax are without acute abnormality.",
+      "the heart size is normal. There is tortuosity of aorta. Pulmonary vascularity is normal. No focal airspace disease or effusion. Degenerative changes in the thoracic spine.",
+      "The lungs are clear. There is no focal airspace consolidation.  No pleural effusion or pneumothorax. Heart size is at the upper limits of  normal. Thoracic aorta is mildly ectatic, stable. Old right clavicular fracture is again noted.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "Heart size and pulmonary vascularity appear within normal limits. The ascending aorta is prominent and descending thoracic aorta is is tortuous. Aorta appears unchanged as compared to the study. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules are identified. There is an oblong density projecting over the anterior left 7th rib. Appearance suggests an old rib fracture.",
+      "Heart size and cardiomediastinal contours are normal. Aorta is mildly tortuous. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Mild degenerative changes in the spine.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There are calcifications in the aortic XXXX. There is a calcified granuloma at the left lower lung. There is no pneumothorax or large pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. The thoracic aorta is calcified. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact."
+    ],
+    "reranked_reports": [
+      "Heart size and pulmonary vascularity appear within normal limits. Descending thoracic aorta is tortuous. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine.",
+      "Heart size and pulmonary vascularity appear within normal limits. The ascending aorta is prominent and descending thoracic aorta is is tortuous. Aorta appears unchanged as compared to the study. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules are identified. There is an oblong density projecting over the anterior left 7th rib. Appearance suggests an old rib fracture.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is noted. Degenerative changes are noted in the spine. The descending thoracic aorta is mildly tortuous. The mediastinum appears somewhat prominent.",
+      "The heart size and pulmonary vascularity appear within normal limits. The thoracic aorta is prominent with calcification within the aorta. Azygos lobe is noted. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes noted in the spine.",
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits. Stable tortuosity of the thoracic aorta. No focal consolidation, pleural effusion, or pneumothorax is identified. No acute osseous abnormality identified."
+    ],
+    "key_findings": [
+      "Degenerative changes are noted in the spine",
+      "The mediastinum appears somewhat prominent",
+      "The thoracic aorta is prominent with calcification within the aorta",
+      "Heart size, mediastinal contour, and pulmonary vascularity are within normal limits",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Aorta appears unchanged as compared to the study",
+      "The ascending aorta is prominent and descending thoracic aorta is is tortuous",
+      "Degenerative changes are present in the spine",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "The lungs are free of focal airspace disease"
+    ],
+    "reranker_scores": [
+      9.38967514038086,
+      9.204193115234375,
+      9.158449172973633,
+      8.465598106384277,
+      7.782976150512695
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiac",
+      "aorta heart size",
+      "masses",
+      "bilaterally",
+      "spine",
+      "lungs",
+      "volumes",
+      "descending thoracic aorta",
+      "lung",
+      "adenopathy",
+      "nodules",
+      "no pneumonia",
+      "study",
+      "thoracic aorta",
+      "ascending aorta"
+    ],
+    "matched_concepts": [
+      "viral pneumonia",
+      "Volumen",
+      "Spinecho",
+      "cardiac radiology",
+      "Aorta descendens",
+      "deviated descending thoracic aorta sign",
+      "Aorta",
+      "adenosis",
+      "Masse",
+      "Aorta thoracica",
+      "test",
+      "bilateral",
+      "nodular",
+      "white lung"
+    ],
+    "related_terms": [
+      "lymphoid interstitial pneumonia",
+      "intrapericardial",
+      "Volumenbildgebung",
+      "Aorta ascendens",
+      "infrarenal aorta",
+      "decubitus bilateral position",
+      "irregular mass",
+      "volume quantification",
+      "Lungenfissur",
+      "adenomatous"
+    ],
+    "similarity_scores": {
+      "cardiac radiology": 0.7298696041107178,
+      "Aorta": 0.693489670753479,
+      "Masse": 0.6663259267807007,
+      "bilateral": 0.9176393151283264,
+      "Spinecho": 0.7487227916717529,
+      "white lung": 0.7816480398178101,
+      "Volumen": 0.737457275390625,
+      "deviated descending thoracic aorta sign": 0.8358674049377441,
+      "adenosis": 0.7625417709350586,
+      "nodular": 0.7479239702224731,
+      "viral pneumonia": 0.7242013216018677,
+      "test": 0.5612806081771851,
+      "Aorta thoracica": 0.9197899103164673,
+      "Aorta descendens": 0.823229193687439
+    }
+  },
+  "run_id": "8ed1395e",
+  "time_taken": 1.1,
+  "agent_times": {
+    "agents_1_2_parallel": 0.09,
+    "agent3": 0.19,
+    "agent4": 0.76
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

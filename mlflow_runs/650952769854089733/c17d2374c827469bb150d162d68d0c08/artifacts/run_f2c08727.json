@@ -1,0 +1,222 @@
+{
+  "summary": "The patient has a normal-sized heart and normal pulmonary vascularity. There is evidence of healed granulomatous disease in the right hemithorax and a stable calcified granuloma in the infrahilar right lung. Mild degenerative changes are noted along the thoracic spine.",
+  "structured_output": {
+    "impression": "The patient has a normal-sized heart and normal pulmonary vascularity. There is evidence of healed granulomatous disease in the right hemithorax and a stable calcified granuloma in the infrahilar right lung. Mild degenerative changes are noted along the thoracic spine.",
+    "key_findings": [
+      "Normal-sized heart",
+      "Normal pulmonary vascularity",
+      "Healed granulomatous disease in the right hemithorax",
+      "Stable calcified granuloma in the infrahilar right lung",
+      "Mild degenerative changes along the thoracic spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.9603,
+    "entity_overlap_score": 0.9277,
+    "combined_score": 0.9473,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a normal-sized heart and normal pulmonary vascularity",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.9808
+      },
+      {
+        "sentence": "There is evidence of healed granulomatous disease in the right hemithorax and a stable calcified granuloma in the infrahilar right lung",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.9572
+      },
+      {
+        "sentence": "Mild degenerative changes are noted along the thoracic spine",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.9589
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac silhouette is upper limits of normal in size. Normal mediastinal contour and pulmonary vasculature. There is evidence of healed granulomatous disease in the right hemithorax. Lungs are without focal airspace consolidation, large pleural effusion or pneumothorax.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. There is a stable calcified granuloma in the infrahilar right lung. There are mild degenerative changes along the thoracic spine. No acute bony abnormality is identified.",
+      "The lungs are clear, and without focal air space opacity. Cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "There is a left-sided PICC with tip at the caval atrial junction. The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. Stable short segment catheter tubing overlying the left XXXX, XXXX to reside within anterior chest soft tissues on recent chest CT. Stable remote posttraumatic changes of multiple right ribs.",
+      "Left midlung opacity noted, not visualized on prior. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Osseous structures intact."
+    ],
+    "retrieved_image_ids": [
+      "2375_IM-0936-1001.dcm",
+      "1103_IM-0070-1001.dcm",
+      "3821_IM-1929-1001.dcm",
+      "3668_IM-1825-1001.dcm",
+      "356_IM-1744-1001.dcm",
+      "151_IM-0331-1001.dcm",
+      "1689_IM-0451-1001.dcm",
+      "1249_IM-0169-1001.dcm",
+      "174_IM-0488-1001.dcm",
+      "3058_IM-1425-12012.dcm"
+    ],
+    "findings": [
+      "Heart and mediastinum normal",
+      "There is no evidence of pneumothorax or large pleural effusion",
+      "Heart size within normal limits",
+      "Visualized osseous structures appear intact",
+      "Pulmonary vascularity is within normal limits",
+      "No pleural effusion or pneumothorax is seen",
+      "Heart size and mediastinal contours appear within normal limits",
+      "There is a left-sided PICC with tip at the caval atrial junction",
+      "Stable short segment catheter tubing overlying the left XXXX, XXXX to reside within anterior chest soft tissues on recent chest CT",
+      "There is evidence of healed granulomatous disease in the right hemithorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9528580904006958,
+      0.9510533809661865,
+      0.9495400190353394,
+      0.9458706378936768,
+      0.9448911547660828,
+      0.9417173266410828,
+      0.9404345750808716,
+      0.939359724521637,
+      0.9361593723297119,
+      0.9358789920806885
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "Cardiac silhouette within normal limits. Central pulmonary vasculature is not engorged. No pneumothorax or pleural effusion. Visualized osseous structures are unremarkable. No edema or focal consolidation in the lungs.",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. Stable calcified granuloma in the left upper lung. No acute bony abnormality is identified.",
+      "Heart size is normal. Mediastinal contour and pulmonary vascularity within normal limits. No focal airspace consolidation, pneumothorax, or pleural effusion. No acute bony abnormality.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "Cardiomediastinal silhouette is normal in size and contour. Pulmonary vasculature is normal in caliber. Lungs are clear of focal airspace disease, pneumothorax or pleural effusion. There are no acute bony findings.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. No cavitary lesions. XXXX are grossly unremarkable.",
+      "Cardiomediastinal silhouette is within normal limits in overall size and appearance. Central vascular markings are symmetric and within normal limits. The lungs are normally inflated with no focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable."
+    ],
+    "reranked_reports": [
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities."
+    ],
+    "key_findings": [
+      "No focal air space opacities",
+      "No pleural effusions or pneumothorax",
+      "The heart is normal in size",
+      "The pulmonary vascularity is within normal limits in appearance",
+      "No acute bony abnormalities",
+      "The heart is is at the upper limits of normal in size"
+    ],
+    "reranker_scores": [
+      9.258172988891602,
+      9.258172988891602,
+      9.258172988891602,
+      9.258172988891602,
+      9.15532112121582
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "focal air space",
+      "stable",
+      "short segment catheter tubing",
+      "pulmonary vascularity",
+      "right hemithorax no pleural effusions",
+      "caval",
+      "appearance",
+      "size",
+      "left-sided",
+      "soft tissues",
+      "chest ct",
+      "pneumothorax heart",
+      "acute bony abnormalities",
+      "left xxxx"
+    ],
+    "matched_concepts": [
+      "tunneled catheter",
+      "left side",
+      "maximum size",
+      "air containing",
+      "appearance",
+      "cavitas uteri",
+      "stable",
+      "breast tissue",
+      "chest radiology",
+      "irregular bone",
+      "vascular",
+      "Pneumothorax",
+      "left hemithorax",
+      "left",
+      "chest mass"
+    ],
+    "related_terms": [
+      "pulmonary nodule",
+      "fibroglandular tissue",
+      "left upper hemithorax",
+      "medium",
+      "focal bulge",
+      "enlarged",
+      "anatomical anomaly",
+      "reversed appearance sign",
+      "chest mass",
+      "catheter reposition"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "air containing": 0.6034939885139465,
+      "stable": 1.0,
+      "tunneled catheter": 0.6416360139846802,
+      "vascular": 0.6716591119766235,
+      "left hemithorax": 0.681458592414856,
+      "cavitas uteri": 0.6680673360824585,
+      "appearance": 1.0,
+      "maximum size": 0.6791355013847351,
+      "left side": 0.8636736869812012,
+      "breast tissue": 0.7073448896408081,
+      "chest radiology": 0.802047848701477,
+      "Pneumothorax": 0.8671529293060303,
+      "irregular bone": 0.6275809407234192,
+      "left": 0.7453606128692627
+    }
+  },
+  "run_id": "f2c08727",
+  "time_taken": 9.78,
+  "agent_times": {
+    "agents_1_2_parallel": 0.22,
+    "agent3": 0.4,
+    "agent4": 9.0
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

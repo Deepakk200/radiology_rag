@@ -1,0 +1,232 @@
+{
+  "summary": "The patient's chest X-ray shows no focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The heart size is within normal limits. The lungs are clear without focal airspace disease. Numerous calcifications are noted.",
+  "structured_output": {
+    "impression": "The patient's chest X-ray shows no focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The heart size is within normal limits. The lungs are clear without focal airspace disease. Numerous calcifications are noted.",
+    "key_findings": [
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits.",
+      "No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax.",
+      "The heart size is within normal limits.",
+      "The lungs are clear without focal airspace disease.",
+      "Numerous calcifications are noted."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8332,
+    "entity_overlap_score": 0.9417,
+    "combined_score": 0.8766,
+    "sentence_results": [
+      {
+        "sentence": "The patient's chest X-ray shows no focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8986
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8238
+      },
+      {
+        "sentence": "The lungs are clear without focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8042
+      },
+      {
+        "sentence": "Numerous calcifications are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5664
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact. XXXX and curvilinear XXXX densities over the breast shadows compatible with piercings.",
+      "Heart size, cardiomediastinal silhouette, and pulmonary vasculature are within normal limits. There are no infiltrates, effusions, or pneumothorax.",
+      "Lungs are hyperinflated but clear. No focal infiltrate or effusion. Heart and mediastinal contours within normal limits. Calcified mediastinal XXXX identified.",
+      "Heart size normal. No pneumothorax, large pleural effusion, or focal airspace disease. Bony structures appear intact. Calcified right hilar nodules consistent with chronic granulomatous disease.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "CHEST. The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine. There is flattening of the hemidiaphragms. ABDOMEN. There is a normal bowel XXXX pattern. There is an IVC XXXX identified. There are phleboliths in pelvis. There mild degenerative changes of the spine.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is surgical clips projected over the left lung apex, as well as, over the right upper quadrant of the abdomen.",
+      "Lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette. There are postoperative changes of cervical spine fusion.",
+      "Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality. XXXX XXXX opacities XXXX reflecting atelectasis versus bronchovascular crowding.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits."
+    ],
+    "retrieved_image_ids": [
+      "1116_IM-0079-1001.dcm",
+      "1550_IM-0359-1001.dcm",
+      "2336_IM-0903-3001.dcm",
+      "406_IM-2054-1001.dcm",
+      "950_IM-2446-1003002.dcm",
+      "2581_IM-1079-1001.dcm",
+      "3810_IM-1920-1001.dcm",
+      "982_IM-2470-1001.dcm",
+      "3544_IM-1736-1001.dcm",
+      "272_IM-1182-1001.dcm"
+    ],
+    "findings": [
+      "Bony structures appear intact",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "There are minimal degenerative changes of the spine",
+      "Heart size, cardiomediastinal silhouette, and pulmonary vasculature are within normal limits",
+      "No focal infiltrate or effusion",
+      "No acute bony abnormality",
+      "XXXX and curvilinear XXXX densities over the breast shadows compatible with piercings",
+      "There is no effusion or pneumothorax",
+      "No pneumothorax, large pleural effusion, or focal airspace disease",
+      "No pleural effusion or pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.8916417360305786,
+      0.8884946703910828,
+      0.8869253396987915,
+      0.8824716806411743,
+      0.8808978796005249,
+      0.8794000148773193,
+      0.8784606456756592,
+      0.8775197267532349,
+      0.8773682713508606,
+      0.877151370048523
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lungs are clear without focal airspace disease. Numerous XXXX calcifications are again noted. No pleural effusions or pneumothoraces. heart size is upper limits of normal.",
+      "The cardiac silhouette is borderline enlarged. Pulmonary vasculature is normal in caliber. Nipple shadows and dense breast tissue overlie the lung bases. The lungs are grossly clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are grossly clear. Bilateral breast prostheses are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are calcified right hilar and mediastinal lymph XXXX. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are calcified right hilar and mediastinal lymph XXXX. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Soft tissue and bony structures unremarkable. Heart size is upper limit of normal. Lung XXXX are clear. No effusion or pneumothorax. Calcified lymph XXXX stable from prior exam.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are calcified mediastinal lymph XXXX. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Heart size is mildly enlarged. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine. There are extensive vascular calcifications. There is a left midlung calcified granuloma.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. Aortic vascular calcifications. Normal pulmonary vascularity. Fracture-dislocation of the right shoulder. Bone demineralization. Scoliosis which is possibly positional.",
+      "Heart size is normal. The lungs are clear. There are no XXXX focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Again noted is tortuosity and unfolding of the thoracic aorta. Aortic vascular calcifications. Normal pulmonary vascularity. Bone demineralization.",
+      "Status post XXXX sternotomy and CABG. Heart size is normal. Coronary vascular stent. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are stable. Calcified mediastinal lymph XXXX. Normal pulmonary vascularity. Degenerative changes of the spine.",
+      "Mild cardiomegaly. Mediastinal normal width. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation. XXXX scarring or atelectasis right midlung.",
+      "Mild cardiomegaly. Lungs are clear. Calcified hilar XXXX. No pleural effusion or pneumothorax. Soft tissues and showed unremarkable.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with ectasia of the aorta. Heart size is upper limits of normal. Degenerative changes in the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are calcified granulomas noted. There are vascular calcifications over the aortic XXXX.",
+      "Calcified granulomas are present. There is an area of focal density overlying the right first rib and medial clavicle. This is approximately 1.2 cm in diameter. It may be secondary to overlapping structures. Lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart is normal. Calcifications of the aortic XXXX are seen. The skeletal structures are unremarkable. There has been a left mastectomy.",
+      "The heart size of the limits of normal. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There is a calcified granuloma right midlung and posterior costophrenic sulcus.",
+      "There is some minimal biapical scarring. A calcified granuloma is present in the right middle lobe. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no focal airspace consolidation.  No pleural effusion or pneumothorax. Heart size is at the upper limits of  normal. Thoracic aorta is mildly ectatic, stable. Old right clavicular fracture is again noted.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There are calcifications in the aortic XXXX. There is a calcified granuloma at the left lower lung. There is no pneumothorax or large pleural effusion."
+    ],
+    "reranked_reports": [
+      "Soft tissue and bony structures unremarkable. Heart size is upper limit of normal. Lung XXXX are clear. No effusion or pneumothorax. Calcified lymph XXXX stable from prior exam.",
+      "Heart size is normal. The lungs are clear. There are no XXXX focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Again noted is tortuosity and unfolding of the thoracic aorta. Aortic vascular calcifications. Normal pulmonary vascularity. Bone demineralization.",
+      "Lungs are clear without focal airspace disease. Numerous XXXX calcifications are again noted. No pleural effusions or pneumothoraces. heart size is upper limits of normal.",
+      "Status post XXXX sternotomy and CABG. Heart size is normal. Coronary vascular stent. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are stable. Calcified mediastinal lymph XXXX. Normal pulmonary vascularity. Degenerative changes of the spine.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. Aortic vascular calcifications. Normal pulmonary vascularity. Fracture-dislocation of the right shoulder. Bone demineralization. Scoliosis which is possibly positional."
+    ],
+    "key_findings": [
+      "Heart size is upper limit of normal",
+      "Bone demineralization",
+      "Soft tissue and bony structures unremarkable",
+      "No effusion or pneumothorax",
+      "No pleural effusions or pneumothoraces",
+      "Degenerative changes of the spine",
+      "Coronary vascular stent",
+      "The hilar and mediastinal contours are unchanged",
+      "Scoliosis which is possibly positional",
+      "Calcified lymph XXXX stable from prior exam"
+    ],
+    "reranker_scores": [
+      4.202760219573975,
+      3.574842929840088,
+      3.4164340496063232,
+      3.3647639751434326,
+      3.1755478382110596
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "compatible",
+      "focal air space",
+      "stable",
+      "effusion",
+      "spine",
+      "pleural effusions",
+      "cardiomediastinal silhouette",
+      "pulmonary vasculature",
+      "unchanged",
+      "curvilinear",
+      "breast shadows",
+      "focal airspace disease",
+      "intact",
+      "degenerative changes"
+    ],
+    "matched_concepts": [
+      "intact",
+      "degenerative brain disorder",
+      "Pleuritis",
+      "airspace",
+      "air containing",
+      "stable",
+      "material extrusion",
+      "unchanged",
+      "complete",
+      "posterior wall of cardia of stomach",
+      "anatomical line of lung",
+      "round nipple shadow sign",
+      "Spinecho",
+      "chest mass",
+      "curved"
+    ],
+    "related_terms": [
+      "improved",
+      "pulmonary nodule",
+      "focal bulge",
+      "H vertebra",
+      "rechter Cuneus",
+      "fractured",
+      "unchanged",
+      "uncertain",
+      "Degenerative Erkrankung",
+      "lumbosacral spine"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "complete": 0.4148152470588684,
+      "air containing": 0.6034939885139465,
+      "stable": 1.0,
+      "material extrusion": 0.5952214002609253,
+      "Spinecho": 0.7487227916717529,
+      "Pleuritis": 0.7654919624328613,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "anatomical line of lung": 0.5925896167755127,
+      "unchanged": 1.0000001192092896,
+      "curved": 0.5672948360443115,
+      "round nipple shadow sign": 0.6368063688278198,
+      "airspace": 0.6171143054962158,
+      "intact": 1.0000001192092896,
+      "degenerative brain disorder": 0.6440116167068481
+    }
+  },
+  "run_id": "8b9a128c",
+  "time_taken": 8.9,
+  "agent_times": {
+    "agents_1_2_parallel": 0.39,
+    "agent3": 0.44,
+    "agent4": 7.92
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

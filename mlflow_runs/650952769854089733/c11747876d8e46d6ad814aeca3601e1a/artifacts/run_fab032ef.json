@@ -1,0 +1,231 @@
+{
+  "summary": "The patient has persistent interstitial infiltrates in the right lower lobe and left lower lobe, with no evidence of focal airspace consolidation, pneumothorax, or pleural effusion. The heart size remains large. Multilevel degenerative changes of the spine are noted. The tracheostomy tube and central line are in place.",
+  "structured_output": {
+    "impression": "The patient has persistent interstitial infiltrates in the right lower lobe and left lower lobe, with no evidence of focal airspace consolidation, pneumothorax, or pleural effusion. The heart size remains large. Multilevel degenerative changes of the spine are noted. The tracheostomy tube and central line are in place.",
+    "key_findings": [
+      "Persistent interstitial infiltrates in the right lower lobe and left lower lobe",
+      "Large heart size",
+      "Multilevel degenerative changes of the spine",
+      "Tracheostomy tube and central line in place"
+    ],
+    "confidence": "MEDIUM",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7003,
+    "entity_overlap_score": 0.9483,
+    "combined_score": 0.7995,
+    "sentence_results": [
+      {
+        "sentence": "The patient has persistent interstitial infiltrates in the right lower lobe and left lower lobe, with no evidence of focal airspace consolidation, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5824
+      },
+      {
+        "sentence": "The heart size remains large",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8581
+      },
+      {
+        "sentence": "Multilevel degenerative changes of the spine are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8465
+      },
+      {
+        "sentence": "The tracheostomy tube and central line are in place",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6687
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged in the interval. No XXXX infiltrates. Heart size remains large. Tracheostomy tube remains in the trachea. A right central line has its tip at the superior XXXX XXXX.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Osseous structures intact.",
+      "The cardiac silhouette is near upper limits of normal in size. Pulmonary vasculature is normal in caliber. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are otherwise grossly clear. There is a small calcified granuloma in the left upper lobe. There is no pneumothorax or pleural effusion. No acute, displaced rib fractures are demonstrated.",
+      "AP and lateral views of the chest were obtained. The heart is normal size. Mediastinum is unremarkable. Lungs are hypoinflated but clear. No focal consolidation is seen.",
+      "Low lung volumes bilaterally. The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. Mild degenerative changes thoracic spine.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Mild degenerative changes are present within the spine.",
+      "The cardiomediastinal silhouette is normal in size and contour. Aortic atherosclerosis. Hyperexpanded lungs. XXXX right perihilar/midlung density. Streaky bibasilar opacities, as well. Left upper lobe nodular opacity (anterior first rib interspace) may be exaggerated by overlapping bone silhouettes. Grossly similar midthoracic vertebral XXXX fracture.",
+      "Lung volumes are XXXX. XXXX opacities are present in both lung bases. A hiatal hernia is present. Heart and pulmonary XXXX are normal."
+    ],
+    "retrieved_image_ids": [
+      "3342_IM-1603-1001.dcm",
+      "2660_IM-1142-1001.dcm",
+      "17_IM-0460-2001.dcm",
+      "3620_IM-1791-1001-0001.dcm",
+      "3956_IM-2021-1001.dcm",
+      "1731_IM-0481-2001.dcm",
+      "2458_IM-0990-1001.dcm",
+      "3405_IM-1647-1001.dcm",
+      "1534_IM-0345-4004.dcm",
+      "545_IM-2149-1001.dcm"
+    ],
+    "findings": [
+      "Left upper lobe nodular opacity (anterior first rib interspace) may be exaggerated by overlapping bone silhouettes",
+      "The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged in the interval",
+      "Heart size within normal limits",
+      "There is no pleural effusion, pneumothorax, or focal airspace disease",
+      "Aortic atherosclerosis",
+      "Low lung volumes bilaterally",
+      "Lung volumes are XXXX",
+      "Heart size remains large",
+      "Mild degenerative changes are present within the spine",
+      "Grossly similar midthoracic vertebral XXXX fracture"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.960541307926178,
+      0.9591506123542786,
+      0.9588189125061035,
+      0.9587247371673584,
+      0.9552386999130249,
+      0.9531596899032593,
+      0.9528952836990356,
+      0.9527655243873596,
+      0.9516412019729614,
+      0.9514001607894897
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits. There are mild thoracic spine degenerative changes.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. Limited bone evaluation reveals no acute abnormality. There is incompletely evaluated lumbar levoscoliosis.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. There are degenerative changes throughout the thoracic spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hypoinflated but grossly clear of focal airspace disease, pneumothorax, or pleural effusion. There are mild degenerative endplate changes in the thoracic spine. There are no acute bony findings.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal airspace opacity to suggest a pneumonia. There are scoliotic changes of the thoracolumbar spine. There degenerative changes of the spine.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with normal sized heart. Degenerative changes in the spine.",
+      "There is minimal scarring in the lung apices. The lungs are otherwise clear. Heart size is normal. No pneumothorax. There is dextrocurvature within the spine.",
+      "There is minimal scarring in the lung apices. The lungs are otherwise clear. Heart size is normal. No pneumothorax. There is dextrocurvature within the spine.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart size is normal. There is some tortuosity of the aorta. Degenerative changes in the thoracic spine",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is an interim XXXX cervical spinal fusion partly evaluated.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. old left rib fractures.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is corticated irregularity of the right posterior 5th rib, XXXX secondary to old rib fracture. There are no gross acute bony findings.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. scoliosis.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Normal pulmonary vascularity. Stable postsurgical changes of the lower cervical spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine.",
+      "Mild dextroscoliosis of the lower thoracic spine. Cardiomediastinal silhouette is within normal in size and appearance. Pulmonary vascular is unremarkable. Lungs are expanded and clear airspace disease. Negative for pneumothorax or pleural effusion. Limited evaluation of the XXXX XXXX to be grossly intact",
+      "The lateral view is nondiagnostic due to patient positioning. Normal heart size and mediastinal contours. No focal airspace consolidation. No pneumothorax or large pleural effusion. Visualized osseous structures are unremarkable in appearance.",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring. The lungs are otherwise clear. The heart and mediastinum are normal for age. There is some arthritic changes of the skeletal structures and there has been previous rotator XXXX repair on the right.",
+      "The heart is normal in size. The mediastinum is stable. There is again significant thoracolumbar rotatory scoliosis. The aorta is atherosclerotic. The lungs are hypoinflated but clear.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is slight wedge XXXX deformity of the mid to lower thoracic vertebral body unchanged from the comparison study."
+    ],
+    "reranked_reports": [
+      "The lateral view is nondiagnostic due to patient positioning. Normal heart size and mediastinal contours. No focal airspace consolidation. No pneumothorax or large pleural effusion. Visualized osseous structures are unremarkable in appearance.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are multilevel degenerative changes of the spine.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. There are degenerative changes throughout the thoracic spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hypoinflated but grossly clear of focal airspace disease, pneumothorax, or pleural effusion. There are mild degenerative endplate changes in the thoracic spine. There are no acute bony findings.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Normal pulmonary vascularity. Stable postsurgical changes of the lower cervical spine."
+    ],
+    "key_findings": [
+      "The lateral view is nondiagnostic due to patient positioning",
+      "The lungs are clear without evidence of focal airspace disease",
+      "No pneumothorax or large pleural effusion",
+      "Visualized osseous structures are unremarkable in appearance",
+      "The cardiac and mediastinal contours are within normal limits",
+      "No focal airspace consolidation",
+      "No pleural effusion or pneumothorax",
+      "No pleural effusions or pneumothoraces",
+      "There is no focal airspace consolidation",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size"
+    ],
+    "reranker_scores": [
+      4.107125282287598,
+      2.2426676750183105,
+      1.836008071899414,
+      1.7601629495620728,
+      1.7111550569534302
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace disease",
+      "mild",
+      "xxxx",
+      "nondiagnostic",
+      "interval",
+      "pneumothorax",
+      "aortic atherosclerosis",
+      "heart size",
+      "appearance",
+      "patient",
+      "cardiac",
+      "mediastinal contours",
+      "cardiomediastinal silhouette",
+      "left lower lobe interstitial infiltrates",
+      "left upper lobe nodular opacity"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "mild",
+      "atherosclerotic aneurysm",
+      "Patient",
+      "posterior wall of cardia of stomach",
+      "external granular layer of left parietal lobe",
+      "appearance",
+      "continuous",
+      "airspace",
+      "cardiac radiology",
+      "left occipital lobe proper",
+      "Xanthom",
+      "Segment des anterioren Mediastinums",
+      "chest mass",
+      "Diagnose"
+    ],
+    "related_terms": [
+      "benign",
+      "Aorta",
+      "XR-RF",
+      "Xenetix",
+      "focal bulge",
+      "Mediastinaldrainage",
+      "external pyramidal layer of left occipital lobe",
+      "neue Diagnose",
+      "Segment C1",
+      "cardiac acquisition"
+    ],
+    "similarity_scores": {
+      "airspace": 0.6171143054962158,
+      "mild": 1.0,
+      "Xanthom": 0.47614017128944397,
+      "Diagnose": 0.6842373609542847,
+      "continuous": 0.4565761089324951,
+      "Pneumothorax": 1.0000001192092896,
+      "atherosclerotic aneurysm": 0.716504693031311,
+      "chest mass": 0.6114511489868164,
+      "appearance": 1.0,
+      "Patient": 1.0,
+      "cardiac radiology": 0.7298696041107178,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "external granular layer of left parietal lobe": 0.6417684555053711,
+      "left occipital lobe proper": 0.6106764078140259
+    }
+  },
+  "run_id": "fab032ef",
+  "time_taken": 9.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.12,
+    "agent3": 0.28,
+    "agent4": 8.93
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "summary": "The lungs are mildly hyperinflated without evidence of focal airspace disease, pneumothorax, or pleural effusion. The heart is normal in size and contour. There is an incidental note of an azygos fissure. The lungs are scattered with granuloma.",
+  "structured_output": {
+    "impression": "The lungs are mildly hyperinflated without evidence of focal airspace disease, pneumothorax, or pleural effusion. The heart is normal in size and contour. There is an incidental note of an azygos fissure. The lungs are scattered with granuloma.",
+    "key_findings": [
+      "Mildly hyperinflated lungs",
+      "Normal heart size and contour",
+      "Incidental azygos fissure",
+      "Scattered granuloma"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5236,
+    "entity_overlap_score": 0.9495,
+    "combined_score": 0.694,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are mildly hyperinflated without evidence of focal airspace disease, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7015
+      },
+      {
+        "sentence": "The heart is normal in size and contour",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5351
+      },
+      {
+        "sentence": "There is an incidental note of an azygos fissure",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6408
+      },
+      {
+        "sentence": "The lungs are scattered with granuloma",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5538
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are hyperexpanded. Scattered granuloma. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are mildly hyperinflated, without evidence of focal airspace disease, pneumothorax, or pleural effusion. Incidental note is XXXX of an azygos fissure. There are no acute bony findings.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "Lungs are clear bilaterally with no focal infiltrate, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX and soft tissues are unremarkable.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal . XXXX XXXX intact. Mild degenerative change of the lower thoracic spine, anterior osteophytes.",
+      "No focal lung consolidation. No pneumothorax or pleural effusion.Heart size and pulmonary vascularity are within normal limits.Minimal degenerative changes of the thoracic spine. The previously<BR>described XXXX deformity in the midthoracic spine is again seen. There is subcutaneous shunt catheter tubing along the anterior chest wall",
+      "Normal cardiac size. Normal pulmonary vasculature. No airspace disease. Negative for pneumothorax. Negative for acute osseous deformity. The thoracic spine has a normal appearance.",
+      "Heart size within normal limits. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. Mild spine curvature noted."
+    ],
+    "retrieved_image_ids": [
+      "1437_IM-0281-3001.dcm",
+      "2195_IM-0805-1001.dcm",
+      "1122_IM-0080-1001-0002.dcm",
+      "3254_IM-1543-1001.dcm",
+      "510_IM-2126-1001.dcm",
+      "3701_IM-1848-1001.dcm",
+      "2306_IM-0882-1001.dcm",
+      "2192_IM-0802-2002.dcm",
+      "937_IM-2433-1001.dcm",
+      "1583_IM-0378-1001.dcm"
+    ],
+    "findings": [
+      "Heart size within normal limits",
+      "Normal pulmonary vasculature",
+      "The lungs are mildly hyperinflated, without evidence of focal airspace disease, pneumothorax, or pleural effusion",
+      "The thoracic spine appears intact",
+      "Both lungs are clear and expanded",
+      "There is subcutaneous shunt catheter tubing along the anterior chest wall",
+      "Heart size and pulmonary vascularity are within normal limits",
+      "Minimal degenerative changes of the thoracic spine",
+      "No pneumothorax or pleural effusions",
+      "No pneumothorax, pleural effusion or airspace consolidation"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9678153395652771,
+      0.9666146039962769,
+      0.9664201736450195,
+      0.9661208391189575,
+      0.9656811952590942,
+      0.9640091061592102,
+      0.9628915190696716,
+      0.9623628258705139,
+      0.962132453918457,
+      0.9615164995193481
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Normal heart size. No focal air space consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or effusion. No acute osseous findings.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax, pleural effusion or suspicious focal air space opacity.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax, pleural effusion or suspicious focal air space opacity.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Heart is normal in size. No focal consolidation, pleural effusion or pneumothorax. No acute or destructive bone abnormality.",
+      "The lungs are clear. No focal air space consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissue is unremarkable.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "Cardiomediastinal silhouette and central pulmonary vasculature are within normal limits. There is no focal air space opacity. No pleural effusion or pneumothorax is seen. No acute bony abnormality is demonstrated.",
+      "Normal cardiomediastinal silhouette. No airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No acute bony abnormality.",
+      "Normal cardiomediastinal silhouette. No airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No acute bony abnormality.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues unremarkable.",
+      "Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion."
+    ],
+    "reranked_reports": [
+      "Normal heart size. No focal air space consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or pleural effusion. No acute osseous findings."
+    ],
+    "key_findings": [
+      "No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema",
+      "No acute bony abnormalities",
+      "No focal air space opacities, pleural effusion or pneumothorax",
+      "No focal air space consolidation, pneumothorax, pleural effusion, or pulmonary edema",
+      "No pneumothorax or pleural effusion",
+      "No acute osseous findings",
+      "The pulmonary vascularity is within normal limits in appearance",
+      "The heart is normal in size",
+      "No focal bony abnormality",
+      "No focal airspace consolidations"
+    ],
+    "reranker_scores": [
+      8.313202857971191,
+      7.921768665313721,
+      7.921768665313721,
+      7.406167984008789,
+      7.298618793487549
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace disease",
+      "anterior chest wall",
+      "focal air space",
+      "pulmonary edema",
+      "pneumothorax",
+      "heart size",
+      "appearance",
+      "acute bony abnormalities",
+      "hyperinflated",
+      "intact",
+      "thoracic spine no pneumothorax",
+      "no pneumothorax",
+      "focal bony abnormality",
+      "subcutaneous shunt",
+      "minimal"
+    ],
+    "matched_concepts": [
+      "anterior chest wall",
+      "Pneumothorax",
+      "air containing",
+      "airspace",
+      "appearance",
+      "minimal",
+      "hyperinflated",
+      "irregular bone",
+      "edema",
+      "chest mass",
+      "intact",
+      "peritoneovenous shunt"
+    ],
+    "related_terms": [
+      "musculature of thorax",
+      "distended",
+      "Minimum",
+      "fractured",
+      "hypoinflated",
+      "focal bulge",
+      "interstitial lung disease",
+      "overinflated",
+      "focal prostatitis",
+      "peritoneovenous shunt patency"
+    ],
+    "similarity_scores": {
+      "airspace": 0.6171143054962158,
+      "anterior chest wall": 1.0,
+      "air containing": 0.6034939885139465,
+      "edema": 0.7260352373123169,
+      "Pneumothorax": 0.9076151847839355,
+      "chest mass": 0.6114511489868164,
+      "appearance": 1.0,
+      "irregular bone": 0.6167804002761841,
+      "hyperinflated": 1.0,
+      "intact": 1.0000001192092896,
+      "peritoneovenous shunt": 0.7255939841270447,
+      "minimal": 1.0
+    }
+  },
+  "run_id": "5e74c08d",
+  "time_taken": 9.19,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.23,
+    "agent4": 8.73
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

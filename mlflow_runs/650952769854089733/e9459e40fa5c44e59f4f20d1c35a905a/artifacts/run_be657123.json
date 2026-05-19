@@ -1,0 +1,230 @@
+{
+  "summary": "No focal air space opacities, pleural effusion, or pneumothorax is noted. The cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. Both lungs are clear and expanded.",
+  "structured_output": {
+    "impression": "No focal air space opacities, pleural effusion, or pneumothorax is noted. The cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. Both lungs are clear and expanded.",
+    "key_findings": [
+      "No focal air space opacities",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Cardiac and mediastinal contours are unremarkable",
+      "Pulmonary vascularity is within normal limits"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7434,
+    "entity_overlap_score": 0.9239,
+    "combined_score": 0.8156,
+    "sentence_results": [
+      {
+        "sentence": "No focal air space opacities, pleural effusion, or pneumothorax is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8303
+      },
+      {
+        "sentence": "The cardiac and mediastinal contours are unremarkable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8074
+      },
+      {
+        "sentence": "Pulmonary vascularity is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8125
+      },
+      {
+        "sentence": "Both lungs are clear and expanded",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.5296
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "",
+      "Heart size and pulmonary vascularity within normal limits. No focal infiltrate, pneumothorax or pleural effusion identified.",
+      "",
+      "",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Normal heart size. Clear lungs. No pneumothorax. No pleural effusion.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "1911_IM-0593-1001.dcm",
+      "1824_IM-0535-1001.dcm",
+      "3133_IM-1474-1001.dcm",
+      "3452_IM-1675-1001.dcm",
+      "83_IM-2358-1001.dcm",
+      "1414_IM-0264-1001.dcm",
+      "1267_IM-0179-1001.dcm",
+      "319_IM-1505-1001.dcm",
+      "2108_IM-0738-1001.dcm",
+      "2466_IM-0997-1001.dcm"
+    ],
+    "findings": [
+      "No focal air space opacities, pleural effusion, or pneumothorax",
+      "Heart size and pulmonary vascularity within normal limits",
+      "No focal infiltrate, pneumothorax or pleural effusion identified",
+      "No suspicious pulmonary opacities",
+      "Heart size within normal limits",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "Heart and mediastinum normal",
+      "XXXX are grossly unremarkable",
+      "Both lungs are clear and expanded",
+      "The heart and lungs have XXXX XXXX in the interval"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.979249119758606,
+      0.9776527881622314,
+      0.9767131209373474,
+      0.9760250449180603,
+      0.9730978012084961,
+      0.972601056098938,
+      0.9712196588516235,
+      0.9711110591888428,
+      0.970320463180542,
+      0.9701434373855591
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Limited evaluation of the lateral view due to rotation and frontal view due to motion artifact. Stable mild cardiomegaly. Normal pulmonary vascularity. The lungs are clear. No focal consolidation, visible pneumothorax or large pleural effusions. XXXX XXXX opacities are related to overlying soft tissues. The posterior sulci are clear. Degenerative changes of the spine.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Pulmonary vascularity is unremarkable. Morgagni hernia, stable. Lungs are expanded and clear of air space disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels.",
+      "Cardiac silhouette is at the upper limits of normal. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.",
+      "The lungs and pleural spaces show no acute abnormality. Lower lung volumes on the AP projection. Heart size is upper limits of normal, pulmonary vascularity within normal limits. Implantable cardiac XXXX are visualized on the lateral projection in the region of the expected location of the mitral valve XXXX. XXXX sternotomy XXXX noted.",
+      "The heart is normal in size. The mediastinum is stable. There is again significant thoracolumbar rotatory scoliosis. The aorta is atherosclerotic. The lungs are hypoinflated but clear.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. Limited bone evaluation reveals no acute abnormality. There is incompletely evaluated lumbar levoscoliosis.",
+      "Mild dextroscoliosis of the lower thoracic spine. Cardiomediastinal silhouette is within normal in size and appearance. Pulmonary vascular is unremarkable. Lungs are expanded and clear airspace disease. Negative for pneumothorax or pleural effusion. Limited evaluation of the XXXX XXXX to be grossly intact",
+      "Limited exam as the left costophrenic XXXX is excluded from the PA view. The heart size is normal. The mediastinal contour is within normal limits. Mild lung hyperinflation. The lungs are free of any focal infiltrates. There is large calcified granuloma within the medial right lung base. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Mild multilevel degenerative changes seen within the thoracic spine. No visible acute fracture. There is no visible free intraperitoneal air under the diaphragm.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. There are diminished lung volumes. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. XXXX scoliosis is unchanged. Visualized upper abdomen is grossly unremarkable.",
+      "The aortic XXXX is mildly tortuous. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. Large body habitus.",
+      "The lateral view is nondiagnostic due to patient positioning. Normal heart size and mediastinal contours. No focal airspace consolidation. No pneumothorax or large pleural effusion. Visualized osseous structures are unremarkable in appearance.",
+      "This study is limited secondary to patient body habitus. The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. Cardiac silhouette is at top limits of normal. Aortic and mediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. Partially visualized ORIF XXXX involving the left proximal humerus. Deformity of the left distal clavicle compatible with remote XXXX. No displaced rib fractures on this chest examination.",
+      "Chest. Heart size normal. Lungs clear. XXXX unremarkable. Limited technique. Right elbow and forearm. No acute fracture, dislocation or joint effusion. Soft tissues unremarkable. Left ankle. Soft tissue XXXX around ankle. There are midfoot degenerative changes and plantar calcaneal enthesophyte. Ankle mortise intact. No acute fracture or dislocation.",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size upper limits of normal, pulmonary vascularity within normal limits. Straightening of the normal thoracic kyphosis. Levocurvature the lumbar spine, incompletely imaged.",
+      "Stable cardiomediastinal silhouette. Pulmonary vascularity is within normal limits. Lungs are expanded and clear airspace disease. Negative for pneumothorax or pleural effusion. Limited evaluation reveals the XXXX XXXX to be grossly intact.",
+      "Frontal and lateral views of the chest show normal size cardiac silhouette, allowing for an AP projection. Normal contour of the mediastinum and aorta. Grossly clear lungs. No obvious pneumothorax or hemothorax. No acute displaced clavicle or rib fractures.",
+      "Mild cardiomegaly. Pulmonary vasculature is within normal limits. Costophrenic XXXX are XXXX. There is increased kyphotic curvature of the thoracic spine. Within the heart XXXX, there is a small area of oval-shaped density measuring 2.2 x 1.6 cm without correction for magnification. There is a calcified lymph node in the right hilum. No pneumothorax."
+    ],
+    "reranked_reports": [
+      "Frontal and lateral views of the chest show normal size cardiac silhouette, allowing for an AP projection. Normal contour of the mediastinum and aorta. Grossly clear lungs. No obvious pneumothorax or hemothorax. No acute displaced clavicle or rib fractures.",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "Mild dextroscoliosis of the lower thoracic spine. Cardiomediastinal silhouette is within normal in size and appearance. Pulmonary vascular is unremarkable. Lungs are expanded and clear airspace disease. Negative for pneumothorax or pleural effusion. Limited evaluation of the XXXX XXXX to be grossly intact",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Pulmonary vascularity is unremarkable. Morgagni hernia, stable. Lungs are expanded and clear of air space disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels."
+    ],
+    "key_findings": [
+      "Lungs demonstrate no focal infiltrates",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance",
+      "XXXX XXXX and lateral chest examination was obtained",
+      "One AP view is expiratory and was repeated",
+      "Negative for pneumothorax or pleural effusion",
+      "Morgagni hernia, stable",
+      "No acute displaced clavicle or rib fractures",
+      "Limited evaluation of the XXXX XXXX to be grossly intact",
+      "Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels",
+      "There is no effusion or pneumothorax"
+    ],
+    "reranker_scores": [
+      5.041064262390137,
+      4.5276384353637695,
+      4.5276384353637695,
+      3.9666714668273926,
+      3.74368953704834
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "demineralization",
+      "lateral chest examination",
+      "no acute displaced",
+      "clavicle",
+      "focal air space",
+      "xxxx",
+      "pneumothorax",
+      "interval",
+      "heart size",
+      "appearance",
+      "xxxx xxxx",
+      "thoracic levels",
+      "focal infiltrates",
+      "intact",
+      "expiratory"
+    ],
+    "matched_concepts": [
+      "musculature of thorax",
+      "Pneumothorax",
+      "clavicle",
+      "displaced",
+      "focal",
+      "expiratory breathhold instruction",
+      "air containing",
+      "continuous",
+      "appearance",
+      "Demineralisierung",
+      "lateral part of chest",
+      "Xanthom",
+      "chest mass",
+      "intact"
+    ],
+    "related_terms": [
+      "twelfth thoracic vertebra",
+      "acute",
+      "distended",
+      "left clavicle",
+      "XR-RF",
+      "set of thoracic vertebrae",
+      "fractured",
+      "Xenetix",
+      "focal bulge",
+      "Periostreaktion"
+    ],
+    "similarity_scores": {
+      "Demineralisierung": 0.6942973136901855,
+      "lateral part of chest": 0.8088728189468384,
+      "displaced": 0.7612507343292236,
+      "clavicle": 0.9999999403953552,
+      "air containing": 0.6034939885139465,
+      "Xanthom": 0.47838646173477173,
+      "Pneumothorax": 1.0000001192092896,
+      "continuous": 0.4565761089324951,
+      "chest mass": 0.6114511489868164,
+      "appearance": 1.0,
+      "musculature of thorax": 0.6534031629562378,
+      "focal": 0.7220609188079834,
+      "intact": 1.0000001192092896,
+      "expiratory breathhold instruction": 0.7416291236877441
+    }
+  },
+  "run_id": "be657123",
+  "time_taken": 11.23,
+  "agent_times": {
+    "agents_1_2_parallel": 0.09,
+    "agent3": 0.26,
+    "agent4": 10.78
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

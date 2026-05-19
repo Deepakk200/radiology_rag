@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/nagir/Desktop/radiology_rag/mlflow_runs/650952769854089733/0512802ec583482d9cafee8f1eb6616d/artifacts
+end_time: 1771953163403
+entry_point_name: ''
+experiment_id: '650952769854089733'
+lifecycle_stage: active
+run_id: 0512802ec583482d9cafee8f1eb6616d
+run_name: capricious-mole-820
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771953161280
+status: 3
+tags: []
+user_id: nagir

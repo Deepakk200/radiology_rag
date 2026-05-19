@@ -1,0 +1,222 @@
+{
+  "summary": "The patient's chest X-ray shows a normal-sized heart and normal pulmonary vascularity. The lungs are clear and expanded, with no pneumothorax or pleural effusion. Mild degenerative changes are noted in the thoracic spine.",
+  "structured_output": {
+    "impression": "The patient's chest X-ray shows a normal-sized heart and normal pulmonary vascularity. The lungs are clear and expanded, with no pneumothorax or pleural effusion. Mild degenerative changes are noted in the thoracic spine.",
+    "key_findings": [
+      "Normal-sized heart",
+      "Normal pulmonary vascularity",
+      "Clear and expanded lungs",
+      "No pneumothorax or pleural effusion",
+      "Mild degenerative changes in the thoracic spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5918,
+    "entity_overlap_score": 0.9384,
+    "combined_score": 0.7304,
+    "sentence_results": [
+      {
+        "sentence": "The patient's chest X-ray shows a normal-sized heart and normal pulmonary vascularity",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6367
+      },
+      {
+        "sentence": "The lungs are clear and expanded, with no pneumothorax or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5008
+      },
+      {
+        "sentence": "Mild degenerative changes are noted in the thoracic spine",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4422
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The patient is rotated. The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No pneumothorax or pleural effusion. No focal airspace opacities. Mild degenerative changes of the thoracic spine.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "Heart size normal. Tortuous aorta. Sequela primary granulomatous disease. Lungs clear. Minimal spurring in the thoracic spine.",
+      "",
+      "There is persistent, marked enlargement of the pulmonary arteries. Normal heart size. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "The Cardiopulmonary silhouette is normal. The Heart size is normal. The lungs are clear with no pulmonary effusions or pneumothorax.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or pleural effusion. No acute osseous findings."
+    ],
+    "retrieved_image_ids": [
+      "3470_IM-1686-1001.dcm",
+      "3958_IM-2022-1001.dcm",
+      "3454_IM-1677-3001.dcm",
+      "2256_IM-0848-1001.dcm",
+      "2858_IM-1265-1001.dcm",
+      "966_IM-2456-1001.dcm",
+      "3124_IM-1468-1001.dcm",
+      "1632_IM-0413-2001.dcm",
+      "2751_IM-1201-1001.dcm",
+      "3119_IM-1466-1001.dcm"
+    ],
+    "findings": [
+      "Mild degenerative changes of the thoracic spine",
+      "Cardio mediastinal silhouette is unremarkable",
+      "Heart and mediastinum normal",
+      "The Heart size is normal",
+      "The heart is normal in size",
+      "The patient is rotated",
+      "The lungs are clear bilaterally",
+      "There is no effusion or pneumothorax",
+      "Sequela primary granulomatous disease",
+      "Visualized osseous structures of the thorax are without acute abnormality"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9459583163261414,
+      0.9412920475006104,
+      0.9385005235671997,
+      0.9367977380752563,
+      0.9358991980552673,
+      0.934581995010376,
+      0.933096170425415,
+      0.9326292276382446,
+      0.932579517364502,
+      0.9301567673683167
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion. XXXX foreign body in the posterior soft tissues appear stable.",
+      "Normal heart and mediastinum. Clear lungs. Trachea is midline. No pneumothorax. No pleural effusion. Radiopaque foreign body overlying left chest.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No radiodense foreign bodies noted. No acute osseous findings.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion. There is an obliquely oriented XXXX lucency through the posterior right 12th rib.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. No definite pneumothorax. No displaced fracture. Small rounded radiopaque density within the posterior superficial subcutaneous fat XXXX represents projectile fragment..",
+      "Lucency crosses the 10th left posterior rib. Visualized portions of the thoracic spine are unremarkable. Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion.",
+      "The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable calcified granuloma in the left lung.",
+      "The heart size and mediastinal silhouette are within normal limits. No pneumothorax or pleural effusions. The lungs are clear. No focal consolidations. The osseous structures are intact. Calcification in the right upper quadrant of the abdomen XXXX consistent with gallstone.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidations or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidation or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion."
+    ],
+    "reranked_reports": [
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No radiodense foreign bodies noted. No acute osseous findings.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified."
+    ],
+    "key_findings": [
+      "No radiodense foreign bodies noted",
+      "Cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+      "The cardiomediastinal silhouette is within normal limits",
+      "No pleural effusion is identified",
+      "No pneumothorax or pleural effusion",
+      "No acute osseous findings"
+    ],
+    "reranker_scores": [
+      8.49641227722168,
+      8.47618293762207,
+      8.47618293762207,
+      8.47618293762207,
+      8.206578254699707
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "degenerative",
+      "patient",
+      "thorax",
+      "mild",
+      "acute abnormality",
+      "cardiomediastinal silhouette",
+      "pulmonary vasculature",
+      "size",
+      "no radiodense",
+      "visualized osseous structures",
+      "sequela primary",
+      "thoracic spine",
+      "bilaterally",
+      "pleural effusion"
+    ],
+    "matched_concepts": [
+      "Patient",
+      "primary patency",
+      "degenerative brain disorder",
+      "Pleuritis",
+      "abnormal",
+      "maximum size",
+      "Osteolyse",
+      "bilateral",
+      "Thorax",
+      "posterior wall of cardia of stomach",
+      "anatomical line of lung",
+      "radiopaque",
+      "chest mass",
+      "thoracic vertebral column",
+      "mild"
+    ],
+    "related_terms": [
+      "acute",
+      "PatientIn",
+      "pulmonary nodule",
+      "medium",
+      "enlarged",
+      "Pleuraraum",
+      "assisted primary patency",
+      "contralateral",
+      "secondary patency",
+      "male thorax"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "degenerative brain disorder": 0.7844990491867065,
+      "Patient": 1.0,
+      "Thorax": 1.0,
+      "mild": 1.0,
+      "abnormal": 0.6981486082077026,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "anatomical line of lung": 0.5925896167755127,
+      "maximum size": 0.6791355013847351,
+      "radiopaque": 0.6791806221008301,
+      "Osteolyse": 0.5629610419273376,
+      "primary patency": 0.5367683172225952,
+      "thoracic vertebral column": 0.7975654006004333,
+      "bilateral": 0.9176393151283264,
+      "Pleuritis": 0.7759748697280884
+    }
+  },
+  "run_id": "2c69515a",
+  "time_taken": 8.97,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.49,
+    "agent4": 8.1
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "summary": "The presence of a XXXX density foreign body in the soft tissues overlying the left lateral chest wall is noted. Minimal atelectasis in the left base is identified. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Calcified lymph nodes are identified in the left infrahilar region. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.",
+  "structured_output": {
+    "impression": "The presence of a XXXX density foreign body in the soft tissues overlying the left lateral chest wall is noted. Minimal atelectasis in the left base is identified. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. Calcified lymph nodes are identified in the left infrahilar region. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.",
+    "key_findings": [
+      "XXXX density foreign body in the soft tissues overlying the left lateral chest wall",
+      "Minimal atelectasis in the left base",
+      "Cardiomediastinal silhouette and pulmonary vasculature within normal limits",
+      "Calcified lymph nodes in the left infrahilar region"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8877,
+    "entity_overlap_score": 0.945,
+    "combined_score": 0.9106,
+    "sentence_results": [
+      {
+        "sentence": "The presence of a XXXX density foreign body in the soft tissues overlying the left lateral chest wall is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9067
+      },
+      {
+        "sentence": "Minimal atelectasis in the left base is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7077
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.769
+      },
+      {
+        "sentence": "Calcified lymph nodes are identified in the left infrahilar region",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7181
+      },
+      {
+        "sentence": "Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6072
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues unremarkable.",
+      "There is stable mild cardiac enlargement. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax or pleural effusion.",
+      "Cardiac silhouette is at the upper limits of normal. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.",
+      "The heart is normal in size. The mediastinum is unremarkable. Small nodule seen in the left upper lung, possibly granuloma. The lungs are otherwise clear.",
+      "Heart size is within normal limits. Low lung volumes. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "AP and lateral views of the chest were obtained. The heart is normal size. Mediastinum is unremarkable. Lungs are hypoinflated but clear. No focal consolidation is seen.",
+      "Heart size upper limits of normal. Small amount of left basilar airspace disease. The right lung is clear. There are no cavitary lesions seen. No pneumothorax. No pleural effusions.",
+      "Stable cardiomegaly, XXXX at XXXX partially accentuated by low lung volumes. Stable XXXX sternotomy XXXX, several of which are interrupted, and mediastinal clips. No focal consolidation, pneumothorax or large pleural effusion. T-spine osteophytes."
+    ],
+    "retrieved_image_ids": [
+      "2997_IM-1381-2001.dcm",
+      "454_IM-2085-1001.dcm",
+      "1610_IM-0395-2001.dcm",
+      "1799_IM-0519-1001.dcm",
+      "3942_IM-2013-1001.dcm",
+      "2150_IM-0770-1001.dcm",
+      "2835_IM-1251-3001.dcm",
+      "3956_IM-2021-1001.dcm",
+      "194_IM-0609-2001.dcm",
+      "2383_IM-0941-1001.dcm"
+    ],
+    "findings": [
+      "There is no pleural effusion or pneumothorax",
+      "There is stable mild cardiac enlargement",
+      "Heart size within normal limits",
+      "Stable XXXX sternotomy XXXX, several of which are interrupted, and mediastinal clips",
+      "The lungs are otherwise clear",
+      "No focal airspace consolidations",
+      "The heart is normal size",
+      "Heart and mediastinum normal",
+      "Heart size upper limits of normal",
+      "Both lungs are clear and expanded"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9701228141784668,
+      0.9676769375801086,
+      0.9668497443199158,
+      0.9652087092399597,
+      0.9586108326911926,
+      0.9581519365310669,
+      0.9575404524803162,
+      0.9573001861572266,
+      0.9569985866546631,
+      0.9566750526428223
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lungs are clear. There is minimal atelectasis in the left base. No effusion or pneumothorax. Heart and mediastinal contours within normal limits. XXXX density foreign body present in the soft tissues overlying the left lateral chest wall. Visualized osseous structures intact.",
+      "Artifact in the region of the central upper abdomen. No focal areas of consolidation. No pleural effusions. No evidence of pneumothorax. Heart size within normal limits. Osseous structures intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "No focal lung consolidation. No pneumothorax or large pleural effusion. Heart size and pulmonary vascularity are within normal limits. Osseous structures are grossly intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. Calcified lymph XXXX are identified in the left infrahilar region. No pneumothorax. No pleural effusion. No acute, displaced rib fractures identified.",
+      "Calcified lymph XXXX in both XXXX. XXXX amount of focal atelectasis posterior to the left heart. The trachea is midline. Negative for pneumothorax, pleural effusion or large focal airspace consolidation. The heart size is normal.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Prominent left epicardial fat XXXX.",
+      "There is a subtle left medial base opacity. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal.",
+      "The cardiomediastinal silhouette is within normal limits. There is rounded calcified density within the left lower lobe most consistent with granuloma. Remaining lungs are clear without evidence of focal opacification. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Osseous structures appear intact.",
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. There are XXXX opacities in the left XXXX, XXXX subsegmental atelectasis or scar. Otherwise, the lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. Limited bone evaluation reveals no acute abnormality.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. Prominent pericardial fat XXXX is again noted. There is a stable granuloma overlying a lower thoracic vertebral body. The XXXX are unremarkable.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits.",
+      "There is no focal consolidation. There is no pneumothorax or large pleural effusion. The cardiomediastinal contours are grossly unremarkable. The heart size is within normal limits."
+    ],
+    "reranked_reports": [
+      "Lungs are clear. There is minimal atelectasis in the left base. No effusion or pneumothorax. Heart and mediastinal contours within normal limits. XXXX density foreign body present in the soft tissues overlying the left lateral chest wall. Visualized osseous structures intact.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. Calcified lymph XXXX are identified in the left infrahilar region. No pneumothorax. No pleural effusion. No acute, displaced rib fractures identified.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Prominent left epicardial fat XXXX.",
+      "The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. Prominent pericardial fat XXXX is again noted. There is a stable granuloma overlying a lower thoracic vertebral body. The XXXX are unremarkable.",
+      "No focal lung consolidation. No pneumothorax or large pleural effusion. Heart size and pulmonary vascularity are within normal limits. Osseous structures are grossly intact."
+    ],
+    "key_findings": [
+      "No acute, displaced rib fractures identified",
+      "There is minimal atelectasis in the left base",
+      "Osseous structures are grossly intact",
+      "The cardiomediastinal silhouette is within normal limits for appearance",
+      "No focal areas of pulmonary consolidation",
+      "Calcified lymph XXXX are identified in the left infrahilar region",
+      "Visualized osseous structures intact",
+      "No focal lung consolidation",
+      "Heart and mediastinal contours within normal limits",
+      "There is no evidence of pneumothorax or large pleural effusion"
+    ],
+    "reranker_scores": [
+      3.291567325592041,
+      2.6504077911376953,
+      2.241283416748047,
+      1.6352180242538452,
+      1.2654744386672974
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "identified",
+      "focal airspace",
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "interrupted",
+      "pleural effusion",
+      "cardiomediastinal silhouette",
+      "mediastinal clips",
+      "focal areas",
+      "no focal",
+      "intact",
+      "stable xxxx sternotomy",
+      "no acute",
+      "appearance"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "appearance",
+      "Pneumothorax",
+      "disrupted",
+      "focal",
+      "Sternum",
+      "posterior wall of cardia of stomach",
+      "intact",
+      "wall of heart",
+      "male",
+      "chest mass",
+      "Pleuritis",
+      "Mediastinum",
+      "acute"
+    ],
+    "related_terms": [
+      "present",
+      "focal enhancement",
+      "ventricular volume",
+      "acute abdomen",
+      "delayed",
+      "Pleuraraum",
+      "reversed appearance sign",
+      "impression",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "male": 0.48393750190734863,
+      "airspace": 0.7190420627593994,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "disrupted": 0.6421365141868591,
+      "Pleuritis": 0.7759748697280884,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Mediastinum": 0.6078101992607117,
+      "focal": 0.8567333817481995,
+      "intact": 1.0000001192092896,
+      "Sternum": 0.5754458904266357,
+      "acute": 0.885050356388092,
+      "appearance": 1.0
+    }
+  },
+  "run_id": "8769edf8",
+  "time_taken": 5.37,
+  "agent_times": {
+    "agents_1_2_parallel": 1.1,
+    "agent3": 0.61,
+    "agent4": 3.39
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

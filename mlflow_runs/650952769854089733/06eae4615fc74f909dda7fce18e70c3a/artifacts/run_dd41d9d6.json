@@ -1,0 +1,212 @@
+{
+  "summary": "The chest X-ray shows a normal cardiomediastinal silhouette, well-aerated lungs, and no evidence of pneumothorax, pleural effusion, or focal air space consolidation. Minimal scarring or atelectasis is noted at the left lung base.",
+  "structured_output": {
+    "impression": "The chest X-ray shows a normal cardiomediastinal silhouette, well-aerated lungs, and no evidence of pneumothorax, pleural effusion, or focal air space consolidation. Minimal scarring or atelectasis is noted at the left lung base.",
+    "key_findings": [
+      "Normal cardiomediastinal silhouette",
+      "Well-aerated lungs",
+      "No pneumothorax",
+      "No pleural effusion",
+      "No focal air space consolidation",
+      "Minimal scarring or atelectasis at left lung base"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7758,
+    "entity_overlap_score": 0.9495,
+    "combined_score": 0.8453,
+    "sentence_results": [
+      {
+        "sentence": "The chest X-ray shows a normal cardiomediastinal silhouette, well-aerated lungs, and no evidence of pneumothorax, pleural effusion, or focal air space consolidation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8564
+      },
+      {
+        "sentence": "Minimal scarring or atelectasis is noted at the left lung base",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9676
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "Heart size is within normal limits. Tortuous thoracic aorta. There is patchy right base airspace disease. No pneumothorax or pleural effusion. There mild degenerative changes throughout the thoracic spine.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Lungs are clear. There is no pneumothorax or pleural effusion. The heart and mediastinum are within normal limits. Bony structures are intact.",
+      "",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart is normal in size and contour. There is a vague area of airspace disease identified within the right midlung on the PA view. This is not well-demonstrated on the lateral view. There is no pneumothorax or effusion."
+    ],
+    "retrieved_image_ids": [
+      "1176_IM-0119-1001.dcm",
+      "595_IM-2187-1001.dcm",
+      "2701_IM-1169-1001.dcm",
+      "920_IM-2423-1001.dcm",
+      "2207_IM-0815-1001.dcm",
+      "3527_IM-1724-1001.dcm",
+      "3837_IM-1939-1001.dcm",
+      "3247_IM-1538-1001.dcm",
+      "3426_IM-1656-1001.dcm",
+      "292_IM-1322-1001.dcm"
+    ],
+    "findings": [
+      "There is no focal air space opacity to suggest a pneumonia",
+      "There mild degenerative changes throughout the thoracic spine",
+      "There are minimal degenerative changes of the spine",
+      "No pleural effusions or pneumothorax",
+      "Heart and mediastinum normal",
+      "Cardiomediastinal contour is normal without mediastinal widening",
+      "This is not well-demonstrated on the lateral view",
+      "No bony or soft tissue abnormalities",
+      "Heart size is within normal limits",
+      "Tortuous thoracic aorta"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.970969557762146,
+      0.9685897827148438,
+      0.9681231379508972,
+      0.9679182767868042,
+      0.9667510986328125,
+      0.9657049179077148,
+      0.9651775360107422,
+      0.9642376899719238,
+      0.9639734625816345,
+      0.9638696908950806
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "PA and lateral views the chest were obtained. The cardiac silhouette is normal in size and configuration. Calcified right hilar lymph XXXX. There is focal contour abnormality of the level of the inferior posterior mediastinum, may reflect focal aneurysm of the descending thoracic aorta. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation. Minimal scarring or atelectasis left lung base.",
+      "PA and lateral views were obtained. Lungs are clear. There is no pneumothorax or pleural effusion. The heart and mediastinum are within normal limits. Bony structures are intact. A 5 mm stable right apical nodule.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. Prominent bilateral pericardial fat pads. The lungs are well aerated. There is minimal patchy and XXXX air space opacity within the lingula favored as atelectasis.",
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. There is no pneumothorax, pleural effusion, or focal air space consolidation. Old right rib fractures.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. Atherosclerotic calcifications of the aortic XXXX are again seen. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. XXXX sternotomy XXXX are again seen. The cardiomediastinal contours are grossly unchanged. Right lung calcified granulomata are again seen. There is no consolidation, pleural effusion or pneumothorax.",
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. Mildly tortuous thoracic aorta. The lungs are well aerated. There is no pneumothorax, pleural effusion, or focal air space consolidation. Mild elevation right hemidiaphragm.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiac silhouette is not enlarged. There has been apparent interval increase in low density convexity at the left cardiophrenic XXXX. Calcified granuloma is again seen in the right upper lobe. There is no consolidation, pleural effusion or pneumothorax.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. Deformity of the right clavicle related to remote XXXX is again seen. Visualized upper abdomen grossly unremarkable.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. Heart size is upper limits normal or mildly enlarged. The thoracic aorta is mildly tortuous. Pulmonary XXXX are within normal limits. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or lobar air space consolidation. XXXX right middle lobe collapse appears less distinct than on prior study.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. The aorta is unfolded. There is left base streaky opacity due to XXXX scarring or discoid atelectasis. There is a midright lung small calcified granuloma. There are small nodular opacities projecting over the right base in the right costophrenic sulcus, posterior right 9th rib and the anterior T10 vertebral body. No XXXX focal airspace consolidation or pleural effusion.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. Old healed left 5th and 6th rib fractures are seen laterally.",
+      "The heart size is normal with stable appearance of the cardiomediastinal silhouette. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. There are stable calcified right peritracheal lymph XXXX. The osseous structures are intact.",
+      "The cardiomediastinal silhouette is normal in size and contour. Calcified left hilar lymph XXXX/granulomas. No focal consolidation, pneumothorax or large pleural effusion. Old fracture, right mid clavicle."
+    ],
+    "reranked_reports": [
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "PA and lateral views the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. The lungs are well aerated. No pneumothorax, pleural effusion, or focal air space consolidation. Minimal scarring or atelectasis left lung base.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. No XXXX focal airspace consolidation or pleural effusion."
+    ],
+    "key_findings": [
+      "No pneumothorax, pleural effusion, or focal air space consolidation",
+      "No XXXX focal airspace consolidation or pleural effusion",
+      "PA and lateral views the chest were obtained",
+      "Minimal scarring or atelectasis left lung base",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette",
+      "The cardiomediastinal silhouette is normal in size and configuration",
+      "The lungs are well aerated"
+    ],
+    "reranker_scores": [
+      6.7113189697265625,
+      6.7113189697265625,
+      6.630124568939209,
+      6.507093906402588,
+      6.507093906402588
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal air space",
+      "configuration",
+      "mediastinum normal no pneumothorax",
+      "soft tissue abnormalities",
+      "mild",
+      "spine heart size",
+      "cardiomediastinal silhouette",
+      "size",
+      "frontal",
+      "pneumothorax heart",
+      "degenerative changes",
+      "atelectasis left lung base",
+      "thoracic spine",
+      "unchanged cardiomediastinal silhouette",
+      "minimal scarring"
+    ],
+    "matched_concepts": [
+      "deployed",
+      "Frontalpol",
+      "surgical scar",
+      "degenerative brain disorder",
+      "maximum size",
+      "air containing",
+      "interstitial lung disease",
+      "extreme fibroglandular tissue",
+      "Pneumothorax",
+      "posterior wall of cardia of stomach",
+      "thoracic vertebral column",
+      "mild"
+    ],
+    "related_terms": [
+      "fibroglandular tissue",
+      "medium",
+      "focal bulge",
+      "tenth thoracic vertebra",
+      "irregular connective tissue",
+      "enlarged",
+      "Frontallappen",
+      "Remodeling",
+      "Lungenhilus",
+      "benign"
+    ],
+    "similarity_scores": {
+      "air containing": 0.6034939885139465,
+      "deployed": 0.47186821699142456,
+      "Pneumothorax": 0.8671529293060303,
+      "extreme fibroglandular tissue": 0.6271132230758667,
+      "mild": 1.0,
+      "thoracic vertebral column": 0.7975654006004333,
+      "posterior wall of cardia of stomach": 0.5364984273910522,
+      "maximum size": 0.6791355013847351,
+      "Frontalpol": 0.8635852336883545,
+      "degenerative brain disorder": 0.6440116167068481,
+      "interstitial lung disease": 0.5559290647506714,
+      "surgical scar": 0.7279952764511108
+    }
+  },
+  "run_id": "dd41d9d6",
+  "time_taken": 8.74,
+  "agent_times": {
+    "agents_1_2_parallel": 0.22,
+    "agent3": 0.5,
+    "agent4": 7.85
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

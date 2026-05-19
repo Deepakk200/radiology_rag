@@ -1,0 +1,232 @@
+{
+  "summary": "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality is identified. Coronary artery stents are visualized.",
+  "structured_output": {
+    "impression": "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality is identified. Coronary artery stents are visualized.",
+    "plain_english": "The heart and surrounding area look normal. The lungs are fully inflated and there are no signs of pneumonia or infection. There are no unusual bone changes. We can see the stents in your coronary arteries.",
+    "key_findings": [
+      "Normal cardiomediastinal silhouette",
+      "No focal airspace disease",
+      "No pleural effusion",
+      "No pneumothorax",
+      "No acute bone abnormality",
+      "Coronary artery stents visualized"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7979,
+    "entity_overlap_score": 0.9544,
+    "combined_score": 0.8605,
+    "sentence_results": [
+      {
+        "sentence": "The cardiomediastinal silhouette is within normal limits for size and contour",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8195
+      },
+      {
+        "sentence": "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5665
+      },
+      {
+        "sentence": "No acute bone abnormality is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8585
+      },
+      {
+        "sentence": "Coronary artery stents are visualized",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7226
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. [Pulmonary vascularity is within normal limits>]. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Calcified granuloma, right base. Normal XXXX.",
+      "Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are unchanged.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "No gross consolidation, atelectasis or infiltrate. No pleural fluid collection or pneumothorax. Cardiomediastinal silhouette is within normal limits. XXXX XXXX is intact."
+    ],
+    "retrieved_image_ids": [
+      "2166_IM-0782-1001.dcm",
+      "3783_IM-1898-1001.dcm",
+      "987_IM-2474-1001.dcm",
+      "100_IM-0002-1001.dcm",
+      "2542_IM-1053-1001.dcm",
+      "2360_IM-0925-1001.dcm",
+      "1025_IM-0020-1001.dcm",
+      "1951_IM-0619-1001.dcm",
+      "3857_IM-1952-1001.dcm",
+      "1462_IM-0299-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion is identified",
+      "The visualized osseous structures and upper abdomen are unremarkable",
+      "Cardiomediastinal silhouette is normal",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "The cardiomediastinal contours are within normal limits",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "No consolidation, pneumothorax or large pleural effusion",
+      "Calcified granuloma, right base",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "Pulmonary vasculature and XXXX are normal"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9778231382369995,
+      0.9773215651512146,
+      0.976313591003418,
+      0.9761204123497009,
+      0.9756984710693359,
+      0.9728343486785889,
+      0.9723833799362183,
+      0.9720859527587891,
+      0.9720534086227417,
+      0.9718465805053711
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Mild degenerative endplate changes of the spine.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "The heart size and cardiomediastinal silhouette are normal. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. There are numerous calcified granuloma in the right perihilar region. There are multilevel degenerative changes in the thoracic spine.",
+      "Normal heart size and hilar vascular markings. Evidence of prior granulomatous disease. The lungs are clear without focal area of consolidation, pleural effusion, or pneumothorax. There are no acute osseous abnormalities present. Mild degenerative changes of the thoracic spine. The soft tissues are within normal limits.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There are calcified granulomas at the right perihilar regions appear stable. There are significant degenerative osteophytes of the thoracic spine also appear stable.",
+      "Cardiac And Mediastinal Contours Are Unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable. There are some minimal degenerative changes of the thoracic spine. Evidence of chronic granulomatous disease.",
+      "Heart size and vascularity are normal. Mild tortuosity of the aorta. No focal airspace disease or effusion. Degenerative change of the spine. No pneumothorax.",
+      "The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No discrete nodules or adenopathy are noted. Degenerative changes are present in the spine.",
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "The cardiac and mediastinal contours are within normal limits. The lungs are well-inflated and clear. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma. There is no pneumothorax or effusion. Bony structures of the thorax are intact with minimal early degenerative change.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified granuloma are present. Degenerative changes are present in the spine.",
+      "Heart size and cardiomediastinal contours are normal. Aorta is mildly tortuous. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Mild degenerative changes in the spine.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable irregularity of the posterior left 6th rib which XXXX represents an old fracture..",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Calcified lymph XXXX and granuloma are noted. Mild degenerative changes are present in the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "There are several small calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No suspicious pulmonary mass or nodule is identified. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are diffuse degenerative changes of the spine.",
+      "Trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. There is dextroscoliosis of the lower thoracic spine.",
+      "Coronary artery stents visualized. The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Mild degenerative endplate changes of the spine.",
+      "Coronary artery stents visualized. The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute bone abnormality.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There are calcified granulomas at the right perihilar regions appear stable. There are significant degenerative osteophytes of the thoracic spine also appear stable.",
+      "The heart size and cardiomediastinal silhouette are normal. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. There are numerous calcified granuloma in the right perihilar region. There are multilevel degenerative changes in the thoracic spine."
+    ],
+    "key_findings": [
+      "There are multilevel degenerative changes in the thoracic spine",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "No acute bone abnormality",
+      "The cardiomediastinal silhouette is normal in size and contour, and stable",
+      "The cardiomediastinal silhouette is within normal limits for size and contour",
+      "There are numerous calcified granuloma in the right perihilar region",
+      "The heart size and cardiomediastinal silhouette are normal",
+      "There are calcified granulomas at the right perihilar regions appear stable",
+      "There are significant degenerative osteophytes of the thoracic spine also appear stable",
+      "Mild degenerative endplate changes of the spine"
+    ],
+    "reranker_scores": [
+      7.6027727127075195,
+      6.252901077270508,
+      5.982913970947266,
+      5.946156978607178,
+      4.326421737670898
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "pleural effusion",
+      "heart",
+      "contour",
+      "osseous structures",
+      "cardiomediastinal silhouettes",
+      "no consolidation",
+      "degenerative",
+      "spine",
+      "right perihilar regions",
+      "mild",
+      "thoracic spine calcified granuloma",
+      "thoracic spine",
+      "right base",
+      "changes"
+    ],
+    "matched_concepts": [
+      "thoracic vertebral column",
+      "double contour sign",
+      "Basis",
+      "change",
+      "posterior wall of cardia of stomach",
+      "mild",
+      "Pleuritis",
+      "osseous",
+      "wall of heart",
+      "Granulomatosis with polyangiitis",
+      "perihilar",
+      "degenerative brain disorder",
+      "Spinecho",
+      "consolidated"
+    ],
+    "related_terms": [
+      "contoured SPECT arc",
+      "cardiac blur sign",
+      "RoomClosed",
+      "unchanged",
+      "Segment des Cingulums",
+      "Retention",
+      "musculature of thorax",
+      "H vertebra",
+      "set of thoracic vertebrae",
+      "posterior surface of cardia of stomach"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.7844990491867065,
+      "Pleuritis": 0.7759748697280884,
+      "wall of heart": 0.6370670795440674,
+      "double contour sign": 0.7162997722625732,
+      "osseous": 0.6697268486022949,
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "consolidated": 0.5990355014801025,
+      "Spinecho": 0.7487227916717529,
+      "perihilar": 0.6228011846542358,
+      "mild": 1.0,
+      "Granulomatosis with polyangiitis": 0.5629256367683411,
+      "thoracic vertebral column": 0.7975654006004333,
+      "Basis": 0.532332718372345,
+      "change": 0.8480120897293091
+    }
+  },
+  "run_id": "f93f6478",
+  "time_taken": 14.32,
+  "agent_times": {
+    "agents_1_2_parallel": 0.35,
+    "agent3": 1.08,
+    "agent4": 12.64
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

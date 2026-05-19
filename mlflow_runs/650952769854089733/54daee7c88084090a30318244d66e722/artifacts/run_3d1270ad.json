@@ -1,0 +1,236 @@
+{
+  "summary": "The lungs are hyperexpanded with flattening of the diaphragms consistent with emphysematous change. The cardiomediastinal silhouette is normal in size and stable from prior exam. There is mild tortuosity of the thoracic aorta. No focal airspace disease, pleural effusion, or pneumothorax is identified. The lungs are clear without infiltrate.",
+  "structured_output": {
+    "impression": "The lungs are hyperexpanded with flattening of the diaphragms consistent with emphysematous change. The cardiomediastinal silhouette is normal in size and stable from prior exam. There is mild tortuosity of the thoracic aorta. No focal airspace disease, pleural effusion, or pneumothorax is identified. The lungs are clear without infiltrate.",
+    "key_findings": [
+      "Hyperexpanded lungs with flattening of the diaphragms",
+      "Normal cardiomediastinal silhouette",
+      "Mild tortuosity of the thoracic aorta"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8331,
+    "entity_overlap_score": 0.9584,
+    "combined_score": 0.8832,
+    "sentence_results": [
+      {
+        "sentence": "The lungs are hyperexpanded with flattening of the diaphragms consistent with emphysematous change",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7938
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is normal in size and stable from prior exam",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8042
+      },
+      {
+        "sentence": "There is mild tortuosity of the thoracic aorta",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8704
+      },
+      {
+        "sentence": "No focal airspace disease, pleural effusion, or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4597
+      },
+      {
+        "sentence": "The lungs are clear without infiltrate",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7473
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiomediastinal silhouette is within normal limits of size and appearance. Lungs are hyperlucent and hyperexpanded. Negative for focal airspace disease or consolidation. Negative for pneumothorax or pleural effusion. Limited evaluation reveals no acute abnormality.",
+      "Normal cardiomediastinal silhouettes. Mild hyperexpansion of the lungs. Stable appearance of scarring at lung bases. Prominent bilateral interstitial opacities are chronic in XXXX. No focal consolidation, pleural effusion, or pneumothorax. No acute osseous abnormality.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "Lungs are hyperinflated with flattening of the diaphragms and increased AP chest diameter, compatible with emphysema. There is no evidence of focal infiltrate, pneumothorax, pleural effusion, or identified mass lesion. There is normal cardiomediastinal contours.",
+      "The heart and mediastinum are unremarkable. The lungs are clear without infiltrate. There is no effusion or pneumothorax. There is surgical clips projected over the left lung apex, as well as, over the right upper quadrant of the abdomen.",
+      "Heart size and vascularity normal. External contour normal. Lungs clear. No pleural effusions or pneumothoraces.",
+      "Evaluation for pneumothorax is limited due to exclusion of the superior-most pulmonary apices. No visible pleural XXXX. No focal air space opacities or pleural effusion. Cardiomediastinal silhouette is within normal limits. No free subdiaphragmatic air. Mild degenerative changes of the thoracic spine. Included osseous structures are grossly intact.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.. Cardio mediastinal silhouette is unremarkable. Visualized osseous structures of the thorax are without acute abnormality.",
+      "",
+      "The lungs are clear. There is hyperexpansion of the lungs suggesting underlying emphysema. The heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal."
+    ],
+    "retrieved_image_ids": [
+      "2379_IM-0939-1001.dcm",
+      "3636_IM-1803-1001.dcm",
+      "1084_IM-0058-1001.dcm",
+      "551_IM-2154-1001.dcm",
+      "3810_IM-1920-1001.dcm",
+      "2873_IM-1279-2002.dcm",
+      "1570_IM-0372-1001.dcm",
+      "1646_IM-0423-1001.dcm",
+      "1361_IM-0235-1001.dcm",
+      "2364_IM-0927-1001.dcm"
+    ],
+    "findings": [
+      "Mediastinal contours are normal",
+      "There is hyperexpansion of the lungs suggesting underlying emphysema",
+      "The trachea is midline",
+      "Cardio mediastinal silhouette is unremarkable",
+      "The lungs are clear bilaterally",
+      "Heart size and vascularity normal",
+      "No focal air space opacities or pleural effusion",
+      "Pleural spaces are clear",
+      "No focal consolidation, pleural effusion, or pneumothorax",
+      "There is no evidence of focal infiltrate, pneumothorax, pleural effusion, or identified mass lesion"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9639774560928345,
+      0.9604980945587158,
+      0.9566736221313477,
+      0.9544244408607483,
+      0.953904390335083,
+      0.9520767331123352,
+      0.9508343935012817,
+      0.9507160186767578,
+      0.950698733329773,
+      0.9501428604125977
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are hyperexpanded, with flattened diaphragms. The cardiomediastinal silhouette is normal in size and stable from prior exam. There is mild tortuosity of the thoracic aorta. There is no pneumothorax or large pleural effusion. There are degenerative changes of the thoracic spine.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "The heart is normal size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The lungs are hyperexpanded, consistent with emphysema. There is no pleural effusion, pneumothorax, or focal airspace disease. The XXXX are unremarkable.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis. Mild dextroscoliosis of the spine. Prior anterior cervical fusion.",
+      "Overall hyperexpanded lungs with flattening of the diaphragms consistent with obstructive lung disease. Lungs are clear without focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "The cardiac and mediastinal contours are within normal limits. There are calcifications of the aortic XXXX. The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms. There is haziness in the right lung apex. There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view. This may represent a vessel on end. There is no consolidation, pneumothorax, or effusion. There are mild degenerative changes of the spine.",
+      "The lungs are hyperexpanded. Heart size normal. No mass or focal opacities seen. Stable degenerative changes of the thoracic spine.",
+      "Lungs are overall hyperexpanded with flattening of the diaphragms. No focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the thoracic spine.",
+      "The lungs hyperexpanded suggesting emphysema. The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Osteopenia and degenerative changes are present in the spine.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattened diaphragms. No acute pulmonary findings. Thoracic spondylosis.",
+      "Heart size slightly upper normal. Atherosclerotic calcifications within the aorta.. Lungs are hyperexpanded with flattening of the diaphragms consistent with emphysematous change. No focal airspace disease, pleural effusion, or pneumothorax. Degenerative changes of the spine are noted.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Right apical pleural retraction. Hyperexpansion, flattening of diaphragms, and increased AP diameter consistent with history of COPD. Degenerative disease of the thoracic spine is present.",
+      "The lungs are hyperexpanded. There are XXXX opacities in the lingula, XXXX subsegmental atelectasis or scarring. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification. There are degenerative changes of the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Cholecystectomy clips are present. Small T-spine osteophytes. There is biapical pleural thickening, unchanged from prior. Mildly hyperexpanded lungs.",
+      "The heart is normal in size. The mediastinum is unremarkable. Mild emphysematous changes are noted. The lungs are otherwise clear.",
+      "There is a calcified left upper lobe granuloma. No XXXX suspicious pulmonary mass or nodule is identified. There is no focal airspace consolidation. No pleural effusion or pneumothorax. The lungs remain hyperexpanded. Stable cardiomediastinal silhouette. Calcified mediastinal and hilar lymph XXXX are consistent with prior granulomatous disease. There are minimal degenerative changes of the spine.",
+      "Lungs are hyperexpanded but clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine.",
+      "There is hyperinflation of the lungs. A small area scarring is seen in the left cardiophrenic XXXX region. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are hyperexpanded. No focal airspace disease. No large pleural effusion or pneumothorax. Exaggerated kyphosis."
+    ],
+    "reranked_reports": [
+      "The lungs are hyperexpanded, with flattened diaphragms. The cardiomediastinal silhouette is normal in size and stable from prior exam. There is mild tortuosity of the thoracic aorta. There is no pneumothorax or large pleural effusion. There are degenerative changes of the thoracic spine.",
+      "The heart is normal size. The mediastinum is unremarkable. A tortuous, calcified thoracic aorta is present. The lungs are hyperexpanded, consistent with emphysema. There is no pleural effusion, pneumothorax, or focal airspace disease. The XXXX are unremarkable.",
+      "Heart size slightly upper normal. Atherosclerotic calcifications within the aorta.. Lungs are hyperexpanded with flattening of the diaphragms consistent with emphysematous change. No focal airspace disease, pleural effusion, or pneumothorax. Degenerative changes of the spine are noted.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Right apical pleural retraction. Hyperexpansion, flattening of diaphragms, and increased AP diameter consistent with history of COPD. Degenerative disease of the thoracic spine is present.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Cholecystectomy clips are present. Small T-spine osteophytes. There is biapical pleural thickening, unchanged from prior. Mildly hyperexpanded lungs."
+    ],
+    "key_findings": [
+      "Atherosclerotic calcifications within the aorta",
+      "Cholecystectomy clips are present",
+      "There is no pneumothorax or large pleural effusion",
+      "Heart size slightly upper normal",
+      "Small T-spine osteophytes",
+      "No focal airspace disease, pleural effusion, or pneumothorax",
+      "The lungs are hyperexpanded, consistent with emphysema",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "The cardiomediastinal silhouette is normal in size and stable from prior exam",
+      "Degenerative disease of the thoracic spine is present"
+    ],
+    "reranker_scores": [
+      5.606931209564209,
+      3.339681625366211,
+      2.174354314804077,
+      1.6301697492599487,
+      0.8726088404655457
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "identified",
+      "aorta",
+      "focal infiltrate",
+      "heart size",
+      "pneumothorax",
+      "cardio mediastinal",
+      "no focal consolidation",
+      "trachea",
+      "bilaterally heart size",
+      "pleural effusion",
+      "size",
+      "cardiomediastinal silhouette",
+      "degenerative disease",
+      "exam"
+    ],
+    "matched_concepts": [
+      "Aorta",
+      "Exam Opened",
+      "focal enhancement",
+      "Pneumothorax",
+      "focal",
+      "Vena trachealis",
+      "degenerative brain disorder",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "male",
+      "Mediastinaldrainage",
+      "chest mass",
+      "Pleuritis",
+      "mid-level",
+      "Shmoo-shaped heart"
+    ],
+    "related_terms": [
+      "present",
+      "focal enhancement",
+      "ventricular volume",
+      "Aorta descendens",
+      "portion of superior aortic pericardial recess",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "Komplikation Pneumothorax",
+      "terminal aorta",
+      "Vena cardiaca media"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "male": 0.48393750190734863,
+      "Aorta": 1.0,
+      "focal": 0.7516306042671204,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "Mediastinaldrainage": 0.5897409915924072,
+      "focal enhancement": 0.5852034091949463,
+      "Vena trachealis": 0.817867636680603,
+      "Shmoo-shaped heart": 0.5425463318824768,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "degenerative brain disorder": 0.8618134260177612,
+      "Exam Opened": 0.7396974563598633
+    }
+  },
+  "run_id": "3d1270ad",
+  "time_taken": 9.49,
+  "agent_times": {
+    "agents_1_2_parallel": 0.24,
+    "agent3": 0.52,
+    "agent4": 8.53
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

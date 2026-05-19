@@ -1,0 +1,219 @@
+{
+  "summary": "No consolidation, edema, lung lesion, lung opacity, pleural effusion, pneumonia, or pneumothorax is identified on the chest X-ray. The lungs are clear, and the cardiomediastinal silhouette is normal in size and contour. No focal airspace consolidations or pneumothorax are present.",
+  "structured_output": {
+    "impression": "No consolidation, edema, lung lesion, lung opacity, pleural effusion, pneumonia, or pneumothorax is identified on the chest X-ray. The lungs are clear, and the cardiomediastinal silhouette is normal in size and contour. No focal airspace consolidations or pneumothorax are present.",
+    "key_findings": [
+      "No consolidation",
+      "No edema",
+      "No lung lesion",
+      "No lung opacity",
+      "No pleural effusion",
+      "No pneumonia",
+      "No pneumothorax"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5455,
+    "entity_overlap_score": 0.9415,
+    "combined_score": 0.7039,
+    "sentence_results": [
+      {
+        "sentence": "No consolidation, edema, lung lesion, lung opacity, pleural effusion, pneumonia, or pneumothorax is identified on the chest X-ray",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6042
+      },
+      {
+        "sentence": "The lungs are clear, and the cardiomediastinal silhouette is normal in size and contour",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.7318
+      },
+      {
+        "sentence": "No focal airspace consolidations or pneumothorax are present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5327
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "Normal cardiac size and contour, unremarkable mediastinal silhouette. Normal pulmonary XXXX. Lungs clear, no airspace disease, pleural effusion, or pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. There is a stable calcified granuloma in the infrahilar right lung. There are mild degenerative changes along the thoracic spine. No acute bony abnormality is identified.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The lungs remain hyperexpanded. No masses or infiltrates in the lungs. No pleural or mediastinal air collections. Heart size normal.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "888_IM-2401-1001.dcm",
+      "1481_IM-0312-3001.dcm",
+      "3289_IM-1570-1001.dcm",
+      "2445_IM-0981-2002.dcm",
+      "1854_IM-0555-1001.dcm",
+      "1103_IM-0070-1001.dcm",
+      "70_IM-2264-3001.dcm",
+      "999_IM-2480-1001.dcm",
+      "3492_IM-1698-1001.dcm",
+      "3904_IM-1983-1001.dcm"
+    ],
+    "findings": [
+      "Normal cardiac size and contour, unremarkable mediastinal silhouette",
+      "No pleural effusion or pneumothorax is seen",
+      "No pleural effusions or pneumothoraces",
+      "Lungs are clear without focal airspace disease",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "There are mild degenerative changes along the thoracic spine",
+      "No pleural or mediastinal air collections",
+      "The lungs are clear, and without focal airspace opacity",
+      "Heart size is within normal limits",
+      "Normal pulmonary XXXX"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9805464744567871,
+      0.971645712852478,
+      0.9702399969100952,
+      0.9688907265663147,
+      0.9686734676361084,
+      0.968509316444397,
+      0.9683353900909424,
+      0.9671725630760193,
+      0.9665452241897583,
+      0.9662284851074219
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses."
+    ],
+    "reranked_reports": [
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses."
+    ],
+    "key_findings": [
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses"
+    ],
+    "reranker_scores": [
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinal silhouette",
+      "thoracic spine no pneumonia",
+      "normal",
+      "nodules",
+      "lungs",
+      "cardiomediastinal silhouettes",
+      "normal pulmonary xxxx",
+      "pneumothoraces",
+      "masses",
+      "pleural effusion",
+      "mediastinal air",
+      "contour",
+      "focal airspace",
+      "no pleural",
+      "edema"
+    ],
+    "matched_concepts": [
+      "nodular",
+      "posterior wall of cardia of stomach",
+      "Silhouettenzeichen",
+      "idiopathic pulmonary fibrosis",
+      "normal",
+      "Pneumothorax",
+      "Masse",
+      "Pleuritis",
+      "Pleurapunktion",
+      "edema",
+      "air containing",
+      "white lung",
+      "left spinalis thoracis",
+      "double contour sign",
+      "airspace"
+    ],
+    "related_terms": [
+      "musculus spinalis thoracis",
+      "posterior surface of cardia of stomach",
+      "pulmonary nodule",
+      "Mediastinum",
+      "rechter Musculus spinalis thoracis",
+      "typical",
+      "focal",
+      "Nodulus",
+      "abnormal",
+      "round mass"
+    ],
+    "similarity_scores": {
+      "Silhouettenzeichen": 0.6053991317749023,
+      "left spinalis thoracis": 0.6648407578468323,
+      "normal": 1.0,
+      "nodular": 0.7479239702224731,
+      "white lung": 0.7236806154251099,
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "idiopathic pulmonary fibrosis": 0.5958815217018127,
+      "Pneumothorax": 0.899139404296875,
+      "Masse": 0.6663259267807007,
+      "Pleuritis": 0.7759748697280884,
+      "air containing": 0.6543930768966675,
+      "double contour sign": 0.7162997722625732,
+      "airspace": 0.7190420627593994,
+      "Pleurapunktion": 0.7444453835487366,
+      "edema": 1.0
+    }
+  },
+  "run_id": "75e6b099",
+  "time_taken": 9.53,
+  "agent_times": {
+    "agents_1_2_parallel": 0.16,
+    "agent3": 0.28,
+    "agent4": 8.95
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

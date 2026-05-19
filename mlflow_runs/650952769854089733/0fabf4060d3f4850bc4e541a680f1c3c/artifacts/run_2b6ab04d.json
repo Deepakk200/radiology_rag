@@ -1,0 +1,130 @@
+{
+  "summary": "The chest radiograph shows no significant abnormalities.",
+  "structured_output": {
+    "impression": "The chest radiograph shows no significant abnormalities.",
+    "key_findings": [
+      "The lungs are clear.",
+      "The heart and pulmonary vessels are normal.",
+      "The pleural spaces are clear.",
+      "Mediastinal contours are normal.",
+      "No pneumothorax."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6235,
+    "entity_overlap_score": 0.8403,
+    "combined_score": 0.7102,
+    "sentence_results": [
+      {
+        "sentence": "The chest radiograph shows no significant abnormalities",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5827
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. The pleural spaces are clear.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The lungs appear clear. The heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Clear lungs. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Lungs appear clear. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal. No pneumothorax.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality."
+    ],
+    "reranked_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Lungs appear clear. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal. No pneumothorax.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal."
+    ],
+    "key_findings": [
+      "The mediastinal contours are normal",
+      "The heart and pulmonary XXXX are normal",
+      "Pleural spaces are clear",
+      "The pleural spaces are clear",
+      "The heart pulmonary XXXX are normal",
+      "There is no pneumothorax",
+      "Mediastinal contours are normal",
+      "Heart and pulmonary XXXX appear normal"
+    ],
+    "reranker_scores": [
+      9.462201118469238,
+      9.309539794921875,
+      9.277897834777832,
+      9.24403190612793,
+      9.226722717285156
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart pulmonary xxxx",
+      "pleural spaces",
+      "mediastinal contours",
+      "heart",
+      "pulmonary xxxx"
+    ],
+    "matched_concepts": [
+      "Segment des anterioren Mediastinums",
+      "anatomical line of pleural cavity",
+      "Lungenhilus",
+      "wall of heart",
+      "cardiac radiology"
+    ],
+    "related_terms": [
+      "egg-on-its-side heart",
+      "arbitrary subdivision of visceral pleura",
+      "interstitial lung disease",
+      "Aorta",
+      "Pleuradrainage",
+      "idiopathic pulmonary fibrosis",
+      "Segment der Arteria rectalis media",
+      "Mediastinaldrainage",
+      "Lung-RADS 1"
+    ],
+    "similarity_scores": {
+      "cardiac radiology": 0.5993063449859619,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "wall of heart": 0.6370670795440674,
+      "Lungenhilus": 0.6238045692443848
+    }
+  },
+  "run_id": "2b6ab04d",
+  "time_taken": 4.95,
+  "agent_times": {
+    "agents_1_2_parallel": 0.21,
+    "agent3": 0.09,
+    "agent4": 4.56
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "summary": "The chest radiograph shows a normal cardiomediastinal silhouette, clear lungs without evidence of acute infiltrate or effusion, and no pneumothorax or acute abnormalities.",
+  "structured_output": {
+    "impression": "The chest radiograph shows a normal cardiomediastinal silhouette, clear lungs without evidence of acute infiltrate or effusion, and no pneumothorax or acute abnormalities.",
+    "key_findings": [
+      "The trachea is midline.",
+      "The cardiomediastinal silhouette is normal.",
+      "The lungs are clear, without evidence of acute infiltrate or effusion.",
+      "There is no pneumothorax.",
+      "The visualized bony structures reveal no acute abnormalities."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5452,
+    "entity_overlap_score": 0.9417,
+    "combined_score": 0.7038,
+    "sentence_results": [
+      {
+        "sentence": "The chest radiograph shows a normal cardiomediastinal silhouette, clear lungs without evidence of acute infiltrate or effusion, and no pneumothorax or acute abnormalities",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5913
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal in size and contour. The lungs are clear without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal in contour and unchanged in comparison to prior exams. The lungs are clear with no evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal and unchanged compared to prior examination. Lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pleural effusion or pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidations or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. Cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidation or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "No pneumothorax, pleural effusion , or focal airspace disease. Heart size within normal limits. Cardiomediastinal silhouette is clear. Bony structures appear intact.",
+      "Heart size within normal limits. Cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. No focal consolidations. No pleural effusions. Bony structures are intact.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm."
+    ],
+    "reranked_reports": [
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. Visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal and unchanged compared to prior examination. Lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no evidence of tuberculous disease. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities."
+    ],
+    "key_findings": [
+      "The cardiomediastinal silhouette is normal",
+      "The visualized bony structures reveal no acute abnormalities",
+      "The cardiomediastinal silhouette is normal and unchanged compared to prior examination",
+      "Visualized bony structures reveal no acute abnormalities",
+      "Lungs are clear, without evidence of acute infiltrate or effusion",
+      "There is no pneumothorax",
+      "The lungs are clear, without evidence of acute infiltrate or effusion",
+      "There is no evidence of tuberculous disease",
+      "The trachea is midline",
+      "The lungs are clear, without evidence of focal infiltrate or effusion"
+    ],
+    "reranker_scores": [
+      9.406744003295898,
+      9.389941215515137,
+      9.34201431274414,
+      9.311305046081543,
+      9.307043075561523
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "trachea",
+      "focal infiltrate",
+      "visualized bony structures",
+      "cardiomediastinal silhouette",
+      "acute infiltrate",
+      "acute abnormalities",
+      "effusion",
+      "midline",
+      "unchanged",
+      "examination",
+      "lungs",
+      "evidence",
+      "tuberculous disease"
+    ],
+    "matched_concepts": [
+      "tuberculous arthritis",
+      "mid-level",
+      "acute",
+      "Exam Opened",
+      "focal",
+      "Vena trachealis",
+      "acute abdomen",
+      "unchanged",
+      "white lung",
+      "test",
+      "material extrusion",
+      "posterior wall of cardia of stomach",
+      "bony structure of thorax"
+    ],
+    "related_terms": [
+      "Lungenhilus",
+      "B line",
+      "focal enhancement",
+      "Tuber ischiadicum",
+      "Lunge",
+      "Tuberculum iliacum",
+      "excision",
+      "focal bulge",
+      "previous",
+      "ExamExported"
+    ],
+    "similarity_scores": {
+      "Vena trachealis": 0.817867636680603,
+      "focal": 0.7516306042671204,
+      "bony structure of thorax": 0.6450297832489014,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "acute": 0.6732320189476013,
+      "acute abdomen": 0.6703261137008667,
+      "material extrusion": 0.5952214002609253,
+      "mid-level": 0.6091389060020447,
+      "unchanged": 1.0000001192092896,
+      "Exam Opened": 0.6770080327987671,
+      "white lung": 0.7236806154251099,
+      "test": 0.5190060138702393,
+      "tuberculous arthritis": 0.7928933501243591
+    }
+  },
+  "run_id": "0493a5ad",
+  "time_taken": 8.19,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.23,
+    "agent4": 7.77
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

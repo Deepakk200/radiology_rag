@@ -1,0 +1,224 @@
+{
+  "summary": "No focal areas of consolidation, pleural effusions, or pneumothorax are identified. The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening. Both lungs are clear bilaterally. The mediastinum is unremarkable.",
+  "structured_output": {
+    "impression": "No focal areas of consolidation, pleural effusions, or pneumothorax are identified. The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening. Both lungs are clear bilaterally. The mediastinum is unremarkable.",
+    "key_findings": [
+      "No focal areas of consolidation",
+      "No pleural effusions",
+      "No pneumothorax",
+      "Heart size within normal limits",
+      "Cardiomediastinal contour normal without mediastinal widening",
+      "Lungs clear bilaterally"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8447,
+    "entity_overlap_score": 0.9392,
+    "combined_score": 0.8825,
+    "sentence_results": [
+      {
+        "sentence": "No focal areas of consolidation, pleural effusions, or pneumothorax are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.858
+      },
+      {
+        "sentence": "The heart size is within normal limits and the cardiomediastinal contour is normal without mediastinal widening",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8493
+      },
+      {
+        "sentence": "Both lungs are clear bilaterally",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7994
+      },
+      {
+        "sentence": "The mediastinum is unremarkable",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.826
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no acute findings. There is no effusion or pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "There has been interval performance of CABG with multiple XXXX sternotomy XXXX, surgical clips, and CABG markers. All of the XXXX sternotomy XXXX are broken, and a fragment at a sternotomy XXXX appears to XXXX within the left posterior pleural space. Stable cardiomegaly and central pulmonary vascular prominence. No focal consolidation, pneumothorax, or effusion. Relative elevation of the left hemidiaphragm noted. No acute bony abnormality.",
+      "The heart size is normal. The mediastinal contour is within normal limits. There are multiple calcified granulomas within the left lower lobe. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart is normal in size. The mediastinum is unremarkable. Small nodule seen in the left upper lung, possibly granuloma. The lungs are otherwise clear.",
+      "Normal cardiac contours. No pleural effusion or pneumothorax. No acute bony abnormalities. Clear lung XXXX bilaterally. No intervertebral disc narrowing or loss of vertebral body XXXX."
+    ],
+    "retrieved_image_ids": [
+      "1267_IM-0179-1001.dcm",
+      "920_IM-2423-1001.dcm",
+      "2466_IM-0997-1001.dcm",
+      "1335_IM-0215-1001.dcm",
+      "1400_IM-0256-1001.dcm",
+      "1278_IM-0185-1001.dcm",
+      "3502_IM-1707-1001.dcm",
+      "3424_IM-1656-1001.dcm",
+      "2150_IM-0770-1001.dcm",
+      "2852_IM-1261-3001.dcm"
+    ],
+    "findings": [
+      "No visible pneumothorax",
+      "The lungs are free of any focal infiltrates",
+      "No focal consolidation, pneumothorax, or effusion",
+      "Clear lung XXXX bilaterally",
+      "Heart size within normal limits",
+      "There has been interval performance of CABG with multiple XXXX sternotomy XXXX, surgical clips, and CABG markers",
+      "There are no nodules or masses",
+      "Cardiomediastinal silhouettes are within normal limits",
+      "The lungs are otherwise clear",
+      "No focal areas of consolidation"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9681445360183716,
+      0.9629824161529541,
+      0.9621449112892151,
+      0.9594824910163879,
+      0.9587566256523132,
+      0.9586704969406128,
+      0.957952618598938,
+      0.9575066566467285,
+      0.9568199515342712,
+      0.9548707008361816
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "key_findings": [
+      "Both lungs are clear and expanded",
+      "Heart and mediastinum normal",
+      "The heart and lungs have XXXX XXXX in the interval"
+    ],
+    "reranker_scores": [
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969,
+      9.071403503417969
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "cardiomediastinal silhouettes",
+      "interval performance",
+      "surgical clips",
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "nodules",
+      "no focal consolidation",
+      "masses",
+      "effusion",
+      "cabg",
+      "mediastinum normal",
+      "focal areas",
+      "focal infiltrates",
+      "markers"
+    ],
+    "matched_concepts": [
+      "Talg",
+      "best estimated timing",
+      "focal enhancement",
+      "Pneumothorax",
+      "focal",
+      "preoperative",
+      "marker",
+      "posterior wall of cardia of stomach",
+      "wall of heart",
+      "material extrusion",
+      "nodular",
+      "chest mass",
+      "Mediastinum",
+      "Masse"
+    ],
+    "related_terms": [
+      "focal enhancement",
+      "ventricular volume",
+      "irregular mass",
+      "Chordom",
+      "Kontusion",
+      "Setzen eines Clips",
+      "Komplikation Pneumothorax",
+      "cardiac blur sign",
+      "Spannungspneumothorax",
+      "Mediastinum testis"
+    ],
+    "similarity_scores": {
+      "posterior wall of cardia of stomach": 0.5539732575416565,
+      "best estimated timing": 0.4654947519302368,
+      "preoperative": 0.5164439678192139,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "nodular": 0.7479239702224731,
+      "focal enhancement": 0.5852034091949463,
+      "Masse": 0.6663259267807007,
+      "material extrusion": 0.5952214002609253,
+      "Talg": 0.5432194471359253,
+      "Mediastinum": 0.7641913890838623,
+      "focal": 0.7220609188079834,
+      "marker": 0.9134936928749084
+    }
+  },
+  "run_id": "906e237e",
+  "time_taken": 8.62,
+  "agent_times": {
+    "agents_1_2_parallel": 0.39,
+    "agent3": 1.56,
+    "agent4": 6.21
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

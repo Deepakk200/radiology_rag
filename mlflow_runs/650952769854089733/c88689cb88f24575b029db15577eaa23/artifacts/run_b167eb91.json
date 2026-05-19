@@ -1,0 +1,218 @@
+{
+  "summary": "No pneumothorax is identified. The lungs are clear. There is a left costophrenic opacity that may represent pleural or pericardial fat.",
+  "structured_output": {
+    "impression": "No pneumothorax is identified. The lungs are clear. There is a left costophrenic opacity that may represent pleural or pericardial fat.",
+    "key_findings": [
+      "No pneumothorax",
+      "Clear lungs",
+      "Left costophrenic opacity"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.9323,
+    "entity_overlap_score": 0.9134,
+    "combined_score": 0.9247,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4958
+      },
+      {
+        "sentence": "The lungs are clear",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5488
+      },
+      {
+        "sentence": "There is a left costophrenic opacity that may represent pleural or pericardial fat",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8676
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Lungs are clear. Heart size normal. No pneumothorax. Left costophrenic opacity may represent pleural or pericardial fat.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Scoliosis and degenerative changes are present in the spine.",
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is normal in size and configuration. Mildly tortuous thoracic aorta. The lungs are well aerated. There is no pneumothorax, pleural effusion, or focal air space consolidation. Mild elevation right hemidiaphragm.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "There is a healing fracture involving the left posterolateral 7th rib. There is XXXX deformity of the 8th vertebral body. These bony lesions may be secondary to the patient's known multiple myeloma. The lungs appear clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal."
+    ],
+    "retrieved_image_ids": [
+      "106_IM-0042-1001.dcm",
+      "1939_IM-0609-1001.dcm",
+      "3091_IM-1445-1001.dcm",
+      "2966_IM-1359-1001.dcm",
+      "3421_IM-1656-1001.dcm",
+      "2110_IM-0741-1001.dcm",
+      "572_IM-2170-1001.dcm",
+      "209_IM-0721-1001.dcm",
+      "1837_IM-0541-1001.dcm",
+      "1444_IM-0286-1001.dcm"
+    ],
+    "findings": [
+      "The XXXX sternotomy XXXX are intact",
+      "These bony lesions may be secondary to the patient's known multiple myeloma",
+      "The heart is normal in size and contour",
+      "The pulmonary XXXX and mediastinum are within normal limits",
+      "Heart size and mediastinal contour are normal",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "No pleural effusion or pneumothorax is seen",
+      "PA and lateral views of the chest were obtained",
+      "No pleural effusions or pneumothoraces",
+      "Mildly tortuous thoracic aorta"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9788199067115784,
+      0.9768155217170715,
+      0.9763814210891724,
+      0.9762675166130066,
+      0.9743167757987976,
+      0.9740452766418457,
+      0.9733096361160278,
+      0.9732190370559692,
+      0.9724868535995483,
+      0.9724247455596924
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Calcified lingular pulmonary granuloma. Normal pulmonary vascularity.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Prominent left epicardial fat XXXX.",
+      "Heart size is normal. The lungs are clear. There are no focal air space consolidations. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are unchanged. Normal pulmonary vascularity. Stable postsurgical changes of the lower cervical spine.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. There is a mild anterior wedge XXXX deformity of L1, age-indeterminate.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Heart size is normal. Stable right paratracheal prominence, consistent with known calcified lymph node, seen on prior CT chest dated XXXX. XXXX are unremarkable.",
+      "The lungs are clear without evidence of focal airspace disease. There are calcified granulomas in the left lower lobe. There is no evidence of pneumothorax or large pleural effusion. The cardiac and mediastinal contours are within normal limits. The XXXX are unremarkable.",
+      "Lungs are clear bilaterally, with no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. Calcified densities within the right paratracheal region and left perihilar region, may represent calcified granulomas. There is a round opacity measuring 2 cm in diameter within the posterior mediastinum. XXXX are unremarkable.",
+      "The previously seen right-sided PICC has been removed. The heart size is normal. Lungs are clear. There is no pneumothorax or large pleural effusion. Bony structures are within normal limits.",
+      "Heart size is normal. Cardiomediastinal contour is normal without mediastinal widening. Lungs are clear bilaterally. No pleural effusions or pneumothorax. No bony or soft tissue abnormalities.",
+      "This is an apical lordotic view the chest. Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "Lungs are clear without focal infiltrates. Calcified right upper lobe granuloma unchanged from prior. No pneumothorax or pleural effusion. Normal heart size. Normal pulmonary vascularity. Bony thorax intact.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces."
+    ],
+    "reranked_reports": [
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. There is a mild anterior wedge XXXX deformity of L1, age-indeterminate.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces."
+    ],
+    "key_findings": [
+      "No pleural effusions or pneumothoraces",
+      "There is a mild anterior wedge XXXX deformity of L1, age-indeterminate",
+      "Heart size and mediastinal contour are normal",
+      "Pulmonary vascularity is normal"
+    ],
+    "reranker_scores": [
+      8.513875007629395,
+      8.233616828918457,
+      8.233616828918457,
+      8.233616828918457,
+      8.233616828918457
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "bony lesions",
+      "intact",
+      "heart",
+      "pneumothoraces",
+      "mediastinum",
+      "lateral views",
+      "pulmonary xxxx",
+      "mediastinal contour",
+      "pleural effusion",
+      "xxxx sternotomy",
+      "patient's",
+      "contour",
+      "pulmonary vascularity",
+      "xxxx",
+      "age-indeterminate"
+    ],
+    "matched_concepts": [
+      "lateral view",
+      "intact",
+      "Sternum",
+      "irregular bone",
+      "Mediastinum",
+      "indeterminate",
+      "Pneumothorax",
+      "Mediastinaldrainage",
+      "Pleuritis",
+      "Patient",
+      "Xanthom",
+      "Lungenhilus",
+      "double contour sign",
+      "vascular",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "age appropriate",
+      "pulmonary nodule",
+      "sternal part of chest",
+      "left lateral view",
+      "XR-RF",
+      "Lung-RADS 1",
+      "Ligamentum sternoclaviculare anterior",
+      "fractured",
+      "true lateral view",
+      "bony structure of thorax"
+    ],
+    "similarity_scores": {
+      "irregular bone": 0.6368765830993652,
+      "intact": 1.0000001192092896,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 0.899139404296875,
+      "Mediastinum": 1.0,
+      "lateral view": 0.9709856510162354,
+      "Lungenhilus": 0.6238045692443848,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "Pleuritis": 0.7759748697280884,
+      "Sternum": 0.6908025145530701,
+      "Patient": 0.7527495622634888,
+      "double contour sign": 0.7162997722625732,
+      "vascular": 0.6716591119766235,
+      "Xanthom": 0.47614017128944397,
+      "indeterminate": 0.715512216091156
+    }
+  },
+  "run_id": "b167eb91",
+  "time_taken": 8.81,
+  "agent_times": {
+    "agents_1_2_parallel": 0.27,
+    "agent3": 0.41,
+    "agent4": 7.9
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

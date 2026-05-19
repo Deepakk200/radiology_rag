@@ -1,0 +1,227 @@
+{
+  "summary": "The patient has stable mild degenerative changes in the spine, pleural thickening along the inferior left lateral chest, and atelectasis of the left lung base. The heart size is normal, and the mediastinum is unremarkable. There is no acute bony abnormalities or focal airspace disease.",
+  "structured_output": {
+    "impression": "The patient has stable mild degenerative changes in the spine, pleural thickening along the inferior left lateral chest, and atelectasis of the left lung base. The heart size is normal, and the mediastinum is unremarkable. There is no acute bony abnormalities or focal airspace disease.",
+    "key_findings": [
+      "Low lung volumes",
+      "Pleural thickening along the inferior left lateral chest",
+      "Atelectasis of the left lung base",
+      "Normal heart size",
+      "Unremarkable mediastinum",
+      "Mild degenerative changes in the spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.4645,
+    "entity_overlap_score": 0.947,
+    "combined_score": 0.6575,
+    "sentence_results": [
+      {
+        "sentence": "The patient has stable mild degenerative changes in the spine, pleural thickening along the inferior left lateral chest, and atelectasis of the left lung base",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4537
+      },
+      {
+        "sentence": "The heart size is normal, and the mediastinum is unremarkable",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.4674
+      },
+      {
+        "sentence": "There is no acute bony abnormalities or focal airspace disease",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5161
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Overall low lung volumes. Lungs are grossly clear. Pleural thickening along the inferior left lateral chest. This appears relatively stable compared to the prior examination. No pleural effusions or pneumothoraces. cardiomegaly. Degenerative changes in the spine.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs.",
+      "There are midline sternotomy XXXX and mediastinal clips consistent with prior CABG. The heart is enlarged with unfolding of the aorta. There is prominence of the interstitial markings with fluid in the fissures consistent with interstitial edema. There is no focal airspace opacity, large pleural effusion, or pneumothorax. There multilevel degenerative spine changes.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "The heart is large, and the pulmonary XXXX are engorged. No infiltrates.",
+      "There has been interval increase in size of the cardiac silhouette from XXXX. The cardiac fluid is now mildly enlarged. Pulmonary vasculature is increased with mildly increased interstitial markings and fissural thickening, suggesting mild pulmonary edema. There is no focal airspace disease, pneumothorax, or large pleural effusion. Descending thoracic aorta is tortuous. There are no acute bony findings.",
+      "Heart is enlarged. There is prominence of the central pulmonary vasculature. Mild diffuse interstitial opacities bilaterally, predominantly in the bases, with no focal consolidation, pleural effusion, or pneumothoraces. XXXX and soft tissues are unremarkable.",
+      "The heart size is upper limits of normal. Mediastinal contour appears normal and pulmonary vascularity is within normal limits. Otherwise, no focal consolidation, large pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Stable enlarged cardiac silhouette. Persistent bilateral lower lobe airspace disease, not significantly XXXX compared to prior. No pleural effusion or pneumothorax. No acute bony abnormality.",
+      "XXXX XXXX and lateral chest examination was obtained. One AP view is expiratory and was repeated. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax."
+    ],
+    "retrieved_image_ids": [
+      "2722_IM-1184-1001.dcm",
+      "3241_IM-1534-1001.dcm",
+      "3801_IM-1912-1001.dcm",
+      "487_IM-2110-1001.dcm",
+      "1202_IM-0136-1001.dcm",
+      "2570_IM-1073-1001.dcm",
+      "227_IM-0859-4004.dcm",
+      "2161_IM-0779-1001.dcm",
+      "1193_IM-0129-1001.dcm",
+      "2256_IM-0848-1001.dcm"
+    ],
+    "findings": [
+      "This appears relatively stable compared to the prior examination",
+      "There multilevel degenerative spine changes",
+      "No acute bony abnormality",
+      "Bony thorax is unremarkable",
+      "There is no effusion or pneumothorax",
+      "Mediastinal contour appears normal and pulmonary vascularity is within normal limits",
+      "The heart is large, and the pulmonary XXXX are engorged",
+      "Stable enlarged cardiac silhouette",
+      "No pleural effusions or pneumothoraces",
+      "There is atelectasis of the left lung base"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9254816174507141,
+      0.9191475510597229,
+      0.9165973663330078,
+      0.9163880348205566,
+      0.9138057231903076,
+      0.9128149747848511,
+      0.9122618436813354,
+      0.9119341969490051,
+      0.909125566482544,
+      0.9087477326393127
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size is at the upper limits of normal. The pulmonary vascularity appears within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine. No non-calcified nodules are identified.",
+      "The cardiac silhouette is near upper limits of normal in size. Pulmonary vasculature is normal in caliber. There is mild tortuosity of the descending thoracic aorta. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings. There are mild degenerative endplate changes in the thoracic spine.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Chronic degenerative changes are present within the spine.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Mild degenerative changes are present within the spine.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size upper limits of normal, pulmonary vascularity within normal limits. Straightening of the normal thoracic kyphosis. Levocurvature the lumbar spine, incompletely imaged.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable mild XXXX deformity of the lower thoracic vertebral body.",
+      "The heart is normal in size and contour. There is mild calcification of the transverse XXXX. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion. Degenerative changes of the midthoracic spine are noted.",
+      "The heart is upper limits of normal in size. Mild tortuosity of the thoracic aorta. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "Heart size is mildly enlarged but stable.. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "Heart size and vascularity are normal. Mild tortuosity of the aorta. No focal airspace disease or effusion. Degenerative change of the spine. No pneumothorax.",
+      "the heart size is normal. There is tortuosity of aorta. Pulmonary vascularity is normal. No focal airspace disease or effusion. Degenerative changes in the thoracic spine.",
+      "Cardiac silhouette is at the upper limits of normal. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.",
+      "Heart size and cardiomediastinal contours are normal. Aorta is mildly tortuous. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Mild degenerative changes in the spine.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with normal sized heart. Degenerative changes in the spine.",
+      "The cardiomediastinal silhouette is within normal limits for size. Pulmonary vasculature is within normal limits. No focal consolidations, effusions, or pneumothoraces. Mild degeneration of the thoracic spine without acute bony abnormality.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart size is normal. There is some tortuosity of the aorta. Degenerative changes in the thoracic spine",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with ectasia of the aorta. Heart size is upper limits of normal. Degenerative changes in the spine.",
+      "The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion. Cardiomediastinal silhouette is unremarkable. Heart size upper limit of normal. Visualized osseous structures of the thorax are without acute abnormality."
+    ],
+    "reranked_reports": [
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable mild XXXX deformity of the lower thoracic vertebral body.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Mild degenerative changes are present within the spine.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Chronic degenerative changes are present within the spine.",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "Heart size is at the upper limits of normal. The pulmonary vascularity appears within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Degenerative changes are present in the spine. No non-calcified nodules are identified."
+    ],
+    "key_findings": [
+      "No focal air space opacities",
+      "There is stable mild XXXX deformity of the lower thoracic vertebral body",
+      "There is no pleural effusion, pneumothorax, or focal airspace disease",
+      "The mediastinum is unremarkable",
+      "No pleural effusions or pneumothorax",
+      "The pulmonary vascularity appears within normal limits",
+      "No pleural effusion or pneumothorax is seen",
+      "The pulmonary vascularity is within normal limits in appearance",
+      "Heart size is at the upper limits of normal",
+      "No acute bony abnormalities"
+    ],
+    "reranker_scores": [
+      6.998061180114746,
+      6.68651008605957,
+      6.52473258972168,
+      5.419652938842773,
+      5.4061760902404785
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinum",
+      "heart size",
+      "focal air space",
+      "stable",
+      "examination",
+      "mediastinal contour",
+      "multilevel",
+      "no acute bony abnormalities",
+      "pulmonary vascularity",
+      "pulmonary xxxx",
+      "bony thorax",
+      "degenerative spine",
+      "appearance",
+      "lower thoracic",
+      "focal airspace disease"
+    ],
+    "matched_concepts": [
+      "Lungenhilus",
+      "twelfth thoracic vertebra",
+      "degenerative brain disorder",
+      "irregular bone",
+      "air containing",
+      "appearance",
+      "airspace",
+      "stable",
+      "bony structure of thorax",
+      "vascular",
+      "Mediastinaldrainage",
+      "mid-level",
+      "Mediastinum",
+      "chest mass",
+      "Exam Opened"
+    ],
+    "related_terms": [
+      "ExamExported",
+      "pulmonary nodule",
+      "subarticular",
+      "degenerative Spondylolisthese",
+      "focal bulge",
+      "anatomical anomaly",
+      "Gorham vanishing bone disease",
+      "reversed appearance sign",
+      "combined modalities",
+      "degenerative Polyarthrose"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 1.0,
+      "chest mass": 0.6114511489868164,
+      "air containing": 0.6034939885139465,
+      "stable": 1.0,
+      "Exam Opened": 0.6770080327987671,
+      "Mediastinaldrainage": 0.6530722975730896,
+      "mid-level": 0.5853604674339294,
+      "irregular bone": 0.5945213437080383,
+      "vascular": 0.6716591119766235,
+      "Lungenhilus": 0.6238045692443848,
+      "bony structure of thorax": 0.8836028575897217,
+      "degenerative brain disorder": 0.7161052823066711,
+      "appearance": 1.0,
+      "twelfth thoracic vertebra": 0.705935001373291,
+      "airspace": 0.6171143054962158
+    }
+  },
+  "run_id": "9413722b",
+  "time_taken": 11.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.15,
+    "agent3": 0.42,
+    "agent4": 10.7
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

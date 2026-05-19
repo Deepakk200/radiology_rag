@@ -1,0 +1,224 @@
+{
+  "summary": "The patient has a large hiatal hernia and stable mild cardiomegaly. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is minimal atelectasis or scarring in the left lung base.",
+  "structured_output": {
+    "impression": "The patient has a large hiatal hernia and stable mild cardiomegaly. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There is minimal atelectasis or scarring in the left lung base.",
+    "key_findings": [
+      "Large hiatal hernia",
+      "Stable mild cardiomegaly",
+      "Minimal atelectasis or scarring in the left lung base",
+      "Normal cardiomediastinal silhouette and pulmonary vasculature",
+      "No focal airspace disease, pneumothorax, or pleural effusion"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6925,
+    "entity_overlap_score": 0.9405,
+    "combined_score": 0.7917,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a large hiatal hernia and stable mild cardiomegaly",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8004
+      },
+      {
+        "sentence": "The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8624
+      },
+      {
+        "sentence": "There is minimal atelectasis or scarring in the left lung base",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9328
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is within normal limits. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. No acute osseus abnormality. Large hiatal hernia.",
+      "Stable mild cardiomegaly. Mediastinal contours are unchanged. Lungs are clear without focal consolidation. No visible pleural effusion or pneumothorax.",
+      "The heart is mildly enlarged. The aorta is atherosclerotic and ectatic. Chronic parenchymal changes are noted with mild scarring and/or subsegmental atelectasis in the right lung base. No focal consolidation or significant pleural effusion identified. Costophrenic XXXX are blunted.",
+      "Cardiomediastinal silhouettes are within normal limits. Low lung volumes. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "The cardiac silhouette is at the upper limits of normal for size. There are low lung volumes with bronchovascular crowding. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. Minimal degenerative endplate changes of the thoracic spine.",
+      "The cardiac silhouette is near upper limits of normal in size. Pulmonary vasculature is normal in caliber. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are otherwise grossly clear. There is a small calcified granuloma in the left upper lobe. There is no pneumothorax or pleural effusion. No acute, displaced rib fractures are demonstrated.",
+      "Borderline enlarged heart. Torturous/ectatic thoracic aorta. No focal pulmonary opacity, pleural effusion or pneumothorax. There are degenerative changes of the spine. There is fracture of distal right clavicle, better seen on the right shoulder radiographs dated XXXX. Small round lucency in the distal left clavicle, appears benign. Degenerative changes of both XXXX joints.",
+      "There are no acute osseous abnormalities. Soft tissue structures are within normal limits. Normal heart size and hilar vascular markings. The lungs are clear without focal area of consolidation, pleural effusion, pneumothorax.",
+      "Apparent cardiomegaly XXXX at XXXX partially accentuated by low lung volumes. Relative elevation right hemidiaphragm. Streaky left retrocardiac densities. No pneumothorax or large pleural effusion. Surgical clips near the gastroesophageal junction. Negative for acute bone abnormality.",
+      "Tortuosity of the aorta. No pneumothorax, pleural effusion or airspace consolidation. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal . XXXX XXXX intact. Unchanged eventration of the left hemidiaphragm versus small hernia (Bochdalek)."
+    ],
+    "retrieved_image_ids": [
+      "1543_IM-0353-1001.dcm",
+      "1801_IM-0520-1001.dcm",
+      "666_IM-2241-1001.dcm",
+      "1499_IM-0323-1001.dcm",
+      "687_IM-2255-1001.dcm",
+      "3620_IM-1791-1001-0001.dcm",
+      "1292_IM-0191-1001.dcm",
+      "3664_IM-1822-1001.dcm",
+      "2696_IM-1166-1001.dcm",
+      "2102_IM-0733-1001.dcm"
+    ],
+    "findings": [
+      "No focal areas of pulmonary consolidation",
+      "Stable mild cardiomegaly",
+      "Bony thorax is unremarkable",
+      "The lungs are otherwise grossly clear",
+      "No acute osseus abnormality",
+      "Normal heart size and hilar vascular markings",
+      "Apparent cardiomegaly XXXX at XXXX partially accentuated by low lung volumes",
+      "The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax",
+      "The cardiac silhouette is at the upper limits of normal for size",
+      "The cardiomediastinal silhouette is within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9628357291221619,
+      0.9601579904556274,
+      0.9598041772842407,
+      0.9581752419471741,
+      0.9570522308349609,
+      0.9562627077102661,
+      0.9558535218238831,
+      0.9551177620887756,
+      0.9549916982650757,
+      0.9546072483062744
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There are are streaky retrocardiac left lower lobe opacities, in the correct clinical setting this could represent a pneumonia. There is no pneumothorax or pleural effusion. The cardiac silhouette is within normal limits.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is minimal XXXX opacity in the lung bases. The lungs are otherwise grossly clear. There are no acute bony findings.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left perihilar scarring is noted in the upper lobe. Streaky opacities in the retrocardiac region XXXX reflect mild subsegmental atelectasis. There is no focal infiltrate or pleural effusion.",
+      "Lungs are clear. There is minimal atelectasis in the left base. No effusion or pneumothorax. Heart and mediastinal contours within normal limits. XXXX density foreign body present in the soft tissues overlying the left lateral chest wall. Visualized osseous structures intact.",
+      "Heart size within normal limits. There is focal left lateral base airspace disease. There is a 6 mm nodular opacity in the right midlung. No pneumothorax. No pleural effusion. No displaced rib fractures. There is an apparent deformity of the right humeral surgical neck. This is not seen on the comparison. Correlate clinically with history of fracture.",
+      "Heart size and mediastinal contours are within normal limits given AP projection. The right lung appears clear. There is minimal patchy atelectasis or early infiltrate in left lung base. No visible pleural effusion or pneumothorax. There is a partially visualized IVC XXXX on the lateral view. There are partially visualized surgical changes the cervical spine compatible with prior fusion procedure.",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring. The lungs are otherwise clear. The heart and mediastinum are normal for age. There is some arthritic changes of the skeletal structures and there has been previous rotator XXXX repair on the right.",
+      "Minimal subsegmental atelectasis posteriorly. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "Heart size is normal. Mild XXXX XXXX atelectasis. Lungs are otherwise clear. No pleural effusions or pneumothoraces. The hilar and mediastinal contours are normal. Normal pulmonary vascularity.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The cardiac silhouette mediastinal contours are within normal limits. There is no definite focal infiltrate. There is no large pleural effusion. There is no pneumothorax.",
+      "The cardiac silhouette mediastinal contours are within normal limits. There is no definite focal infiltrate. There is no large pleural effusion. There is no pneumothorax.",
+      "The cardiac silhouette mediastinal contours are within normal limits. There is no definite focal infiltrate. There is no large pleural effusion. There is no pneumothorax.",
+      "Heart size upper limits of normal. Small amount of left basilar airspace disease. The right lung is clear. There are no cavitary lesions seen. No pneumothorax. No pleural effusions.",
+      "The heart and mediastinum are unremarkable. The lung volumes are low. There is a calcified granuloma in the right hilum. Minimal XXXX atelectasis or scarring in the left lower lobe. There is no effusion or pneumothorax.",
+      "There is a subtle left medial base opacity. Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No pneumothorax or large pleural effusion. Osseous structures and soft tissues are normal.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Prominent left epicardial fat XXXX.",
+      "The heart is normal in size and contour. There is a focal area of scarring or XXXX atelectasis identified in the lingula. The lungs are otherwise clear without focal infiltrate. There is no pneumothorax or effusion.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs."
+    ],
+    "reranked_reports": [
+      "Heart size within normal limits. Mediastinal contours unremarkable. Pulmonary vascularity is normal. Right lung is clear. XXXX opacities left lung base may represent atelectasis versus scarring. No focal consolidation. No pleural effusion, no pneumothorax. Bony structures unremarkable.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "The lungs focal airspace consolidation. There is atelectasis of the left lung base. The cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion. Cervical vertebral XXXX is partially visible at the top of the radiographs.",
+      "Heart size and mediastinal contours are within normal limits given AP projection. The right lung appears clear. There is minimal patchy atelectasis or early infiltrate in left lung base. No visible pleural effusion or pneumothorax. There is a partially visualized IVC XXXX on the lateral view. There are partially visualized surgical changes the cervical spine compatible with prior fusion procedure.",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring. The lungs are otherwise clear. The heart and mediastinum are normal for age. There is some arthritic changes of the skeletal structures and there has been previous rotator XXXX repair on the right."
+    ],
+    "key_findings": [
+      "No pleural effusion, no pneumothorax",
+      "Pulmonary vascularity is normal",
+      "There is a partially visualized IVC XXXX on the lateral view",
+      "Heart size within normal limits",
+      "There is minimal patchy atelectasis or early infiltrate in left lung base",
+      "There is atelectasis of the left lung base",
+      "There is some minimal patchy opacity in left base which may represent atelectasis or scarring",
+      "There is no pneumothorax or large pleural effusion",
+      "There are no acute bony findings",
+      "There is minimal XXXX atelectasis or scar in the left lung base"
+    ],
+    "reranker_scores": [
+      6.421379089355469,
+      6.419127464294434,
+      6.416050910949707,
+      6.011826515197754,
+      5.443624496459961
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "stable",
+      "focal areas",
+      "xxxx partially",
+      "minimal",
+      "normal heart size",
+      "pulmonary vascularity",
+      "bony thorax",
+      "cardiomediastinal silhouette",
+      "size",
+      "pulmonary consolidation",
+      "focal airspace disease",
+      "left base",
+      "cardiac silhouette",
+      "hilar vascular markings"
+    ],
+    "matched_concepts": [
+      "left side",
+      "maximum size",
+      "airspace",
+      "cardiac blur sign",
+      "stable",
+      "bony structure of thorax",
+      "vascular",
+      "focal",
+      "posterior wall of cardia of stomach",
+      "minimal",
+      "partial",
+      "lung clearance",
+      "chest mass",
+      "ventricular volume"
+    ],
+    "related_terms": [
+      "pulmonary nodule",
+      "vascular plethora sign",
+      "focal enhancement",
+      "medium",
+      "enlarged",
+      "focal bulge",
+      "Posteriores basales Segment des Unterlappens der rechten Lunge",
+      "Shmoo-shaped heart",
+      "chest mass",
+      "basal zone of heart"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "stable": 1.0,
+      "focal": 0.7657748460769653,
+      "partial": 0.6302533745765686,
+      "minimal": 1.0,
+      "ventricular volume": 0.5436204671859741,
+      "vascular": 0.600314199924469,
+      "bony structure of thorax": 0.8836028575897217,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "maximum size": 0.6791355013847351,
+      "lung clearance": 0.5625848770141602,
+      "airspace": 0.6171143054962158,
+      "left side": 0.6580227613449097,
+      "cardiac blur sign": 0.6262970566749573
+    }
+  },
+  "run_id": "eab39ae9",
+  "time_taken": 9.75,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.43,
+    "agent4": 8.93
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

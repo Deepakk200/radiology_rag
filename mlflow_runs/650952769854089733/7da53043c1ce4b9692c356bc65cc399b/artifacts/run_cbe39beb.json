@@ -1,0 +1,231 @@
+{
+  "summary": "The patient has extensive soft tissue pannus and multiple air-filled dilated loops of small bowel with a dilated loop measuring 5.9 cm in diameter. The left hemidiaphragm is mildly elevated. There is also a left basilar opacity. The heart size is normal.",
+  "structured_output": {
+    "impression": "The patient has extensive soft tissue pannus and multiple air-filled dilated loops of small bowel with a dilated loop measuring 5.9 cm in diameter. The left hemidiaphragm is mildly elevated. There is also a left basilar opacity. The heart size is normal.",
+    "key_findings": [
+      "Extensive soft tissue pannus",
+      "Multiple air-filled dilated loops of small bowel",
+      "Left basilar opacity",
+      "Mild elevation of the left hemidiaphragm"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.9672,
+    "entity_overlap_score": 0.9304,
+    "combined_score": 0.9525,
+    "sentence_results": [
+      {
+        "sentence": "The patient has extensive soft tissue pannus and multiple air-filled dilated loops of small bowel with a dilated loop measuring 5",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9884
+      },
+      {
+        "sentence": "9 cm in diameter",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9817
+      },
+      {
+        "sentence": "The left hemidiaphragm is mildly elevated",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9805
+      },
+      {
+        "sentence": "There is also a left basilar opacity",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9863
+      },
+      {
+        "sentence": "The heart size is normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9895
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "KUB. Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3.7 cm in diameter. There is also an extremely dilated XXXX in the same region which measures 5.9 cm in diameter. There is extensive soft tissue pannus. Prior abdominal surgery. Chest. There is XXXX left basilar opacity. No visualized pneumothorax. The heart size is normal. There is mild elevation of the left hemidiaphragm. There are no large pleural effusions. There is thickening of the fissure.",
+      "",
+      "Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Trachea is midline.",
+      "The cardiac silhouette is near upper limits of normal in size. Pulmonary vasculature is normal in caliber. There is minimal XXXX atelectasis or scar in the left lung base. The lungs are otherwise grossly clear. There is a small calcified granuloma in the left upper lobe. There is no pneumothorax or pleural effusion. No acute, displaced rib fractures are demonstrated.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Normal heart size and mediastinal contours. Calcified aortic XXXX. Calcified granuloma in the anterior segment of the right lower lobe. No pleural effusion or pneumothorax. Degenerative disc disease the thoracic spine. Coronary artery stent.",
+      "There is obscuration of the left hemidiaphragm, suggesting left retrocardiac airspace disease. This is not identified in the lateral view, which is limited by rotation. No evidence for effusion.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. There are mild degenerative changes along the thoracic spine. No acute bony abnormality is identified.",
+      "Normal cardiac contours. No pleural effusion or pneumothorax. No acute bony abnormalities. Clear lung XXXX bilaterally. No intervertebral disc narrowing or loss of vertebral body XXXX."
+    ],
+    "retrieved_image_ids": [
+      "2660_IM-1142-1001.dcm",
+      "688_IM-2256-1001.dcm",
+      "3799_IM-1911-4001.dcm",
+      "3461_IM-1682-1001.dcm",
+      "3620_IM-1791-1001-0001.dcm",
+      "3389_IM-1634-1001.dcm",
+      "3689_IM-1840-1001.dcm",
+      "697_IM-2262-2002.dcm",
+      "2718_IM-1182-1001.dcm",
+      "2852_IM-1261-3001.dcm"
+    ],
+    "findings": [
+      "The cardiomediastinal contours are within normal limits",
+      "No evidence for effusion",
+      "Clear lung XXXX bilaterally",
+      "There is mild elevation of the left hemidiaphragm",
+      "No intervertebral disc narrowing or loss of vertebral body XXXX",
+      "Both lungs are clear and expanded",
+      "There are mild degenerative changes along the thoracic spine",
+      "There is thickening of the fissure",
+      "Prior abdominal surgery",
+      "There is XXXX left basilar opacity"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9724124670028687,
+      0.9718031883239746,
+      0.9709516763687134,
+      0.9698529839515686,
+      0.9697771668434143,
+      0.9690340757369995,
+      0.9682070016860962,
+      0.9677459001541138,
+      0.967058539390564,
+      0.966866135597229
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "Lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal . The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal. The skeletal structures and soft tissues have a normal appearance.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal as are the skeletal structures and soft tissues.",
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion.",
+      "Normal heart size and mediastinal contours. The lungs are clear. There is no pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal."
+    ],
+    "reranked_reports": [
+      "Lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures and soft tissues are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal."
+    ],
+    "key_findings": [
+      "The skeletal structures are normal",
+      "There is no pleural effusion or pneumothorax",
+      "The heart and mediastinum are normal",
+      "The skeletal structures and soft tissues are normal"
+    ],
+    "reranker_scores": [
+      9.272852897644043,
+      9.155082702636719,
+      9.155082702636719,
+      9.155082702636719,
+      9.155082702636719
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "xxxx",
+      "pneumothorax",
+      "soft tissues",
+      "loss",
+      "left hemidiaphragm",
+      "effusion",
+      "fissure",
+      "skeletal structures",
+      "mediastinum",
+      "abdominal surgery",
+      "intervertebral",
+      "prior",
+      "pleural effusion",
+      "thoracic spine",
+      "vertebral body xxxx"
+    ],
+    "matched_concepts": [
+      "thoracic vertebral column",
+      "Pneumothorax",
+      "posterior",
+      "gastrointestinal surgery",
+      "Pleuritis",
+      "anatomical fissure",
+      "material extrusion",
+      "anatomical structure",
+      "L5 vertebral body",
+      "Mediastinum",
+      "Xanthom",
+      "breast tissue",
+      "decreased",
+      "Hemidiaphragma",
+      "Lumbales Intervertebralsegment"
+    ],
+    "related_terms": [
+      "excision",
+      "Abdomen",
+      "previous",
+      "fissure sign",
+      "XR-RF",
+      "tubular structure",
+      "set of thoracic vertebrae",
+      "Xenetix",
+      "diminished",
+      "hinteres Mediastinum"
+    ],
+    "similarity_scores": {
+      "Xanthom": 0.47614017128944397,
+      "Pneumothorax": 1.0000001192092896,
+      "breast tissue": 0.7073448896408081,
+      "decreased": 0.5672051310539246,
+      "Hemidiaphragma": 0.8347761034965515,
+      "material extrusion": 0.5952214002609253,
+      "anatomical fissure": 0.871455729007721,
+      "anatomical structure": 0.6661139726638794,
+      "Mediastinum": 1.0,
+      "gastrointestinal surgery": 0.7435107231140137,
+      "Lumbales Intervertebralsegment": 0.7603135108947754,
+      "posterior": 0.5809527039527893,
+      "Pleuritis": 0.7759748697280884,
+      "thoracic vertebral column": 0.7975654006004333,
+      "L5 vertebral body": 0.7766249179840088
+    }
+  },
+  "run_id": "cbe39beb",
+  "time_taken": 10.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.27,
+    "agent4": 9.97
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

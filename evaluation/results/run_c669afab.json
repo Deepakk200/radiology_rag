@@ -1,0 +1,232 @@
+{
+  "summary": "No focal lung consolidation, pneumothorax, or pleural effusion is identified. The heart size and pulmonary vascularity are within normal limits. Minimal degenerative changes of the thoracic spine are noted. The previously described XXXX deformity in the midthoracic spine is again seen.",
+  "structured_output": {
+    "impression": "No focal lung consolidation, pneumothorax, or pleural effusion is identified. The heart size and pulmonary vascularity are within normal limits. Minimal degenerative changes of the thoracic spine are noted. The previously described XXXX deformity in the midthoracic spine is again seen.",
+    "plain_english": "The lungs appear clear and healthy, with no signs of pneumonia or infection. The heart is normal size and function. There are some minor changes in the spine, but nothing to be concerned about. You also have a small tube under your skin on the front of your chest, which is likely related to a medical treatment you've had.",
+    "key_findings": [
+      "No focal lung consolidation",
+      "No pneumothorax",
+      "No pleural effusion",
+      "Normal heart size and pulmonary vascularity",
+      "Minimal degenerative changes of the thoracic spine",
+      "XXXX deformity in the midthoracic spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6692,
+    "entity_overlap_score": 0.9424,
+    "combined_score": 0.7785,
+    "sentence_results": [
+      {
+        "sentence": "No focal lung consolidation, pneumothorax, or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5251
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity are within normal limits",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8418
+      },
+      {
+        "sentence": "Minimal degenerative changes of the thoracic spine are noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8326
+      },
+      {
+        "sentence": "The previously described XXXX deformity in the midthoracic spine is again seen",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.838
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "No focal lung consolidation. No pneumothorax or pleural effusion.Heart size and pulmonary vascularity are within normal limits.Minimal degenerative changes of the thoracic spine. The previously<BR>described XXXX deformity in the midthoracic spine is again seen. There is subcutaneous shunt catheter tubing along the anterior chest wall",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are normal.",
+      "Calcified granulomas. Calcified hilar XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Question large pulmonary arteries. Lung XXXX are hyperexpanded. Prominent substernal air space. Aortic calcifications. Degenerative changes thoracic spine.",
+      "Lungs are hyperexpanded. There is no focal airspace consolidation. No suspicious pulmonary mass or nodule is seen. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour.",
+      "The lungs remain hyperexpanded. There are persistent XXXX bilateral lower lobe opacities, XXXX subsegmental atelectasis and scarring. No XXXX focal infiltrate is identified. There is no pleural effusion or pneumothorax. Normal heart size. There are minimal degenerative changes of the spine.",
+      "The lungs are clear. There is hyperexpansion of the lungs suggesting underlying emphysema. The heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Evaluation for pneumothorax is limited due to exclusion of the superior-most pulmonary apices. No visible pleural XXXX. No focal air space opacities or pleural effusion. Cardiomediastinal silhouette is within normal limits. No free subdiaphragmatic air. Mild degenerative changes of the thoracic spine. Included osseous structures are grossly intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "1084_IM-0058-1001.dcm",
+      "2192_IM-0802-2002.dcm",
+      "986_IM-2473-2002.dcm",
+      "1634_IM-0414-2002.dcm",
+      "1145_IM-0097-2002.dcm",
+      "822_IM-2352-1001.dcm",
+      "2364_IM-0927-1001.dcm",
+      "1570_IM-0372-1001.dcm",
+      "2321_IM-0894-1001.dcm",
+      "3911_IM-1987-1001.dcm"
+    ],
+    "findings": [
+      "The trachea is midline",
+      "There is no focal airspace consolidation",
+      "No pneumothorax or pleural effusion",
+      "Normal heart size and mediastinal contour",
+      "Lungs are hyperexpanded",
+      "There is subcutaneous shunt catheter tubing along the anterior chest wall",
+      "Included osseous structures are grossly intact",
+      "No free subdiaphragmatic air",
+      "The visualized bony structures reveal no acute abnormalities",
+      "No evidence of pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9728185534477234,
+      0.9705674648284912,
+      0.9668759703636169,
+      0.966389536857605,
+      0.9653984308242798,
+      0.9650518894195557,
+      0.9647051095962524,
+      0.9642482995986938,
+      0.9640057682991028,
+      0.9638110399246216
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. The pleural spaces are clear.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The lungs appear clear. The heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Clear lungs. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "Lungs appear clear. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal. No pneumothorax.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits. .",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality."
+    ],
+    "reranked_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal. There is no pneumothorax.",
+      "The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Lungs appear clear. Heart and pulmonary XXXX appear normal. Pleural spaces are clear. Mediastinal contours are normal. No pneumothorax.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. The mediastinal contours are normal.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal."
+    ],
+    "key_findings": [
+      "The heart pulmonary XXXX are normal",
+      "Heart and pulmonary XXXX appear normal",
+      "There is no pneumothorax",
+      "Mediastinal contours are normal",
+      "The mediastinal contours are normal",
+      "The pleural spaces are clear",
+      "The heart and pulmonary XXXX are normal",
+      "Pleural spaces are clear"
+    ],
+    "reranker_scores": [
+      9.462201118469238,
+      9.309539794921875,
+      9.277897834777832,
+      9.24403190612793,
+      9.226722717285156
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "subdiaphragmatic air",
+      "pleural effusion",
+      "heart",
+      "acute abnormalities",
+      "osseous structures",
+      "pleural spaces",
+      "intact",
+      "subcutaneous shunt",
+      "trachea",
+      "pulmonary",
+      "focal airspace",
+      "midline",
+      "anterior chest wall",
+      "mediastinal contours",
+      "heart pulmonary"
+    ],
+    "matched_concepts": [
+      "sub-diaphragm region",
+      "Vena trachealis",
+      "Segment des anterioren Mediastinums",
+      "anatomical line of pleural cavity",
+      "pulmonary nodule",
+      "peritoneovenous shunt",
+      "osseous",
+      "Pleuritis",
+      "wall of heart",
+      "mid-level",
+      "airspace",
+      "intact",
+      "anterior chest wall",
+      "cardiac radiology",
+      "acute abdomen"
+    ],
+    "related_terms": [
+      "Lunge",
+      "peritoneovenous shunt patency",
+      "idiopathic pulmonary fibrosis",
+      "air containing",
+      "anterior superficial chest wall",
+      "Segment der Arteria rectalis media",
+      "focal",
+      "Mediastinaldrainage",
+      "B line",
+      "focal bulge"
+    ],
+    "similarity_scores": {
+      "sub-diaphragm region": 0.650820255279541,
+      "Pleuritis": 0.7759748697280884,
+      "wall of heart": 0.6370670795440674,
+      "acute abdomen": 0.6703261137008667,
+      "osseous": 0.6697268486022949,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "intact": 1.0000001192092896,
+      "peritoneovenous shunt": 0.7255939841270447,
+      "Vena trachealis": 0.817867636680603,
+      "pulmonary nodule": 0.6749094128608704,
+      "airspace": 0.7190420627593994,
+      "mid-level": 0.6091389060020447,
+      "anterior chest wall": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "cardiac radiology": 0.6303383708000183
+    }
+  },
+  "run_id": "c669afab",
+  "time_taken": 13.08,
+  "agent_times": {
+    "agents_1_2_parallel": 0.31,
+    "agent3": 0.91,
+    "agent4": 11.61
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

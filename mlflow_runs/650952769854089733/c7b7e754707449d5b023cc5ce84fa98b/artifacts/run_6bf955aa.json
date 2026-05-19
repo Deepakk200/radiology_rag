@@ -1,0 +1,228 @@
+{
+  "summary": "Pneumothorax is identified in the interval. The heart and mediastinum are within normal limits. No focal pulmonary consolidation, pleural effusion, or pneumothorax is identified. No pulmonary nodules are identified.",
+  "structured_output": {
+    "impression": "Pneumothorax is identified in the interval. The heart and mediastinum are within normal limits. No focal pulmonary consolidation, pleural effusion, or pneumothorax is identified. No pulmonary nodules are identified.",
+    "key_findings": [
+      "Pneumothorax",
+      "Normal heart size",
+      "Normal mediastinum",
+      "No focal pulmonary consolidation",
+      "No pleural effusion",
+      "No pneumothorax",
+      "No pulmonary nodules"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.8992,
+    "entity_overlap_score": 0.945,
+    "combined_score": 0.9175,
+    "sentence_results": [
+      {
+        "sentence": "Pneumothorax is identified in the interval",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6278
+      },
+      {
+        "sentence": "The heart and mediastinum are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.478
+      },
+      {
+        "sentence": "No focal pulmonary consolidation, pleural effusion, or pneumothorax is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6544
+      },
+      {
+        "sentence": "No pulmonary nodules are identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6216
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The heart and mediastinal silhouettes are within normal limits. The lungs are clear without focal airspace opacity, large effusion, or pneumothorax. The XXXX are grossly intact. Interval removal of right PICC. Persistent elevation of the left hemidiaphragm.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "Heart size and mediastinal contours are unremarkable. There is no pneumothorax, pleural effusion, focal airspace consolidation.",
+      "",
+      "Heart size and mediastinal contours appear within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. Visualized osseous structures appear intact.",
+      "",
+      "Lungs are clear. There is no pneumothorax or pleural effusion. The heart and mediastinum are within normal limits. Bony structures are intact.",
+      "No gross consolidation, atelectasis or infiltrate. No pleural fluid collection or pneumothorax. Cardiomediastinal silhouette is within normal limits. XXXX XXXX is intact."
+    ],
+    "retrieved_image_ids": [
+      "1866_IM-0559-1001.dcm",
+      "1657_IM-0432-2002.dcm",
+      "2283_IM-0870-1001.dcm",
+      "3603_IM-1779-1001.dcm",
+      "967_IM-2457-2002.dcm",
+      "2705_IM-1171-1001.dcm",
+      "980_IM-2468-1001.dcm",
+      "996_IM-2479-1001.dcm",
+      "425_IM-2068-1001.dcm",
+      "1462_IM-0299-1001.dcm"
+    ],
+    "findings": [
+      "The heart and mediastinum are within normal limits",
+      "The XXXX are grossly intact",
+      "Both lungs are clear and expanded",
+      "No pleural fluid collection or pneumothorax",
+      "Interval removal of right PICC",
+      "The heart is normal in size",
+      "Visualized osseous structures appear intact",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "There is no pneumothorax or pleural effusion",
+      "Pulmonary vascularity is within normal limits"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9749314785003662,
+      0.9734413623809814,
+      0.9709756374359131,
+      0.9702169895172119,
+      0.9701542258262634,
+      0.9699090719223022,
+      0.9693300724029541,
+      0.9693126678466797,
+      0.969205379486084,
+      0.9683257937431335
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size within normal limits. No focal airspace disease. No cavitations. No pneumothorax or pleural effusion.",
+      "The cardiomediastinal silhouette is within normal limits for size and contour. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Stable calcified granuloma within the right upper lung. No acute bone abnormality..",
+      "Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. No pulmonary nodules identified.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax.",
+      "Heart size within normal limits. No focal airspace disease. Stable 4 mm lateral left midlung calcified granuloma. No pneumothorax or pleural effusion.",
+      "Heart size and mediastinal contours are within normal limits. No focal airspace consolidation. No suspicious pulmonary nodules or masses. No evidence of pleural effusion or pneumothorax. No evidence of acute osseous abnormality.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax. Small rounded bilateral axillary densities not seen on the previous exam most suggestive of artifacts, healed right lateral 10th rib fracture noted..",
+      "No evidence of airspace opacity. No effusion or noncalcified nodules. No evidence of pneumothorax. Normal heart size and mediastinum. Visualized XXXX of the chest are within normal limits.",
+      "Normal heart size and mediastinal contours. No abnormal airspace opacities or large cavitary lung lesions. Visualized osseous structures are unremarkable in appearance.",
+      "Normal heart size and mediastinal contours. Stable calcification in the left upper lobe, XXXX representing a granuloma. No focal airspace opacities. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. No cavitary lesions. XXXX are grossly unremarkable.",
+      "The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No non-calcified nodules are identified.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, pneumothorax. No acute bony abnormality. No lymphadenopathy.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, pneumothorax. No acute bony abnormality. No lymphadenopathy.",
+      "The heart size and mediastinal contours appear within normal limits. Calcified granuloma in the left midlung. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.",
+      "Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. No suspicious pulmonary nodules or masses. Bony thorax and soft tissues grossly unremarkable.",
+      "Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.",
+      "Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. There are a few scattered calcified granulomas. There is no pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits."
+    ],
+    "reranked_reports": [
+      "Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. No pulmonary nodules identified.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, pneumothorax. No acute bony abnormality. No lymphadenopathy.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, pneumothorax. No acute bony abnormality. No lymphadenopathy.",
+      "Heart size and mediastinal contours are within normal limits. No focal airspace consolidation. No suspicious pulmonary nodules or masses. No evidence of pleural effusion or pneumothorax. No evidence of acute osseous abnormality.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax."
+    ],
+    "key_findings": [
+      "Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax",
+      "Heart size within normal limits",
+      "No suspicious pulmonary opacities",
+      "Heart and mediastinum within normal limits",
+      "Heart size and mediastinal contours are within normal limits",
+      "No suspicious pulmonary nodules or masses",
+      "No evidence of pleural effusion or pneumothorax",
+      "No evidence of pneumothorax",
+      "No acute bony abnormality",
+      "No evidence of acute osseous abnormality"
+    ],
+    "reranker_scores": [
+      8.041068077087402,
+      6.961436748504639,
+      6.961436748504639,
+      6.886077404022217,
+      6.271766662597656
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "acute osseous abnormality",
+      "xxxx",
+      "pneumothorax interval",
+      "pneumothorax",
+      "heart size",
+      "xxxx xxxx",
+      "focal pulmonary consolidation",
+      "pulmonary nodules",
+      "pleural fluid",
+      "intact",
+      "collection",
+      "mediastinal contours",
+      "mediastinum",
+      "pleural effusion",
+      "masses"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "Pleuritis",
+      "lung clearance",
+      "Osteitis",
+      "Masse",
+      "grouped",
+      "Mediastinum",
+      "Xanthom",
+      "Segment des anterioren Mediastinums",
+      "chest mass",
+      "intact",
+      "pulmonary nodule"
+    ],
+    "related_terms": [
+      "distended",
+      "XR-RF",
+      "fractured",
+      "Xenetix",
+      "hinteres Mediastinum",
+      "Osteomyelitis",
+      "Mediastinaldrainage",
+      "Pleurapunktion",
+      "innumerable",
+      "Osteogenesis imperfecta"
+    ],
+    "similarity_scores": {
+      "Osteitis": 0.6664092540740967,
+      "Xanthom": 0.47838646173477173,
+      "Pneumothorax": 1.0000001192092896,
+      "chest mass": 0.6114511489868164,
+      "lung clearance": 0.5611348748207092,
+      "pulmonary nodule": 0.9541321992874146,
+      "Pleuritis": 0.7759748697280884,
+      "intact": 1.0000001192092896,
+      "grouped": 0.45266762375831604,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "Mediastinum": 1.0,
+      "Masse": 0.6663259267807007
+    }
+  },
+  "run_id": "6bf955aa",
+  "time_taken": 9.44,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.27,
+    "agent4": 8.97
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

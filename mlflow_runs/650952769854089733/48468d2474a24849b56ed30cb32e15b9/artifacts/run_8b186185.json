@@ -1,0 +1,226 @@
+{
+  "summary": "Cardiomegaly is the most significant finding on this chest radiograph. There is no evidence of consolidation, pneumothorax, or pleural effusion. Additionally, no acute fractures or dislocations are identified in the right elbow and forearm, left ankle, or midfoot.",
+  "structured_output": {
+    "impression": "Cardiomegaly is the most significant finding on this chest radiograph. There is no evidence of consolidation, pneumothorax, or pleural effusion. Additionally, no acute fractures or dislocations are identified in the right elbow and forearm, left ankle, or midfoot.",
+    "key_findings": [
+      "Cardiomegaly",
+      "No consolidation",
+      "No pneumothorax",
+      "No pleural effusion",
+      "No acute fractures or dislocations in the right elbow and forearm, left ankle, or midfoot"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.7245,
+    "entity_overlap_score": 0.9357,
+    "combined_score": 0.809,
+    "sentence_results": [
+      {
+        "sentence": "Cardiomegaly is the most significant finding on this chest radiograph",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4896
+      },
+      {
+        "sentence": "There is no evidence of consolidation, pneumothorax, or pleural effusion",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5241
+      },
+      {
+        "sentence": "Additionally, no acute fractures or dislocations are identified in the right elbow and forearm, left ankle, or midfoot",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8524
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is slight wedge XXXX deformity of the mid to lower thoracic vertebral body unchanged from the comparison study.",
+      "Chest. Heart size normal. Lungs clear. XXXX unremarkable. Limited technique. Right elbow and forearm. No acute fracture, dislocation or joint effusion. Soft tissues unremarkable. Left ankle. Soft tissue XXXX around ankle. There are midfoot degenerative changes and plantar calcaneal enthesophyte. Ankle mortise intact. No acute fracture or dislocation.",
+      "Normal cardiomediastinal contours, given patient position and technique. No pneumothorax or large pleural effusions. The lung volumes.",
+      "The cardiomediastinal silhouette is normal. The lungs are clear. There is no pneumothorax or pneumomediastinum. Visualized bony structures are normal.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. Sequela of prior granulomatous disease Lung volumes are low with central bronchovascular crowding and patchy basilar atelectasis.. Degenerative changes of the spine.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema.",
+      "The opacity at the left lung base appears stable from prior exam. There is elevation of the left hemidiaphragm is stable. The cardiomediastinal silhouette is enlarged but unchanged. XXXX sternotomy XXXX are again noted. There is a large amount of XXXX distending the stomach, which incidentally was also seen on prior exam of 3 years ago. There is no pneumothorax.",
+      "Heart size mildly to moderately enlarged, distal tip dual-lumen catheter near the caval atrial junction. Mild vascular cephalization, no definite interstitial changes of pulmonary edema, no focal alveolar consolidation. No pleural effusion XXXX demonstrated.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality. There is a stable the electronic device any left anterior chest wall. There are advanced degenerative changes in the XXXX bilaterally. There is a 38 mm lucency in the right humeral head with geographic 1A margins.",
+      "Hyperexpanded lungs suggesting obstructive lung disease. Sequelae of old granulomatous disease. No focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine."
+    ],
+    "retrieved_image_ids": [
+      "1061_IM-0043-1001.dcm",
+      "2223_IM-0827-1001.dcm",
+      "1453_IM-0292-12012.dcm",
+      "2145_IM-0766-1001.dcm",
+      "3562_IM-1747-2001.dcm",
+      "416_IM-2059-1001.dcm",
+      "2218_IM-0823-3001.dcm",
+      "3430_IM-1659-4004.dcm",
+      "260_IM-1090-1001.dcm",
+      "2035_IM-0680-1001.dcm"
+    ],
+    "findings": [
+      "There is a 38 mm lucency in the right humeral head with geographic 1A margins",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour",
+      "Soft tissues unremarkable",
+      "Right elbow and forearm",
+      "No pleural effusions or pneumothoraces",
+      "There is slight wedge XXXX deformity of the mid to lower thoracic vertebral body unchanged from the comparison study",
+      "There is a large amount of XXXX distending the stomach, which incidentally was also seen on prior exam of 3 years ago",
+      "Cardiac and mediastinal silhouettes are normal",
+      "Pulmonary vasculature is normal",
+      "The cardiomediastinal silhouette is enlarged but unchanged"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9340419173240662,
+      0.929009735584259,
+      0.9243550300598145,
+      0.9213551878929138,
+      0.9179787039756775,
+      0.9165367484092712,
+      0.9159733057022095,
+      0.9151909351348877,
+      0.9145380258560181,
+      0.9131002426147461
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The trachea is midline. The heart XXXX is large, unchanged from prior exam. Slightly widened mediastinum, secondary to cardiomegaly and a tortuous aorta, is accentuated by AP portable technique. There are low lung volumes causing bibasilar atelectasis and bronchovascular crowding. The lungs do not demonstrate focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "There is widening of the mediastinum. There is moderate cardiomegaly identified. The central pulmonary XXXX appear enlarged. Correlate for pulmonary vascular congestion. No focal infiltrate. No large effusion or pneumothorax.",
+      "The cardiac silhouette is enlarged and has a globular appearance. Mild bibasilar dependent atelectasis. No pneumothorax or large pleural effusion. No acute bone abnormality.",
+      "Considering differences in technical factors XXXX stable cardiomegaly and stable mediastinal contours. No focal alveolar consolidation, no definite pleural effusion seen. Bronchovascular crowding without typical findings of pulmonary edema.",
+      "Study is somewhat limited by body habitus. Cardiomegaly is noted, with central pulmonary vascular prominence and coarsened interstitial markings, suspicious for developing interstitial pulmonary edema. No focal consolidation, pneumothorax, or definite effusion identified. No acute bony abnormality seen.",
+      "The heart is large, and the pulmonary XXXX are engorged. No infiltrates.",
+      "Radiographic attenuation obscures detail. Grossly, the lungs are clear and expanded. Heart is large. Pulmonary XXXX are normal.",
+      "Cardiomegaly with unfolded aorta. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of a large pleural effusion. There is no evidence of pneumothorax.",
+      "Frontal (on two cassettes) and lateral views of the chest with overlying external cardiac monitor leads show an unchanged cardiomediastinal silhouette. The cardiac silhouette remains markedly enlarged. There is aortic XXXX vascular calcification. No XXXX focal airspace consolidation or pleural effusion.",
+      "Unchanged cardiomegaly. Negative for pneumothorax or focal consolidation. No large effusion. Mildly prominent interstitial opacities.",
+      "Stable cardiomegaly with vascular prominence without overt edema. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "Cardiomegaly is present. This is unchanged. There is mild prominence of the pulmonary vascularity which is unchanged. No XXXX focal airspace disease is seen. No pleural effusion or pneumothorax is identified.",
+      "Stable cardiomegaly with significantly low lung volumes and associated bronchovascular crowding and bibasilar atelectasis. No definite pleural effusion, consolidation, or pneumothorax identified. No acute bony abnormality.",
+      "Stable cardiomegaly. Thoracic aortic atherosclerotic calcifications are noted. There is a prominence of the pulmonary vasculature. No consolidating airspace disease is seen. No pleural effusion or pneumothorax.",
+      "The heart is large. Pulmonary XXXX are engorged. No infiltrates. Aorta is somewhat tortuous. Degenerative disc disease is present in the thoracic spine.",
+      "Single view of chest was obtained in AP projection. Limited study secondary to body habitus. The cardiomediastinal silhouette is not enlarged. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "The aortic XXXX, cardiac apex, and stomach are left-sided. The cardiomediastinal silhouette is significantly enlarged. Pulmonary vascular markings centrally are within normal limits and symmetric. Increased interstitial markings bilaterally at the lung bases. This may be related to chronic interstitial changes or edema. No focal airspace disease. No pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.",
+      "Stable cardiomegaly, XXXX at XXXX partially accentuated by low lung volumes. Stable XXXX sternotomy XXXX, several of which are interrupted, and mediastinal clips. No focal consolidation, pneumothorax or large pleural effusion. T-spine osteophytes.",
+      "Cardiomegaly. Prominent XXXX are stable. Low lung volumes. No pneumothorax. Minimal right costophrenic XXXX blunting. No focal infiltrates."
+    ],
+    "reranked_reports": [
+      "Single view of chest was obtained in AP projection. Limited study secondary to body habitus. The cardiomediastinal silhouette is not enlarged. Lungs demonstrate no focal infiltrates. There is no effusion or pneumothorax.",
+      "Study is somewhat limited by body habitus. Cardiomegaly is noted, with central pulmonary vascular prominence and coarsened interstitial markings, suspicious for developing interstitial pulmonary edema. No focal consolidation, pneumothorax, or definite effusion identified. No acute bony abnormality seen.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.",
+      "Stable cardiomegaly, XXXX at XXXX partially accentuated by low lung volumes. Stable XXXX sternotomy XXXX, several of which are interrupted, and mediastinal clips. No focal consolidation, pneumothorax or large pleural effusion. T-spine osteophytes.",
+      "There is widening of the mediastinum. There is moderate cardiomegaly identified. The central pulmonary XXXX appear enlarged. Correlate for pulmonary vascular congestion. No focal infiltrate. No large effusion or pneumothorax."
+    ],
+    "key_findings": [
+      "Lungs demonstrate no focal infiltrates",
+      "Stable prominence of the central pulmonary vasculature with coarse central interstitial markings",
+      "There is moderate cardiomegaly identified",
+      "No acute bony abnormality seen",
+      "There is widening of the mediastinum",
+      "Mediastinal contours are unchanged",
+      "Decreased left basilar airspace disease",
+      "Cardiomegaly is noted, with central pulmonary vascular prominence and coarsened interstitial markings, suspicious for developing interstitial pulmonary edema",
+      "The cardiomediastinal silhouette is not enlarged",
+      "Stable cardiomegaly, XXXX at XXXX partially accentuated by low lung volumes"
+    ],
+    "reranker_scores": [
+      3.2940151691436768,
+      2.450723171234131,
+      -0.49876952171325684,
+      -1.0244849920272827,
+      -1.0796329975128174
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "geographic 1a",
+      "lucency",
+      "cardiac",
+      "distending",
+      "stomach",
+      "mediastinal silhouettes",
+      "lungs",
+      "cardiomegaly",
+      "interstitial markings",
+      "pneumothoraces",
+      "study",
+      "exam",
+      "stable",
+      "central pulmonary vascular",
+      "pulmonary vasculature"
+    ],
+    "matched_concepts": [
+      "lucent-centered",
+      "distended",
+      "territorial",
+      "interstitial line sign",
+      "Mediastinum",
+      "stable",
+      "mid myocardium",
+      "Pneumothorax",
+      "Exam Opened",
+      "test",
+      "vascular",
+      "cardiac radiology",
+      "white lung",
+      "Abdomen",
+      "anatomical line of lung"
+    ],
+    "related_terms": [
+      "cardiac acquisition",
+      "pulmonary nodule",
+      "Exam Markup",
+      "interstitial",
+      "intrapericardial",
+      "solid pulmonary nodule",
+      "Lungenfissur",
+      "ExamCancelled",
+      "transverse stripe sign",
+      "quantitative"
+    ],
+    "similarity_scores": {
+      "territorial": 0.5749768018722534,
+      "lucent-centered": 0.7891427874565125,
+      "cardiac radiology": 0.7298696041107178,
+      "distended": 0.8766566514968872,
+      "Abdomen": 0.8358652591705322,
+      "Mediastinum": 0.5448936820030212,
+      "white lung": 0.7236806154251099,
+      "mid myocardium": 0.5784631967544556,
+      "interstitial line sign": 0.6308390498161316,
+      "Pneumothorax": 0.899139404296875,
+      "test": 0.5612806081771851,
+      "Exam Opened": 0.7396974563598633,
+      "stable": 1.0,
+      "vascular": 0.6547427177429199,
+      "anatomical line of lung": 0.5925896167755127
+    }
+  },
+  "run_id": "8b186185",
+  "time_taken": 10.96,
+  "agent_times": {
+    "agents_1_2_parallel": 0.26,
+    "agent3": 0.43,
+    "agent4": 10.05
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

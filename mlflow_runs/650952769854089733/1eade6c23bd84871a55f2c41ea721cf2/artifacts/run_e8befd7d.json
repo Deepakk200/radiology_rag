@@ -1,0 +1,223 @@
+{
+  "summary": "No pneumothorax or pleural effusion is identified. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There are granulomatous calcifications in the right apex.",
+  "structured_output": {
+    "impression": "No pneumothorax or pleural effusion is identified. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There are granulomatous calcifications in the right apex.",
+    "key_findings": [
+      "No pneumothorax",
+      "No pleural effusion",
+      "Granulomatous calcifications in the right apex"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8799,
+    "entity_overlap_score": 0.9345,
+    "combined_score": 0.9017,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6304
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8335
+      },
+      {
+        "sentence": "There are granulomatous calcifications in the right apex",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.905
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy.",
+      "The cardiomediastinal silhouette is normal in size and contour. Negative for effusion, pneumothorax, or focal airspace consolidation. The lungs are normally aerated.",
+      "The heart and cardiomediastinal silhouette are normal in size and contour. There is no focal air space opacity, pleural effusion, or pneumothorax. There are multilevel degenerative changes in the thoracic spine.",
+      "Right mid lung nodule stable XXXX; etiology not determined. This is noncalcified, and is stable since a CT examination from XXXX and is XXXX benign etiology. The lungs are well inflated and without focal consolidation. The cardiomediastinal silhouette appears unremarkable. Costophrenic XXXX clear. Visualized spine vertebrae appear normal in XXXX and alignment. Overlying leads.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. Pulmonary vascularity is within normal limits. No focal consolidation, pleural effusion, or pneumothorax identified. Old healed left 5th and 6th rib fractures are seen laterally.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.",
+      "The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Mild XXXX XXXX curvature thoracolumbar junction.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX biapical scarring. The lungs are otherwise clear.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. The aorta is tortuous and ectatic. There are degenerative changes of the acromioclavicular joints. There degenerative changes of the spine. There is an IVC XXXX identified."
+    ],
+    "retrieved_image_ids": [
+      "2381_IM-0941-1001.dcm",
+      "1363_IM-0236-0001-0002.dcm",
+      "3242_IM-1534-1001.dcm",
+      "3251_IM-1541-1001.dcm",
+      "2292_IM-0874-1001.dcm",
+      "1385_IM-0246-1001.dcm",
+      "1010_IM-0012-1001.dcm",
+      "2297_IM-0877-1001.dcm",
+      "2434_IM-0976-1001.dcm",
+      "1004_IM-0005-1001.dcm"
+    ],
+    "findings": [
+      "This is noncalcified, and is stable since a CT examination from XXXX and is XXXX benign etiology",
+      "The cardiac contours are normal",
+      "There is no pleural effusion or pneumothorax",
+      "Granulomatous calcifications are present",
+      "Bony structures are intact",
+      "Right mid lung nodule stable XXXX; etiology not determined",
+      "There are multilevel degenerative changes in the thoracic spine",
+      "There is XXXX biapical scarring",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "The lungs are otherwise clear"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9632378816604614,
+      0.9571141004562378,
+      0.9565657377243042,
+      0.9550435543060303,
+      0.9549907445907593,
+      0.9549670219421387,
+      0.9548373222351074,
+      0.9547655582427979,
+      0.954440712928772,
+      0.9542071223258972
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "There are T-spine osteophytes. Small nodule projecting near the left heart XXXX is unchanged from XXXX and appears calcified. This XXXX represents a calcified granuloma. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are mild degenerative changes of the thoracic spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is slight wedge XXXX deformity of the mid to lower thoracic vertebral body unchanged from the comparison study.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is a small stable XXXX foreign body noted over the left chest. There are vascular calcifications over the aortic XXXX. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is mild biapical pleural thickening which is smooth. There is evidence of previous anterior cervical spine fusion. There are degenerative changes of the spine.",
+      "The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are small calcified granulomata in the right lateral lung.",
+      "The cardio mediastinal silhouette, pulmonary vascular pattern are within normal limits. No pneumothorax. No pneumonia. No pleural effusion. Mild degenerative changes mid thoracic spine.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Mild degenerative change thoracic spine. No pleural effusions. No evidence of pneumothorax. Heart size normal limits.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes within the spine.",
+      "The lungs are clear. Heart size is normal. No pneumothorax. There are endplate changes in the spine."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are small calcified granulomata in the right lateral lung.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "There are T-spine osteophytes. Small nodule projecting near the left heart XXXX is unchanged from XXXX and appears calcified. This XXXX represents a calcified granuloma. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation."
+    ],
+    "key_findings": [
+      "XXXX calcified granuloma in the right apex",
+      "There is no pneumothorax or pleural effusion",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits",
+      "There are no focal areas of consolidation",
+      "Small nodule projecting near the left heart XXXX is unchanged from XXXX and appears calcified",
+      "There are T-spine osteophytes",
+      "This XXXX represents a calcified granuloma",
+      "There are small calcified granulomata in the right lateral lung",
+      "Small T-spine osteophytes"
+    ],
+    "reranker_scores": [
+      9.60371208190918,
+      9.598121643066406,
+      9.594306945800781,
+      9.127457618713379,
+      8.397053718566895
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "xxxx benign etiology",
+      "intact",
+      "focal areas",
+      "granulomatous calcifications",
+      "lungs",
+      "consolidation",
+      "right lateral lung",
+      "stable",
+      "lung nodule",
+      "pulmonary vasculature",
+      "right apex",
+      "etiology",
+      "ct examination",
+      "cardiomediastinal silhouette",
+      "pleural effusion"
+    ],
+    "matched_concepts": [
+      "intact",
+      "horizontal fissure of right lung",
+      "pulmonary nodule",
+      "CT scan mode",
+      "stable",
+      "posterior wall of cardia of stomach",
+      "consolidated",
+      "non-pathological condition appearing pathological",
+      "Apex",
+      "Pleuritis",
+      "focal",
+      "white lung",
+      "benign",
+      "coarse calcification",
+      "anatomical line of lung"
+    ],
+    "related_terms": [
+      "pulmonary nodule",
+      "posterior surface of cardia of stomach",
+      "non-solid pulmonary nodule",
+      "left side",
+      "subsegmental lymph node of right lung",
+      "anatomical anomaly",
+      "CT scanning direction",
+      "solid pulmonary nodule",
+      "Lungenfissur",
+      "typically benign calcification"
+    ],
+    "similarity_scores": {
+      "benign": 0.5889438986778259,
+      "intact": 1.0000001192092896,
+      "focal": 0.7657748460769653,
+      "coarse calcification": 0.7062774896621704,
+      "white lung": 0.7236806154251099,
+      "consolidated": 0.592330276966095,
+      "horizontal fissure of right lung": 0.7479532957077026,
+      "stable": 1.0,
+      "pulmonary nodule": 0.9168784618377686,
+      "anatomical line of lung": 0.5925896167755127,
+      "Apex": 0.7897753119468689,
+      "non-pathological condition appearing pathological": 0.47185105085372925,
+      "CT scan mode": 0.6739771366119385,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Pleuritis": 0.7759748697280884
+    }
+  },
+  "run_id": "e8befd7d",
+  "time_taken": 9.67,
+  "agent_times": {
+    "agents_1_2_parallel": 0.32,
+    "agent3": 1.13,
+    "agent4": 7.93
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

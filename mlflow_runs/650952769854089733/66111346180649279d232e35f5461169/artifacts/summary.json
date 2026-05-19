@@ -1,0 +1,14 @@
+{
+  "rouge1": 0.1075,
+  "rougeL": 0.0836,
+  "clinical_bert": 0.8909,
+  "faithfulness": 0.7992,
+  "faithful_pct": 0.995,
+  "avg_time_sec": 64.8085,
+  "avg_entities": 15.0,
+  "failed_cases": 0,
+  "total_evaluated": 200,
+  "bertscore_precision": 0.7439,
+  "bertscore_recall": 0.8065,
+  "bertscore_f1": 0.7733
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/nagir/Desktop/radiology_rag/mlflow_runs/650952769854089733/ac1a681d5ea74583b816c38457765b6b/artifacts
+end_time: 1771853764699
+entry_point_name: ''
+experiment_id: '650952769854089733'
+lifecycle_stage: active
+run_id: ac1a681d5ea74583b816c38457765b6b
+run_name: run_91c48e56
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771853755221
+status: 3
+tags: []
+user_id: nagir

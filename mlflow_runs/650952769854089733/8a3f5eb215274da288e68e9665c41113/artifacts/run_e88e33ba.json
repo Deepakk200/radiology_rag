@@ -1,0 +1,228 @@
+{
+  "summary": "No focal airspace consolidation, atelectasis, or pleural effusion is identified. The heart size is within the upper limits of normal. There is no pneumothorax or mediastinal widening.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation, atelectasis, or pleural effusion is identified. The heart size is within the upper limits of normal. There is no pneumothorax or mediastinal widening.",
+    "plain_english": "There are no signs of pneumonia or infection in the lungs. The heart is slightly larger than normal, but this is not unusual. There are no signs of air leaking into the space between the lungs and the chest wall, and the space between the lungs and the chest wall looks normal. The lungs are clear and there is no fluid accumulation in the chest.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No atelectasis",
+      "No pleural effusion",
+      "Heart size within upper limits of normal",
+      "No pneumothorax",
+      "No mediastinal widening"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.4058,
+    "entity_overlap_score": 0.933,
+    "combined_score": 0.6167,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation, atelectasis, or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.6623
+      },
+      {
+        "sentence": "The heart size is within the upper limits of normal",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.6576
+      },
+      {
+        "sentence": "There is no pneumothorax or mediastinal widening",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6053
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There is stable, mild enlargement of the cardiac silhouette. Stable mediastinal silhouette. There are low lung volumes with bronchovascular crowding. Scattered XXXX opacities in the right lung base XXXX representing foci of subsegmental atelectasis with scattered airspace opacities in the medial left lower lobe. No pneumothorax. No pleural effusion. Degenerative changes of the thoracic spine possibly consistent with DISH.",
+      "Overall low lung volumes. Lungs are grossly clear. Pleural thickening along the inferior left lateral chest. This appears relatively stable compared to the prior examination. No pleural effusions or pneumothoraces. cardiomegaly. Degenerative changes in the spine.",
+      "Lung volumes remain low. No infiltrates. Heart and pulmonary XXXX remain normal.",
+      "",
+      "No acute cardiopulmonary abnormality. Extensive degenerative changes of the thoracic spine. Mildly enlarged heart. Tortuous aorta. Aortic calcifications. No focal area of consolidation, pleural effusion or pneumothorax.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax.",
+      "Heart size within normal limits. Tortuous aorta. Low lung volumes with no focal consolidations. No pneumothorax or effusion. Moderate degenerative disc disease in the midthoracic spine.",
+      "Stable mild cardiomegaly. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact. Right humeral head bone anchor.",
+      "Chest: The heart is normal size with normal appearance of the cardia mediastinal silhouette. There is no focal airspace opacity, pleural effusion, or pneumothorax. There are mild degenerative changes and thoracic spine. Right knee: There are severe tricompartmental degenerative changes with obliteration of the joint spaces. There is no fracture or dislocation. Left knee: There is joint space loss most prominent in the medial compartment. The XXXX of lateral view and limits evaluation for an effusion or the patellofemoral joint space. There is no fracture or dislocation."
+    ],
+    "retrieved_image_ids": [
+      "3907_IM-1985-1001.dcm",
+      "2722_IM-1184-1001.dcm",
+      "1675_IM-0445-1001.dcm",
+      "1038_IM-0029-1001.dcm",
+      "593_IM-2186-1001.dcm",
+      "658_IM-2234-1001.dcm",
+      "1597_IM-0388-1001.dcm",
+      "659_IM-2235-1001.dcm",
+      "1013_IM-0013-1001.dcm",
+      "3966_IM-2028-1001.dcm"
+    ],
+    "findings": [
+      "Lungs are grossly clear",
+      "This appears relatively stable compared to the prior examination",
+      "There are low lung volumes with bronchovascular crowding",
+      "Overall low lung volumes",
+      "Mildly enlarged heart",
+      "Moderate degenerative disc disease in the midthoracic spine",
+      "Heart and pulmonary XXXX remain normal",
+      "Right humeral head bone anchor",
+      "No pneumothorax, pleural effusion, or focal airspace disease",
+      "No focal area of consolidation, pleural effusion or pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9648343324661255,
+      0.9642307162284851,
+      0.9582661390304565,
+      0.9549106359481812,
+      0.9521055221557617,
+      0.9493937492370605,
+      0.9491254091262817,
+      0.9489051103591919,
+      0.9483739137649536,
+      0.9476080536842346
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The trachea is midline. Negative for pneumothorax, pleural effusion or focal airspace consolidation. The heart size is at the upper limits of normal. Calcified granuloma in the right lower lobe is stable in appearance XXXX compared to the previous examinations.",
+      "Heart size is upper limits of normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Cardiac silhouette is normal in size. Normal mediastinal contour and pulmonary vasculature. The lungs are without focal airspace consolidation, large pleural effusion, or pneumothoraces.",
+      "There is a lobulated contour to the right paratracheal stripe, possibly consistent with a vascular structure or lymph XXXX. The cardiomediastinal silhouette is otherwise within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "The heart size is upper limits of normal. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia.",
+      "The heart size is upper limits of normal. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart size is normal. The cardiomediastinal silhouette is stable in appearance. The lungs are clear without focal airspace opacity, pneumothorax, or pleural effusion. The XXXX are normal in appearance.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal in contour and unchanged in comparison to prior exams. The lungs are clear with no evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "The heart is normal in size and contour. There is no mediastinal widening. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "The heart is normal size. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. There is stable irregularity of the posterior left 6th rib which XXXX represents an old fracture..",
+      "The heart is normal in size. The mediastinum is unremarkable. Small nodular opacity left upper lobe may represent early infiltrate. The lungs are otherwise clear. There is no pleural effusion.",
+      "Calcified left hilar lymph XXXX XXXX from prior granulomatous disease. The cardiomediastinal silhouette is within normal limits for size. Pulmonary vasculature is within normal limits. No focal consolidations, effusions, or pneumothoraces. No acute bony abnormality.",
+      "Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact. The trachea and XXXX pulmonary bronchi are unremarkable.",
+      "Cardiac silhouette within normal limits. Central pulmonary vasculature is not engorged. No pneumothorax or pleural effusion. Visualized osseous structures are unremarkable. No edema or focal consolidation in the lungs.",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "Heart and mediastinal contours are unremarkable. The pulmonary vasculature is normal in appearance. The lung parenchyma is clear, without focal infiltrate. There are no pleural effusions, and there is no pneumothorax. The visualized bony structures are grossly unremarkable. No displaced rib fractures. Right nipple ring noted."
+    ],
+    "reranked_reports": [
+      "Heart size is upper limits of normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is upper limits of normal. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia.",
+      "The heart size is upper limits of normal. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia.",
+      "The heart is normal in size and contour. There is no mediastinal widening. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "The heart is is at the upper limits of normal in size. The pulmonary vascularity is within normal limits in appearance. No focal air space opacities. No pleural effusions or pneumothorax. No acute bony abnormalities."
+    ],
+    "key_findings": [
+      "No large pleural effusion or pneumothorax",
+      "No focal airspace disease",
+      "There is no mediastinal widening",
+      "No visible pleural fluid",
+      "There is no focal air space opacity to suggest a pneumonia",
+      "The heart is is at the upper limits of normal in size",
+      "The pulmonary vascularity is within normal limits in appearance",
+      "The XXXX are grossly normal",
+      "The mediastinal contour is within normal limits",
+      "The lungs are free of any focal infiltrates"
+    ],
+    "reranker_scores": [
+      5.533438682556152,
+      4.348679542541504,
+      4.348679542541504,
+      3.7467048168182373,
+      3.1798791885375977
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "appearance",
+      "pleural effusion",
+      "volumes",
+      "heart",
+      "examination",
+      "no pneumothorax",
+      "mediastinal widening",
+      "midthoracic spine",
+      "pulmonary",
+      "pulmonary vascularity",
+      "upper",
+      "bronchovascular crowding",
+      "overall",
+      "focal airspace disease",
+      "normal"
+    ],
+    "matched_concepts": [
+      "bronchovascular",
+      "appearance",
+      "normal",
+      "Pneumothorax",
+      "all",
+      "pulmonary nodule",
+      "lower",
+      "Pleuritis",
+      "wall of heart",
+      "Volumen",
+      "airspace",
+      "anterior mediastinal space",
+      "Exam Opened",
+      "lumbothoracic vertebral column",
+      "vascular"
+    ],
+    "related_terms": [
+      "Lunge",
+      "Komplikation Pneumothorax",
+      "Bronchographie",
+      "interstitial lung disease",
+      "complete evaluation",
+      "full-term",
+      "focal",
+      "high",
+      "abnormal",
+      "pulmonary nodule"
+    ],
+    "similarity_scores": {
+      "appearance": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "Volumen": 0.737457275390625,
+      "wall of heart": 0.6370670795440674,
+      "Exam Opened": 0.6770080327987671,
+      "Pneumothorax": 0.9076151847839355,
+      "anterior mediastinal space": 0.6089227199554443,
+      "lumbothoracic vertebral column": 0.6840891242027283,
+      "pulmonary nodule": 0.6749094128608704,
+      "vascular": 0.6716591119766235,
+      "lower": 0.6409934759140015,
+      "bronchovascular": 0.6906658411026001,
+      "all": 0.5232923626899719,
+      "airspace": 0.6171143054962158,
+      "normal": 1.0
+    }
+  },
+  "run_id": "e88e33ba",
+  "time_taken": 15.09,
+  "agent_times": {
+    "agents_1_2_parallel": 0.38,
+    "agent3": 0.76,
+    "agent4": 13.68
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

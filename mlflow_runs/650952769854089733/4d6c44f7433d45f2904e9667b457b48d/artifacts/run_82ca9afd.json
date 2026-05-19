@@ -1,0 +1,227 @@
+{
+  "summary": "The presence of granulomatous calcifications is noted. The lungs are hyperexpanded but clear. Biapical scarring is observed. No pneumothorax or pleural effusions are identified.",
+  "structured_output": {
+    "impression": "The presence of granulomatous calcifications is noted. The lungs are hyperexpanded but clear. Biapical scarring is observed. No pneumothorax or pleural effusions are identified.",
+    "key_findings": [
+      "Granulomatous calcifications",
+      "Hyperexpanded lungs",
+      "Biapical scarring",
+      "No pneumothorax or pleural effusions"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.4492,
+    "entity_overlap_score": 0.9292,
+    "combined_score": 0.6412,
+    "sentence_results": [
+      {
+        "sentence": "The presence of granulomatous calcifications is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4931
+      },
+      {
+        "sentence": "The lungs are hyperexpanded but clear",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6569
+      },
+      {
+        "sentence": "Biapical scarring is observed",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4959
+      },
+      {
+        "sentence": "No pneumothorax or pleural effusions are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5502
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. Biapical scarring noted. No pleural effusions or pneumothoraces.",
+      "",
+      "The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. VP shunt tubing is identified. The bony structures, as visualized, appear unremarkable.",
+      "Heart is normal in size. No focal consolidation, pleural effusion or pneumothorax. No acute or destructive bone abnormality.",
+      "The heart is normal in size. The mediastinum is unremarkable. Left subclavian central catheter tip in distal SVC. No pneumothorax. The lungs are clear.",
+      "Lungs are clear. Heart size is normal. No pneumothorax. There are surgical clips seen within the upper abdomen.",
+      "Heart size is normal. No focal airspace consolidations. No pneumothorax or effusion. No acute osseous findings.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. There is no pleural effusion or pneumothorax. Old right-sided rib deformities are noted.",
+      "Examination was performed with nipple markers. The previously noted small nodule in the right lower lung is not well-seen on today's study and may have been secondary to summation of structures. The heart is normal in size. The mediastinum is unremarkable. The lungs are otherwise clear."
+    ],
+    "retrieved_image_ids": [
+      "2393_IM-0944-1001.dcm",
+      "3823_IM-1930-1001.dcm",
+      "1390_IM-0249-1001.dcm",
+      "801_IM-2335-1001.dcm",
+      "1231_IM-0155-1001.dcm",
+      "2254_IM-0846-1001.dcm",
+      "1851_IM-0553-1001.dcm",
+      "2491_IM-1017-1001.dcm",
+      "2749_IM-1199-1001.dcm",
+      "3683_IM-1835-3001.dcm"
+    ],
+    "findings": [
+      "The previously noted small nodule in the right lower lung is not well-seen on today's study and may have been secondary to summation of structures",
+      "Left subclavian central catheter tip in distal SVC",
+      "No acute osseous findings",
+      "VP shunt tubing is identified",
+      "There is no pleural effusion or pneumothorax",
+      "The heart is normal in size",
+      "No pleural effusions or pneumothoraces",
+      "Old right-sided rib deformities are noted",
+      "Pulmonary vascularity is normal",
+      "No focal consolidation, pleural effusion or pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9732867479324341,
+      0.9729543924331665,
+      0.9664369821548462,
+      0.9649360775947571,
+      0.9640570878982544,
+      0.9637466669082642,
+      0.9629844427108765,
+      0.9623279571533203,
+      0.961916446685791,
+      0.961753249168396
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy.",
+      "Heart size is normal and cardiomediastinal silhouette is normal. There are scattered calcified granulomas throughout both lung XXXX. Lungs are clear bilaterally otherwise. No bony or soft tissue abnormalities.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal consolidation. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Stable calcified granulomas. Bony thorax is unremarkable.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications and mediastinum. The lungs are clear. Bony structures are intact.",
+      "The lungs appear clear. Scattered calcified granulomas are stable as are calcified mediastinal lymph XXXX. The heart and pulmonary XXXX are normal. Mediastinal contours are normal. Pleural spaces are clear.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Normal heart size and mediastinal contours. Clear lungs besides scattered calcified granulomas. No pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The heart is normal in size and contour. Scattered calcifications are noted, compatible with prior granulomatous disease. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are without focal consolidation, pneumothorax, or pleural effusion. Calcified left hilar lymph XXXX. A calcified granuloma is seen in the left lower lobe. Bony thorax is unremarkable.",
+      "The cardiac and mediastinal silhouettes are unremarkable. The lungs are well expanded and clear. There are no focal air space opacities. There is no pneumothorax or effusion. There are calcified hilar lymph XXXX suggesting prior granulomatous disease. The bony structures of the thorax are intact with no evidence of acute osseous abnormality.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. There are small round calcific density nodules consistent with prior granulomatous disease bilaterally. Otherwise, the lungs are clear without evidence of acute infiltrate or effusion. There are no masses seen. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.",
+      "There is a calcified granuloma in the right midlung zone. Lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal. Surgical clips are present in the right upper quadrant.",
+      "Lungs are clear without focal infiltrates. Calcified right upper lobe granuloma unchanged from prior. No pneumothorax or pleural effusion. Normal heart size. Normal pulmonary vascularity. Bony thorax intact.",
+      "The lungs appear clear. There are calcified nodules projecting in the right upper lung. Mediastinal contours appear normal. The heart pulmonary XXXX appear normal. Pleural spaces are clear. Surgical clips are identified in the right neck and left mediastinum.",
+      "Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. there are residuals of prior granulomatous infection. Lungs otherwise clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine."
+    ],
+    "reranked_reports": [
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are otherwise clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Prior granulomatous disease. The lungs are clear. Bony structures are intact.",
+      "Cardiac and mediastinal contours are within normal limits. Granulomatous calcifications are present. The lungs are otherwise clear. Bony structures are intact. Prior cholecystectomy."
+    ],
+    "key_findings": [
+      "Prior cholecystectomy",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Granulomatous calcifications are present",
+      "Bony structures are intact",
+      "Prior granulomatous disease",
+      "The lungs are otherwise clear"
+    ],
+    "reranker_scores": [
+      9.277505874633789,
+      9.277505874633789,
+      9.221424102783203,
+      9.221424102783203,
+      8.751323699951172
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "granulomatous calcifications",
+      "pneumothorax",
+      "central catheter tip",
+      "bony structures",
+      "cardiac",
+      "focal consolidation",
+      "right lower lung",
+      "summation",
+      "structures",
+      "distal",
+      "mediastinal contours",
+      "today's",
+      "secondary to",
+      "study",
+      "old right-sided rib deformities"
+    ],
+    "matched_concepts": [
+      "coarse calcification",
+      "Pneumothorax",
+      "Unterkollimation",
+      "posterior ends of lower ribs",
+      "distal",
+      "anatomical structure",
+      "test",
+      "central venous catheter with port or pump",
+      "bony structure of thorax",
+      "horizontal fissure of right lung",
+      "focal enhancement",
+      "cardiac radiology",
+      "Segment des anterioren Mediastinums",
+      "secondary patency",
+      "final day"
+    ],
+    "related_terms": [
+      "lower respiratory tract",
+      "anatomical structure",
+      "quantitative",
+      "additional day",
+      "tubular structure",
+      "anatomical line of bone",
+      "Kollimationsfehler",
+      "Mediastinaldrainage",
+      "distal tendon",
+      "primary patency"
+    ],
+    "similarity_scores": {
+      "coarse calcification": 0.7062774896621704,
+      "Pneumothorax": 1.0000001192092896,
+      "central venous catheter with port or pump": 0.6859741806983948,
+      "bony structure of thorax": 0.7584715485572815,
+      "cardiac radiology": 0.7298696041107178,
+      "focal enhancement": 0.6507872343063354,
+      "horizontal fissure of right lung": 0.7185088396072388,
+      "Unterkollimation": 0.38669082522392273,
+      "anatomical structure": 0.610275387763977,
+      "distal": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "final day": 0.43068408966064453,
+      "secondary patency": 0.7021416425704956,
+      "test": 0.5612806081771851,
+      "posterior ends of lower ribs": 0.655610203742981
+    }
+  },
+  "run_id": "82ca9afd",
+  "time_taken": 1.17,
+  "agent_times": {
+    "agents_1_2_parallel": 0.15,
+    "agent3": 0.32,
+    "agent4": 0.53
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

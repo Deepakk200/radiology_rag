@@ -1,0 +1,235 @@
+{
+  "summary": "The presence of a stable left mid lung granuloma is noted. Heart size is within normal limits. No pleural effusions, pneumothorax, or focal areas of consolidation are identified. Osseous structures are intact. Mild blunting left costophrenic recess, possibly mild atelectasis or scarring.",
+  "structured_output": {
+    "impression": "The presence of a stable left mid lung granuloma is noted. Heart size is within normal limits. No pleural effusions, pneumothorax, or focal areas of consolidation are identified. Osseous structures are intact. Mild blunting left costophrenic recess, possibly mild atelectasis or scarring.",
+    "key_findings": [
+      "Stable left mid lung granuloma",
+      "Normal heart size",
+      "No pleural effusions",
+      "No pneumothorax",
+      "No focal areas of consolidation",
+      "Intact osseous structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.6528,
+    "entity_overlap_score": 0.9497,
+    "combined_score": 0.7716,
+    "sentence_results": [
+      {
+        "sentence": "The presence of a stable left mid lung granuloma is noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7801
+      },
+      {
+        "sentence": "Heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6935
+      },
+      {
+        "sentence": "No pleural effusions, pneumothorax, or focal areas of consolidation are identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6065
+      },
+      {
+        "sentence": "Osseous structures are intact",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6916
+      },
+      {
+        "sentence": "Mild blunting left costophrenic recess, possibly mild atelectasis or scarring",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.678
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size and vascularity normal. External contour normal. Lungs clear. No pleural effusions or pneumothoraces.",
+      "Heart size normal. Prominent epicardial fat. Lungs are clear. No pleural effusion or pneumothorax.",
+      "Cardiac and mediastinal contours are within normal limits. The lungs are clear. Left axillary surgical clips. Bony structures are intact.",
+      "Right lower lobe patchy opacities noted. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "Cardiac and mediastinal contours are within normal limits. Atherosclerotic aorta. Mild blunting left costophrenic recess, possibly mild atelectasis or scarring. No confluent lobar consolidation or large volume pleural effusion. Thoracic spondylosis.",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax large pleural effusion.",
+      "Cardiac and mediastinal contours are unremarkable. Pulmonary vascularity is within normal limits. No focal air space opacities, pleural effusion, or pneumothorax. XXXX are grossly unremarkable.",
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "Heart size is normal. Mediastinal contour and pulmonary vascularity within normal limits. No focal airspace consolidation, pneumothorax, or pleural effusion. No acute bony abnormality.",
+      ""
+    ],
+    "retrieved_image_ids": [
+      "2873_IM-1279-2002.dcm",
+      "1369_IM-0238-1001.dcm",
+      "33_IM-1576-13013.dcm",
+      "2059_IM-0696-1001.dcm",
+      "221_IM-0817-1001.dcm",
+      "22_IM-0810-1001.dcm",
+      "1911_IM-0593-1001.dcm",
+      "3298_IM-1575-1001.dcm",
+      "1885_IM-0574-1001.dcm",
+      "3585_IM-1763-1001.dcm"
+    ],
+    "findings": [
+      "No focal air space opacities, pleural effusion, or pneumothorax",
+      "No confluent lobar consolidation or large volume pleural effusion",
+      "XXXX are grossly unremarkable",
+      "Pulmonary vascularity is within normal limits",
+      "Heart size and vascularity normal",
+      "The lungs are clear, and without focal air space opacity",
+      "Heart size within normal limits",
+      "Cardiac and mediastinal contours are within normal limits",
+      "Bony structures are intact",
+      "No focal airspace consolidations"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9646975994110107,
+      0.9641408920288086,
+      0.963161826133728,
+      0.9622803330421448,
+      0.9622287750244141,
+      0.9614135026931763,
+      0.9606397151947021,
+      0.9606004357337952,
+      0.960267961025238,
+      0.9601477980613708
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "There are no focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "No focal areas of consolidation. No suspicious pulmonary opacities. Mild degenerative change thoracic spine. No pleural effusions. No evidence of pneumothorax. Heart size normal limits.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Stable left mid lung granuloma.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. There are T-spine osteophytes. XXXX calcified granuloma in the right apex.",
+      "There are T-spine osteophytes. The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No pneumothorax.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits. There is no pneumothorax or pleural effusion. There are no focal areas of consolidation. Small T-spine osteophytes.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is an 8mm nodule identified within the left lateral midlung partially overlying the posterior left 7th rib. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There is mild biapical pleural thickening which is smooth. There is evidence of previous anterior cervical spine fusion. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are degenerative changes of the spine.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. No acute bony abnormalities. There are stable anterior wedge XXXX deformities of 2 midthoracic vertebral bodies.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are mild degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "The heart, pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There are minimal degenerative changes of the spine.",
+      "No focal areas of consolidation. Heart size normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine."
+    ],
+    "reranked_reports": [
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Osseous structures are intact.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax. Stable left mid lung granuloma.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. No pneumothorax.",
+      "There are no focal areas of consolidation. No suspicious pulmonary opacities. Heart size within normal limits. No pleural effusions. There is no evidence of pneumothorax."
+    ],
+    "key_findings": [
+      "No suspicious pulmonary opacities",
+      "There are no focal areas of consolidation",
+      "Osseous structures are intact",
+      "Heart size within normal limits",
+      "Stable left mid lung granuloma",
+      "There is no evidence of pneumothorax"
+    ],
+    "reranker_scores": [
+      9.112940788269043,
+      9.112940788269043,
+      9.029789924621582,
+      9.023792266845703,
+      8.996845245361328
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace",
+      "lung granuloma",
+      "heart size",
+      "pneumothorax",
+      "bony structures",
+      "pleural effusion",
+      "volume",
+      "focal areas",
+      "intact",
+      "lobar consolidation",
+      "opacities",
+      "vascularity",
+      "consolidation",
+      "focal air space",
+      "lungs"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "Opisthion",
+      "Pneumothorax",
+      "focal",
+      "bony structure of thorax",
+      "white lung",
+      "Granulomatosis with polyangiitis",
+      "Volumen",
+      "intact",
+      "chest mass",
+      "Pleuritis",
+      "air containing",
+      "vascular",
+      "consolidated",
+      "lobar dysmorphism"
+    ],
+    "related_terms": [
+      "focal enhancement",
+      "ventricular volume",
+      "Operkulum",
+      "Lungenhilus",
+      "Retention",
+      "Pleuraraum",
+      "vascular access",
+      "interstitial lung disease",
+      "vascular imaging",
+      "Komplikation Pneumothorax"
+    ],
+    "similarity_scores": {
+      "airspace": 0.7190420627593994,
+      "Granulomatosis with polyangiitis": 0.6582627296447754,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "bony structure of thorax": 0.7584715485572815,
+      "Pleuritis": 0.7759748697280884,
+      "Volumen": 0.8012354373931885,
+      "focal": 0.7657748460769653,
+      "intact": 1.0000001192092896,
+      "lobar dysmorphism": 0.46776604652404785,
+      "Opisthion": 0.6137495040893555,
+      "vascular": 0.8907991647720337,
+      "consolidated": 0.592330276966095,
+      "air containing": 0.6034939885139465,
+      "white lung": 0.7236806154251099
+    }
+  },
+  "run_id": "beebcb26",
+  "time_taken": 9.7,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.24,
+    "agent4": 9.2
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "summary": "No acute abnormalities were found in the lungs and pleural spaces, with normal heart size and pulmonary vascularity.",
+  "structured_output": {
+    "impression": "No acute abnormalities were found in the lungs and pleural spaces, with normal heart size and pulmonary vascularity.",
+    "key_findings": [
+      "The lungs and pleural spaces show no acute abnormality.",
+      "Heart size and pulmonary vascularity within normal limits."
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.9401,
+    "entity_overlap_score": 0.9114,
+    "combined_score": 0.9286,
+    "sentence_results": [
+      {
+        "sentence": "No acute abnormalities were found in the lungs and pleural spaces, with normal heart size and pulmonary vascularity",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.946
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. The mediastinal contours are normal. There is calcification of the thoracic aorta.",
+      "The lungs are clear. No pleural effusion is identified. The heart is normal. There are calcifications of the aortic XXXX. The skeletal structures are normal.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. Note is XXXX of calcifications in the aortic XXXX. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. There is calcification of the chondral portions of the ribs.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. The aorta is tortuous, but the heart and mediastinum otherwise normal.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "Heart size and vascularity are normal. Mild tortuosity of the aorta. No focal airspace disease or effusion. Degenerative change of the spine. No pneumothorax.",
+      "The heart size is normal. There is normal cardiomediastinal silhouette. Lungs are clear bilaterally. Thoracic spine shows anterior osteophyte formation.",
+      "Heart size is within normal limits. Aorta is tortuous. Remainder of the cardiomediastinal silhouette is normal. Lungs are clear bilaterally without pleural effusion or pneumothorax. No bony abnormalities.",
+      "Heart size and cardiomediastinal contours are normal. Aorta is mildly tortuous. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Mild degenerative changes in the spine.",
+      "Heart size is normal. The aorta is tortuous, and cannot exclude ascending aortic aneurysm. The pulmonary vascularity is normal. There residual to prior granulomatous infection. Lungs are otherwise clear. Degenerative change of the spine.",
+      "The cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. There is mild midthoracic dextroscoliosis, with the XXXX XXXX otherwise grossly intact.",
+      "The XXXX and soft tissue appear normal. The cardiac silhouette and mediastinum size are normal. The aortic XXXX is on the left. The trachea is well seen and appears normal. The lungs are clear.",
+      "Heart size and mediastinal contour are normal. Mild tortuosity of the aorta. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "The lungs are clear. Heart and pulmonary XXXX appear normal. The pleural spaces are clear and mediastinal contours are normal. Nodular density overlying the anterior left 4th rib XXXX represents a healing rib fracture.",
+      "The heart is normal in size and contour. There is mild calcification of the transverse XXXX. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion. Degenerative changes of the midthoracic spine are noted.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits."
+    ],
+    "reranked_reports": [
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits."
+    ],
+    "key_findings": [
+      "The lungs and pleural spaces show no acute abnormality",
+      "Heart size and pulmonary vascularity within normal limits"
+    ],
+    "reranker_scores": [
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "acute abnormality",
+      "heart size",
+      "pleural spaces",
+      "pulmonary vascularity",
+      "lungs"
+    ],
+    "matched_concepts": [
+      "anatomical line of pleural cavity",
+      "abnormal",
+      "white lung",
+      "vascular",
+      "chest mass"
+    ],
+    "related_terms": [
+      "Lungenhilus",
+      "pulmonary nodule",
+      "acute",
+      "ventricular volume",
+      "arbitrary subdivision of visceral pleura",
+      "mid myocardium",
+      "acute abdomen",
+      "interstitial lung disease",
+      "Lunge",
+      "Pleuradrainage"
+    ],
+    "similarity_scores": {
+      "abnormal": 0.6981486082077026,
+      "chest mass": 0.6114511489868164,
+      "anatomical line of pleural cavity": 0.6919205784797668,
+      "vascular": 0.6716591119766235,
+      "white lung": 0.7236806154251099
+    }
+  },
+  "run_id": "41405ccb",
+  "time_taken": 6.87,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.09,
+    "agent4": 6.59
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

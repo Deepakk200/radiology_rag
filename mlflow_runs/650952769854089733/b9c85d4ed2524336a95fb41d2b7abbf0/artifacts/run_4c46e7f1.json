@@ -1,0 +1,230 @@
+{
+  "summary": "The patient has persistent cardiomegaly with stable right pleural effusion and enlarged pulmonary vasculature. The interstitial markings are stable with coarse central interstitial markings. There is also chronic subsegmental atelectasis or scarring. Decreased left basilar airspace disease.",
+  "structured_output": {
+    "impression": "The patient has persistent cardiomegaly with stable right pleural effusion and enlarged pulmonary vasculature. The interstitial markings are stable with coarse central interstitial markings. There is also chronic subsegmental atelectasis or scarring. Decreased left basilar airspace disease.",
+    "key_findings": [
+      "Cardiomegaly",
+      "Right pleural effusion",
+      "Enlarged pulmonary vasculature",
+      "Coarse central interstitial markings",
+      "Chronic subsegmental atelectasis or scarring"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5121,
+    "entity_overlap_score": 0.9542,
+    "combined_score": 0.6889,
+    "sentence_results": [
+      {
+        "sentence": "The patient has persistent cardiomegaly with stable right pleural effusion and enlarged pulmonary vasculature",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5471
+      },
+      {
+        "sentence": "The interstitial markings are stable with coarse central interstitial markings",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4692
+      },
+      {
+        "sentence": "There is also chronic subsegmental atelectasis or scarring",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5691
+      },
+      {
+        "sentence": "Decreased left basilar airspace disease",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4449
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "There is stable cardiomegaly. Right pleural effusion is slightly increased in size. Pulmonary vasculature is persistently enlarged. Prominent interstitium is stable. No XXXX focal infiltrate. No pneumothorax. Visualized osseous structures intact.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.",
+      "2 images. Heart size and pulmonary vascular engorgement appear within limits of normal. Mediastinal contour is unremarkable. No focal consolidation, pleural effusion, or pneumothorax identified. No convincing acute bony findings.",
+      "Minimal patchy bibasilar airspace opacities, XXXX atelectasis or evolving pneumonia. The heart pulmonary XXXX appear normal. Is minimal blunting of the pleural spaces, XXXX XXXX effusions.",
+      "Heart size is mildly enlarged. There are diffusely increased interstitial opacities bilaterally. No focal consolidation, pneumothorax, or pleural effusion. No acute bony abnormality.",
+      "Crowded bronchovascular markings in the hilar and perihilar region, right lower lung zones. Low lung volumes. No noncalcified pulmonary nodules seen. No pleural effusion or pneumothorax. No small heart size. There is a right diaphragmatic hump. The soft tissues seen in the left cardiophrenic XXXX, could represent an ectatic descending aorta or hiatal hernia. Visualized XXXX of the chest XXXX are within normal limits. Degenerative changes demonstrated within the visualized thoracic spine.",
+      "No stable cardiomegaly, without focal consolidation, pneumothorax, or pleural effusion. Stable right basilar calcified granuloma. No acute osseous abnormality identified.",
+      "The cardiac silhouette is borderline enlarged. Pulmonary vasculature is normal in caliber. Nipple shadows and dense breast tissue overlie the lung bases. The lungs are grossly clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings.",
+      "Interval performance of anterior cervical spinal fusion, XXXX intact without complicating features. There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate. No XXXX focal consolidations, pneumothorax, or pleural effusions. The visualized osseous structures demonstrate mild multilevel degenerative disc disease of the thoracolumbar spine, without acute osseous abnormality.",
+      "Heart size is mildly enlarged but stable.. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age.."
+    ],
+    "retrieved_image_ids": [
+      "3750_IM-1874-1001.dcm",
+      "3829_IM-1932-1001.dcm",
+      "1382_IM-0245-1001.dcm",
+      "1430_IM-0277-2001.dcm",
+      "3095_IM-1448-1001.dcm",
+      "3474_IM-1688-1001.dcm",
+      "1459_IM-0297-3001.dcm",
+      "806_IM-2340-0001-0002.dcm",
+      "612_IM-2199-1001.dcm",
+      "2465_IM-0997-1001.dcm"
+    ],
+    "findings": [
+      "Osseous structures are within normal limits for patient age",
+      "No convincing acute bony findings",
+      "There are diffusely increased interstitial opacities bilaterally",
+      "The soft tissues seen in the left cardiophrenic XXXX, could represent an ectatic descending aorta or hiatal hernia",
+      "Right pleural effusion is slightly increased in size",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "No focal consolidation, pneumothorax, or pleural effusion",
+      "Prominent interstitium is stable",
+      "Minimal patchy bibasilar airspace opacities, XXXX atelectasis or evolving pneumonia",
+      "The cardiac silhouette is borderline enlarged"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9597240686416626,
+      0.9549887180328369,
+      0.9544771909713745,
+      0.9540144205093384,
+      0.9530820250511169,
+      0.9511473178863525,
+      0.9509265422821045,
+      0.9499897956848145,
+      0.9497910737991333,
+      0.949306309223175
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Stable enlargement of the cardiac silhouette, lateral view interlobar fissural thickening. Interstitial opacities greatest in the central lungs and bases.",
+      "Increased interstitial lung changes with superimposed pulmonary edema. Cardiomegaly. Negative for effusion or pneumothorax. Degenerative changes of the thoracic spine.",
+      "There are patchy alveolar and interstitial opacities within the lung bases bilaterally representing an infectious etiology versus chronic lung disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac silhouette is enlarged. There are atherosclerotic calcifications of the aortic XXXX. There are degenerative changes throughout the thoracic spine.",
+      "The heart is enlarged. There is pulmonary vascular congestion with diffusely increased interstitial and mild patchy airspace opacities. The distribution XXXX pulmonary edema. There is no pneumothorax or large pleural effusion. There are no acute bony findings.",
+      "Stable enlargement of the cardiac silhouette, stable mediastinal contours. Increased interstitial markings in the central lungs and bases, right greater than left. XXXX opacity on the lateral view over the heart also present on the previous exam suggesting chronic subsegmental atelectasis or scarring. No definite pleural effusion seen.",
+      "The heart is large. In the interval, pulmonary venous engorgement has developed. Also, bibasilar interstitial infiltrates are present.",
+      "There is mild cardiomegaly. Aorta is heavily calcified and tortuous, consistent with atherosclerotic disease. There are diffuse increased interstitial opacities identified. This may be secondary to edema, or alternatively atypical infection. No large effusion or visualized pneumothorax. Osteopenia of the spine is identified.",
+      "Cardiomegaly. Interstitial opacities consistent with edema in the lower lobes. No pneumothorax. No large pleural effusion.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, XXXX chronic fungal. No pneumothorax.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiac silhouette is moderately enlarged with a cardiothoracic ratio of 16.2/24.7. Diffuse coarse interstitial opacity seen throughout the lungs with perihilar and lower lobe predominance. There is right greater than left bibasilar consolidation. There are small pleural effusions, right larger than left. No evidence of pneumothorax. Dense atherosclerotic calcification seen involving the thoracic and upper abdominal aorta.",
+      "Cardiomegaly is noted. No pleural effusions. No pneumothorax. There is perihilar prominence and interstitial opacification.",
+      "There is a focal area of opacity in the right midlung zone. This was not present on the recent prior study. There is prominence of the pulmonary markings throughout and there are small bilateral pleural effusions. The heart is not significantly enlarged. There is a prosthetic valve. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "Stable enlarged cardiac silhouette. Persistent bilateral lower lobe airspace disease, not significantly XXXX compared to prior. No pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions.",
+      "There are midline sternotomy XXXX and mediastinal clips consistent with prior CABG. The heart is enlarged with unfolding of the aorta. There is prominence of the interstitial markings with fluid in the fissures consistent with interstitial edema. There is no focal airspace opacity, large pleural effusion, or pneumothorax. There multilevel degenerative spine changes.",
+      "There is moderate cardiomegaly. There are bilateral interstitial opacities, increased since the previous exam. No focal airspace consolidation, pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.",
+      "Unchanged cardiomegaly. There is continued interstitial prominence bilaterally. Unchanged vascular appearance. There is patchy retrocardiac opacity. Negative for pneumothorax.",
+      "Cardiomegaly is present. There is interstitial pulmonary edema with the presence of XXXX B-lines. There is no pneumothorax. There is an oval, 17 mm nodular opacity projecting between the posterior left 5th and 6th ribs. There is a 10 mm nodular density projecting over the right posterior 4th rib. There is a XXXX posterior effusion. Normal mediastinal silhouette. T-spine osteophytes."
+    ],
+    "reranked_reports": [
+      "Stable enlargement of the cardiac silhouette, stable mediastinal contours. Increased interstitial markings in the central lungs and bases, right greater than left. XXXX opacity on the lateral view over the heart also present on the previous exam suggesting chronic subsegmental atelectasis or scarring. No definite pleural effusion seen.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiac silhouette is moderately enlarged with a cardiothoracic ratio of 16.2/24.7. Diffuse coarse interstitial opacity seen throughout the lungs with perihilar and lower lobe predominance. There is right greater than left bibasilar consolidation. There are small pleural effusions, right larger than left. No evidence of pneumothorax. Dense atherosclerotic calcification seen involving the thoracic and upper abdominal aorta.",
+      "Stable enlarged cardiac silhouette. Persistent bilateral lower lobe airspace disease, not significantly XXXX compared to prior. No pleural effusion or pneumothorax. No acute bony abnormality.",
+      "Stable enlargement of the cardiac silhouette, lateral view interlobar fissural thickening. Interstitial opacities greatest in the central lungs and bases.",
+      "Stable moderate cardiomegaly. Mediastinal contours are unchanged. Stable prominence of the central pulmonary vasculature with coarse central interstitial markings. Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax."
+    ],
+    "key_findings": [
+      "There are small pleural effusions, right larger than left",
+      "XXXX opacity on the lateral view over the heart also present on the previous exam suggesting chronic subsegmental atelectasis or scarring",
+      "Stable enlargement of the cardiac silhouette, lateral view interlobar fissural thickening",
+      "Mediastinal contours are unchanged",
+      "Dense atherosclerotic calcification seen involving the thoracic and upper abdominal aorta",
+      "Interstitial opacities greatest in the central lungs and bases",
+      "Stable enlarged cardiac silhouette",
+      "Decreased left basilar airspace disease",
+      "No acute bony abnormality",
+      "Increased interstitial markings in the central lungs and bases, right greater than left"
+    ],
+    "reranker_scores": [
+      2.7753968238830566,
+      0.8884902000427246,
+      0.8379223346710205,
+      0.576842188835144,
+      0.3160540461540222
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "interstitial markings",
+      "interstitial opacities",
+      "decreased",
+      "heart",
+      "pneumothorax",
+      "right larger",
+      "no focal consolidation",
+      "pleural effusion",
+      "size",
+      "osseous",
+      "minimal",
+      "mediastinal contours",
+      "left basilar",
+      "xxxx atelectasis",
+      "exam"
+    ],
+    "matched_concepts": [
+      "left basilic vein",
+      "interstitial",
+      "interstitial line sign",
+      "Exam Opened",
+      "focal enhancement",
+      "Pneumothorax",
+      "Hauteingangsdosis",
+      "maximum size",
+      "decreased",
+      "wall of heart",
+      "Pleuritis",
+      "Segment des anterioren Mediastinums",
+      "osseous",
+      "minimal"
+    ],
+    "related_terms": [
+      "Segment der Arteria rectalis media",
+      "nucleus interstitialis rostralis",
+      "Minimum",
+      "Pleuraraum",
+      "basilar view",
+      "Komplikation Pneumothorax",
+      "Mediastinaldrainage",
+      "Spannungspneumothorax",
+      "aortenbedingte Dysphagie",
+      "medium"
+    ],
+    "similarity_scores": {
+      "interstitial line sign": 0.6308390498161316,
+      "interstitial": 0.6962165832519531,
+      "decreased": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "Pneumothorax": 1.0000001192092896,
+      "maximum size": 0.6791355013847351,
+      "focal enhancement": 0.5852034091949463,
+      "Pleuritis": 0.7759748697280884,
+      "osseous": 0.9999999403953552,
+      "minimal": 1.0,
+      "Segment des anterioren Mediastinums": 0.5980044603347778,
+      "left basilic vein": 0.6726969480514526,
+      "Hauteingangsdosis": 0.49429816007614136,
+      "Exam Opened": 0.7396974563598633
+    }
+  },
+  "run_id": "4c46e7f1",
+  "time_taken": 10.43,
+  "agent_times": {
+    "agents_1_2_parallel": 0.11,
+    "agent3": 0.26,
+    "agent4": 9.95
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

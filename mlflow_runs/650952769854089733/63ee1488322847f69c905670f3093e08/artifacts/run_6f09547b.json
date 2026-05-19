@@ -1,0 +1,214 @@
+{
+  "summary": "Chronic bilateral emphysematous changes with stable mediastinal and hilar contours, and mild hyperinflation.",
+  "structured_output": {
+    "impression": "Chronic bilateral emphysematous changes with stable mediastinal and hilar contours, and mild hyperinflation.",
+    "key_findings": [
+      "Chronic bilateral emphysematous changes",
+      "Heart size within normal limits",
+      "Stable mediastinal and hilar contours",
+      "Mild hyperinflation",
+      "Right apical pleural-parenchymal irregularities compatible with scarring"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "contradiction",
+    "nli_score": 0.515,
+    "entity_overlap_score": 0.9132,
+    "combined_score": 0.6743,
+    "sentence_results": [
+      {
+        "sentence": "Chronic bilateral emphysematous changes with stable mediastinal and hilar contours, and mild hyperinflation",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.5107
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart size and cardiopulmonary silhouette is normal. There is no focal airspace opacity, pleural effusion, or pneumothorax. The obstruction are intact with mild degenerative change in the thoracic spine.",
+      "",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "There is scattered calcified granulomas. The lungs are otherwise grossly clear. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality.",
+      "The lungs are well-expanded and clear. No pleural effusion or pneumothorax is seen. The cardiomediastinal contour is normal. No acute osseous lesions are identified.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The cardiomediastinal silhouette is normal. Lungs are hyperexpanded but clear without evidence of effusion or infiltrate. There is a small right lower lobe calcified granuloma that is unchanged from prior examinations. No acute bony abnormality. No pneumothorax or pneumomediastinum.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "Lungs are clear bilaterally. Cardiac and mediastinal silhouettes are normal. Pulmonary vasculature is normal. No pneumothorax or pleural effusion. No acute bony abnormality."
+    ],
+    "retrieved_image_ids": [
+      "1891_IM-0580-1001.dcm",
+      "1913_IM-0595-1001.dcm",
+      "3114_IM-1462-1001.dcm",
+      "933_IM-2431-1001.dcm",
+      "537_IM-2143-1001.dcm",
+      "2081_IM-0713-1001.dcm",
+      "373_IM-1864-1001.dcm",
+      "197_IM-0631-1001.dcm",
+      "1966_IM-0629-1001.dcm",
+      "1574_IM-0374-1001.dcm"
+    ],
+    "findings": [
+      "The mediastinum is unremarkable",
+      "Heart and mediastinum normal",
+      "The heart is normal in size",
+      "No acute bony abnormality",
+      "There is scattered calcified granulomas",
+      "No pleural effusion or pneumothorax is seen",
+      "The heart size and cardiopulmonary silhouette is normal",
+      "No acute osseous lesions are identified",
+      "The lungs are otherwise grossly clear",
+      "Lungs are hyperexpanded but clear without evidence of effusion or infiltrate"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9701616168022156,
+      0.970157265663147,
+      0.9674215912818909,
+      0.9656261205673218,
+      0.9639798402786255,
+      0.9637067317962646,
+      0.9631185531616211,
+      0.9622960090637207,
+      0.9611403942108154,
+      0.9608784317970276
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable splenic artery embolism coils.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are grossly clear. Underlying emphysematous changes are noted.",
+      "Heart size is normal. No focal airspace disease. Emphysema. Bibasilar pleural scarring. No pneumothorax or effusion.",
+      "The heart size and pulmonary vascular appear within normal limits. The lungs appear hyperexpanded consistent with emphysema. Calcified lymph XXXX and granuloma are noted. No acute appearing focal airspace disease is seen. No pleural effusion or pneumothorax is noted.",
+      "Heart size and mediastinal contours are stable. Atherosclerotic calcifications of the aorta. Moderate severe hyperexpansion of the lungs and decreased peripheral vascular markings, consistent with emphysema. Stable biapical pleural-parenchymal scarring. Scattered granulomas. No abnormal airspace consolidation. No pneumothorax or pleural effusion.",
+      "Heart size is within normal limits. Emphysematous changes. Focal pleural thickening in the left apex is XXXX scarring. Atherosclerotic calcifications of the aortic XXXX. There is no focal infiltrate. No pneumothorax or pleural effusion.",
+      "The heart is normal in size. The mediastinum is unremarkable. Emphysematous changes are identified. The lungs are otherwise grossly clear.",
+      "The heart size and pulmonary vascularity appear within normal limits. There has been clearing of left base airspace opacities. The lungs now appear clear. No pneumothorax or pleural effusion is seen. The lungs appear hyperexpanded consistent with emphysema.",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study. There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study. There is no evidence of XXXX, focal airspace disease. There is no pneumothorax or pleural effusion. Heart size is normal.",
+      "Chronic-appearing XXXX opacities are unchanged and represent emphysema. Heart size is normal. No large pleural effusions. No pneumothorax. No focal airspace opacities.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are hyperinflated with XXXX XXXX opacities compatible with pleural-parenchymal scarring. There is no acute infiltrate or effusion.",
+      "The lungs are hyperexpanded. There is a large rounded lucency in the right upper lung, XXXX large emphysematous XXXX. There are XXXX biapical opacities, XXXX scarring. No focal airspace consolidation to suggest pneumonia. There is no pleural effusion. No pneumothorax. Normal heart size. There are minimal degenerative changes of the spine.",
+      "Cardiac silhouette and mediastinal contours are within this. There is no opacity. There is no pneumothorax. No large pleural effusion. Hyperlucent right apex with hyperinflation consistent with emphysematous changes.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. No pneumothorax.",
+      "The lungs are hyperexpanded consistent with emphysema. Pectus carinatum is noted. The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. Calcified granuloma are noted. Vascular calcification is noted.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is XXXX patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded. No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated.",
+      "The heart is normal in size. The mediastinum is unremarkable. XXXX scarring and emphysematous changes noted. The lungs are grossly clear.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are hyperexpanded. Scattered granuloma. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "Heart size and mediastinal contours appear within normal limits. Hyperinflated lungs with flattening of diaphragms, compatible with emphysema. No focal consolidation, pleural effusion or pneumothorax. No acute bony abnormality."
+    ],
+    "reranked_reports": [
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact. Stable splenic artery embolism coils.",
+      "Chronic bilateral emphysematous changes. The heart size and mediastinal silhouette are within normal limits for contour. The lungs are clear. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. No pneumothorax.",
+      "Heart size and mediastinal contours are stable. Atherosclerotic calcifications of the aorta. Moderate severe hyperexpansion of the lungs and decreased peripheral vascular markings, consistent with emphysema. Stable biapical pleural-parenchymal scarring. Scattered granulomas. No abnormal airspace consolidation. No pneumothorax or pleural effusion.",
+      "The lungs are hyperinflated with biapical pleural-parenchymal scarring and upward retraction of the XXXX, similar to the prior study. There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study. There is no evidence of XXXX, focal airspace disease. There is no pneumothorax or pleural effusion. Heart size is normal."
+    ],
+    "key_findings": [
+      "Stable splenic artery embolism coils",
+      "No pneumothorax or pleural effusions",
+      "Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring",
+      "Atherosclerotic calcifications of the aorta",
+      "No typical findings of pulmonary edema",
+      "No abnormal airspace consolidation",
+      "Chronic bilateral emphysematous changes",
+      "There are multiple reticular-nodular opacities in the upper lobes bilaterally which appear grossly stable from the prior study",
+      "There is no pneumothorax or pleural effusion",
+      "Moderate severe hyperexpansion of the lungs and decreased peripheral vascular markings, consistent with emphysema"
+    ],
+    "reranker_scores": [
+      5.809578895568848,
+      5.115501880645752,
+      4.832444190979004,
+      4.638485908508301,
+      3.7850897312164307
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "chronic bilateral",
+      "mediastinum",
+      "heart size",
+      "compatible",
+      "reticular-nodular",
+      "stable",
+      "right apical pleural-parenchymal",
+      "cardiopulmonary silhouette",
+      "splenic artery embolism",
+      "decreased",
+      "effusion",
+      "study",
+      "consistent with",
+      "lesions",
+      "moderate"
+    ],
+    "matched_concepts": [
+      "reticular",
+      "bilateral",
+      "left splenial artery",
+      "stable",
+      "material extrusion",
+      "test",
+      "complete",
+      "Region der Pleura parietalis",
+      "decreased",
+      "uncertain",
+      "moderate Sedierung",
+      "treated lesion",
+      "Mediastinum",
+      "chest mass",
+      "posterior surface of cardia of stomach"
+    ],
+    "related_terms": [
+      "nodular",
+      "medium",
+      "restrictive",
+      "Training",
+      "quantitative",
+      "apical",
+      "Shmoo-shaped heart",
+      "reticular enhancement",
+      "reduced",
+      "decubitus bilateral position"
+    ],
+    "similarity_scores": {
+      "bilateral": 0.7965709567070007,
+      "Mediastinum": 1.0,
+      "chest mass": 0.6114511489868164,
+      "complete": 0.4148152470588684,
+      "reticular": 0.7773475050926208,
+      "stable": 1.0,
+      "Region der Pleura parietalis": 0.6429430246353149,
+      "posterior surface of cardia of stomach": 0.5037978887557983,
+      "left splenial artery": 0.765277624130249,
+      "decreased": 1.0,
+      "material extrusion": 0.5952214002609253,
+      "test": 0.5612806081771851,
+      "uncertain": 0.5093076229095459,
+      "treated lesion": 0.658536434173584,
+      "moderate Sedierung": 0.6981436014175415
+    }
+  },
+  "run_id": "6f09547b",
+  "time_taken": 8.9,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.65,
+    "agent4": 7.84
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

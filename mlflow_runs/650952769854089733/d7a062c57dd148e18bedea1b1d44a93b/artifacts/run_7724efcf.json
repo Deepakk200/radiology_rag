@@ -1,0 +1,229 @@
+{
+  "summary": "No focal consolidation, pleural effusion, or pneumothorax identified. The lungs are clear and expanded. A vague lucency is present in left rib 7 anteriorly. No typical findings of pulmonary edema.",
+  "structured_output": {
+    "impression": "No focal consolidation, pleural effusion, or pneumothorax identified. The lungs are clear and expanded. A vague lucency is present in left rib 7 anteriorly. No typical findings of pulmonary edema.",
+    "key_findings": [
+      "No focal consolidation",
+      "No pleural effusion",
+      "No pneumothorax",
+      "Vague lucency in left rib 7 anteriorly"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8978,
+    "entity_overlap_score": 0.9386,
+    "combined_score": 0.9141,
+    "sentence_results": [
+      {
+        "sentence": "No focal consolidation, pleural effusion, or pneumothorax identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6238
+      },
+      {
+        "sentence": "The lungs are clear and expanded",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5493
+      },
+      {
+        "sentence": "A vague lucency is present in left rib 7 anteriorly",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6242
+      },
+      {
+        "sentence": "No typical findings of pulmonary edema",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.5978
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size within normal limits, stable mediastinal and hilar contours. Left hemidiaphragm eventration. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema.",
+      "The XXXX examination consists of frontal and lateral radiographs of the chest. The cardiomediastinal contours are within normal limits. [Pulmonary vascularity is within normal limits>]. No focal consolidation, pleural effusion, or pneumothorax identified. The visualized osseous structures and upper abdomen are unremarkable.",
+      "No focal lung consolidation. Heart size and pulmonary vascularity are within normal limits. No pneumothorax or pleural effusion. Osseous structures are grossly intact.",
+      "",
+      "",
+      "The cardiac silhouette, upper mediastinum and pulmonary vasculature are within normal limits. There is no acute air space infiltrate, pleural effusion or pneumothorax. The visualized osseous structures are intact.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax. Small rounded bilateral axillary densities not seen on the previous exam most suggestive of artifacts, healed right lateral 10th rib fracture noted..",
+      "The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Low left paraspinal/retrocrural adenopathy is present. This appears unchanged.",
+      "Heart size within normal limits. No focal airspace disease. No pneumothorax. No effusions. Multiple old right-sided rib fractures again noted."
+    ],
+    "retrieved_image_ids": [
+      "1711_IM-0469-4001.dcm",
+      "2542_IM-1053-1001.dcm",
+      "2020_IM-0668-1001.dcm",
+      "2063_IM-0700-1001.dcm",
+      "1198_IM-0132-1001.dcm",
+      "2902_IM-1306-4001.dcm",
+      "1365_IM-0237-1001.dcm",
+      "2314_IM-0889-1001.dcm",
+      "3077_IM-1438-1001.dcm",
+      "403_IM-2052-2001.dcm"
+    ],
+    "findings": [
+      "Low left paraspinal/retrocrural adenopathy is present",
+      "[Pulmonary vascularity is within normal limits>]",
+      "The visualized osseous structures and upper abdomen are unremarkable",
+      "No pleural effusion or pneumothorax is seen",
+      "The visualized osseous structures are intact",
+      "No focal airspace disease",
+      "Left hemidiaphragm eventration",
+      "Small rounded bilateral axillary densities not seen on the previous exam most suggestive of artifacts, healed right lateral 10th rib fracture noted",
+      "Multiple old right-sided rib fractures again noted",
+      "No focal consolidation, pleural effusion, or pneumothorax identified"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.970354437828064,
+      0.9700069427490234,
+      0.9694287180900574,
+      0.9681399464607239,
+      0.9664380550384521,
+      0.9664298892021179,
+      0.9662601947784424,
+      0.9662202596664429,
+      0.9653095602989197,
+      0.9652591347694397
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The parenchymal scar in the left lower lobe is unchanged in the interval. No XXXX infiltrates or masses in the lungs. Heart and mediastinum are normal.",
+      "Calcified granulomata are present in the right middle lobe and right upper lobe. These are unchanged since the previous examination. Both lungs are free of active infiltrates. Heart size normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified right upper lobe nodule. Heart and mediastinum normal.",
+      "Both lungs are clear and expanded. An old calcified granuloma is present in the left upper lobe. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.",
+      "Lungs are free of infiltrates. However, in the left lower lobe there is a 1 cm diameter nodule that is not calcified. The right lung is clear. The heart, XXXX, and mediastinum are normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.",
+      "In the interval, a 2 cm diameter nodule has developed in the posterior segment of the left lower lobe. It is not calcified. No other infiltrates or masses in the lungs. Heart and pulmonary XXXX are normal. XXXX are normal.",
+      "The lungs appear clear. There is a calcified granuloma in the right lung base and calcified right hilar lymph XXXX. This was seen well on prior XXXX. There are no suspicious appearing pulmonary nodules or masses. Heart and pulmonary XXXX appear normal. The pleural spaces are clear. Mediastinal contours are normal.",
+      "There are numerous surgical clips at the thoracic inlet. Small areas of XXXX scarring are seen in the left base. The lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "There are numerous surgical clips at the thoracic inlet. Small areas of XXXX scarring are seen in the left base. The lungs are otherwise clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There are calcified left hilar lymph XXXX. The heart and mediastinum are normal. The skeletal structures are notable for an old apparent fracture at T12-L1 or congenital fusion unchanged from the prior study.",
+      "2 images. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib. Otherwise, the lungs are clear. No pleural effusion or pneumothorax. Heart size is normal. Critical result notification documented through Primordial.",
+      "Heart size is normal and cardiomediastinal silhouette is normal. There are scattered calcified granulomas throughout both lung XXXX. Lungs are clear bilaterally otherwise. No bony or soft tissue abnormalities.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. There are calcified mediastinal perihilar pulmonary nodules consistent with sequela of old granulomatous infection. No acute lung infiltrates. Aortic XXXX appear unremarkable. There is no effusion or pneumothorax.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No pleural air collections. Heart and mediastinum normal. A vague lucency is present in left rib 7 anteriorly.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures show several old rib fractures unchanged in the prior study on the left.",
+      "The lungs and pleural spaces show no acute abnormality. Stable right lower lobe calcified granulomas. Thin XXXX lingular scar, unchanged. Heart size and pulmonary vascularity within normal limits. Surgical clips are visualized in the right upper quadrant.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum unremarkable. No change in the mediastinal surgical clips.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. No change right anterior soft tissue surgical clips. Configuration of breast shadows on the PA view suggests prior right lumpectomy."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified right upper lobe nodule. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No pleural air collections. Heart and mediastinum normal. A vague lucency is present in left rib 7 anteriorly.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum unremarkable. No change in the mediastinal surgical clips."
+    ],
+    "key_findings": [
+      "No change in the small calcified granuloma in the right upper lobe",
+      "No change in the mediastinal surgical clips",
+      "A vague lucency is present in left rib 7 anteriorly",
+      "Both lungs are clear and expanded",
+      "No change in the small calcified right upper lobe nodule",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "Heart and mediastinum normal",
+      "No pleural air collections",
+      "Heart and mediastinum unremarkable",
+      "No change in a small calcified right apical granuloma"
+    ],
+    "reranker_scores": [
+      5.782314300537109,
+      5.762385368347168,
+      5.713349342346191,
+      5.571318626403809,
+      5.242466926574707
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "mediastinum normal no",
+      "intact",
+      "no change",
+      "densities",
+      "lungs",
+      "paraspinal/retrocrural adenopathy",
+      "visualized",
+      "multiple old",
+      "bilateral",
+      "heart",
+      "rib fracture",
+      "small calcified right upper lobe nodule",
+      "exam",
+      "mediastinum",
+      "right upper lobe no change"
+    ],
+    "matched_concepts": [
+      "intact",
+      "Mediastinum",
+      "change",
+      "Barton fracture",
+      "imaging visualization device",
+      "left occipital lobe",
+      "Exam Opened",
+      "Rechte Paraspinallinie",
+      "left parietal lobe proper",
+      "density",
+      "white lung",
+      "age appropriate",
+      "bilateral",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "paraspinal",
+      "Exam Markup",
+      "few",
+      "contralateral",
+      "comminuted fracture",
+      "left limbic lobe",
+      "equal density",
+      "decubitus bilateral position",
+      "ExamCancelled",
+      "fractured"
+    ],
+    "similarity_scores": {
+      "Mediastinum": 1.0,
+      "intact": 1.0000001192092896,
+      "change": 0.808425784111023,
+      "density": 0.8733077049255371,
+      "white lung": 0.7236806154251099,
+      "Rechte Paraspinallinie": 0.6222502589225769,
+      "imaging visualization device": 0.5424134731292725,
+      "age appropriate": 0.4563125967979431,
+      "bilateral": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "Barton fracture": 0.6672704219818115,
+      "left occipital lobe": 0.6255601048469543,
+      "Exam Opened": 0.7396974563598633,
+      "left parietal lobe proper": 0.7228495478630066
+    }
+  },
+  "run_id": "7724efcf",
+  "time_taken": 9.97,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.53,
+    "agent4": 8.99
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

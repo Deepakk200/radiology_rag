@@ -1,0 +1,238 @@
+{
+  "summary": "No pneumothorax or pleural effusion is identified. The heart size is normal. Lungs are clear. Bony structures are within normal limits. Cardiomediastinal silhouette and pulmonary vasculature are stable and within normal limits.",
+  "structured_output": {
+    "impression": "No pneumothorax or pleural effusion is identified. The heart size is normal. Lungs are clear. Bony structures are within normal limits. Cardiomediastinal silhouette and pulmonary vasculature are stable and within normal limits.",
+    "key_findings": [
+      "No pneumothorax",
+      "No pleural effusion",
+      "Normal heart size",
+      "Clear lungs",
+      "Normal bony structures"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.5707,
+    "entity_overlap_score": 0.9314,
+    "combined_score": 0.715,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or pleural effusion is identified",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7514
+      },
+      {
+        "sentence": "The heart size is normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7154
+      },
+      {
+        "sentence": "Lungs are clear",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7293
+      },
+      {
+        "sentence": "Bony structures are within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7804
+      },
+      {
+        "sentence": "Cardiomediastinal silhouette and pulmonary vasculature are stable and within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7935
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Lungs are clear. There is no pneumothorax or pleural effusion. The heart and mediastinum are within normal limits. Bony structures are intact.",
+      "No pleural effusion, pneumothorax or focal airspace opacities. Cardiomediastinal silhouette is within normal limits. The trachea is midline. No free subdiaphragmatic air. The included osseous structures are grossly intact.",
+      "Lungs are clear. There is no pneumothorax or pleural effusion. The heart and mediastinum are within normal limits. Bony structures are intact.",
+      "Cardiomediastinal silhouette and pulmonary vasculature are stable and within normal limits. Lungs are clear. No pneumothorax or pleural effusion. No acute osseous findings.",
+      "Heart XXXX, mediastinum, XXXX, bony structures and lung XXXX are unremarkable.",
+      "",
+      "3 images. Heart size and pulmonary vascular engorgement appear within limits of normal. Mediastinal contour is unremarkable. No focal consolidation, pleural effusion, or pneumothorax identified. No convincing acute bony findings.",
+      "The heart is normal in size and contour. There is no mediastinal widening. The lungs are clear bilaterally. No large pleural effusion or pneumothorax. Mild dextro curvature of the thoracic spine, possibly positional.",
+      "Cardiac size, mediastinal contour, and pulmonary vascularity are within normal limits. No focal consolidation, suspicious pulmonary opacity, pleural effusion, or pneumothorax. The visualized osseous structures appear intact.",
+      "Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "retrieved_image_ids": [
+      "425_IM-2068-1001.dcm",
+      "708_IM-2271-1001.dcm",
+      "3837_IM-1939-1001.dcm",
+      "142_IM-0267-1001.dcm",
+      "1092_IM-0063-1001.dcm",
+      "480_IM-2104-1001.dcm",
+      "1643_IM-0421-1001.dcm",
+      "2986_IM-1374-3001.dcm",
+      "3136_IM-1475-1001.dcm",
+      "100_IM-0002-1001.dcm"
+    ],
+    "findings": [
+      "The trachea is midline",
+      "No convincing acute bony findings",
+      "The lungs are clear bilaterally",
+      "No focal consolidation, pleural effusion, or pneumothorax identified",
+      "Bony structures are intact",
+      "No acute osseous findings",
+      "The heart is normal in size and contour",
+      "Heart and mediastinum normal",
+      "Heart size and pulmonary vascular engorgement appear within limits of normal",
+      "Both lungs are clear and expanded"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9792526960372925,
+      0.9787624478340149,
+      0.9760063290596008,
+      0.9750813841819763,
+      0.9747010469436646,
+      0.9746189117431641,
+      0.9735046625137329,
+      0.9734413623809814,
+      0.9732128381729126,
+      0.9731848239898682
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The previously seen right-sided PICC has been removed. The heart size is normal. Lungs are clear. There is no pneumothorax or large pleural effusion. Bony structures are within normal limits.",
+      "Heart size within normal limits. Cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. No focal consolidations. No pleural effusions. Bony structures are intact.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is a small calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "No pneumothorax, pleural effusion , or focal airspace disease. Heart size within normal limits. Cardiomediastinal silhouette is clear. Bony structures appear intact.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. There is calcified granuloma in the left lingula. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Mild degenerative change is seen within the midthoracic spine. There is no visible free intraperitoneal air under the diaphragm.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There is redemonstration of a calcified granuloma within the left upper lobe. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm."
+    ],
+    "reranked_reports": [
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. Lungs are clear. There is no pleural line to suggest pneumothorax or costophrenic XXXX blunting to suggest large pleural effusion. Bony structures are within normal limits.",
+      "The previously seen right-sided PICC has been removed. The heart size is normal. Lungs are clear. There is no pneumothorax or large pleural effusion. Bony structures are within normal limits.",
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm."
+    ],
+    "key_findings": [
+      "No visible pneumothorax",
+      "There is no pneumothorax or large pleural effusion",
+      "The heart size is normal",
+      "The lungs are free of any focal infiltrates",
+      "The mediastinal contour is within normal limits",
+      "The XXXX are grossly normal",
+      "The previously seen right-sided PICC has been removed",
+      "Bony structures are within normal limits",
+      "There is no visible free intraperitoneal air under the diaphragm",
+      "There are no nodules or masses"
+    ],
+    "reranker_scores": [
+      8.994556427001953,
+      8.994556427001953,
+      8.994556427001953,
+      6.764969825744629,
+      5.731401443481445
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "midline",
+      "identified",
+      "heart",
+      "heart size",
+      "pneumothorax",
+      "nodules",
+      "contour heart",
+      "bony structures",
+      "no focal consolidation",
+      "masses",
+      "trachea",
+      "pleural effusion",
+      "size",
+      "mediastinum normal",
+      "focal infiltrates"
+    ],
+    "matched_concepts": [
+      "focal enhancement",
+      "Pneumothorax",
+      "branch of facial artery",
+      "bony structure of thorax",
+      "Vena trachealis",
+      "focal",
+      "maximum size",
+      "wall of heart",
+      "male",
+      "nodular",
+      "chest mass",
+      "Pleuritis",
+      "Mediastinum",
+      "mid-level",
+      "Masse"
+    ],
+    "related_terms": [
+      "present",
+      "focal enhancement",
+      "ventricular volume",
+      "irregular mass",
+      "Tracheostomietubus",
+      "Pleuraraum",
+      "double contour sign",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax",
+      "Mediastinum testis"
+    ],
+    "similarity_scores": {
+      "mid-level": 0.6091389060020447,
+      "male": 0.48393750190734863,
+      "wall of heart": 0.6370670795440674,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "nodular": 0.7479239702224731,
+      "branch of facial artery": 0.5944663882255554,
+      "bony structure of thorax": 0.7584715485572815,
+      "focal enhancement": 0.5852034091949463,
+      "Masse": 0.6663259267807007,
+      "Vena trachealis": 0.817867636680603,
+      "Pleuritis": 0.7759748697280884,
+      "maximum size": 0.6791355013847351,
+      "Mediastinum": 0.7641913890838623,
+      "focal": 0.7220609188079834
+    }
+  },
+  "run_id": "c76b99ea",
+  "time_taken": 9.51,
+  "agent_times": {
+    "agents_1_2_parallel": 0.13,
+    "agent3": 0.25,
+    "agent4": 9.02
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

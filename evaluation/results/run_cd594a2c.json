@@ -1,0 +1,225 @@
+{
+  "summary": "There is stable cardiomegaly with persistent bibasilar opacities suggestive of atelectasis and/or infiltrate. No focal consolidations, pneumothorax, or pleural effusions are identified. Mild multilevel degenerative disc disease of the thoracolumbar spine is noted without acute osseous abnormality.",
+  "structured_output": {
+    "impression": "There is stable cardiomegaly with persistent bibasilar opacities suggestive of atelectasis and/or infiltrate. No focal consolidations, pneumothorax, or pleural effusions are identified. Mild multilevel degenerative disc disease of the thoracolumbar spine is noted without acute osseous abnormality.",
+    "plain_english": "Your heart is a bit larger than normal, and there are some areas in your lungs that look a bit cloudy. This could be due to air pockets or fluid buildup, but there's no sign of infection or pneumonia. You also have some wear and tear on your spine, which is common as we age.",
+    "key_findings": [
+      "Stable cardiomegaly",
+      "Persistent bibasilar opacities",
+      "Mild multilevel degenerative disc disease of the thoracolumbar spine"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5225,
+    "entity_overlap_score": 0.9506,
+    "combined_score": 0.6937,
+    "sentence_results": [
+      {
+        "sentence": "There is stable cardiomegaly with persistent bibasilar opacities suggestive of atelectasis and/or infiltrate",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4196
+      },
+      {
+        "sentence": "No focal consolidations, pneumothorax, or pleural effusions are identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.6492
+      },
+      {
+        "sentence": "Mild multilevel degenerative disc disease of the thoracolumbar spine is noted without acute osseous abnormality",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5296
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Normal heart size. Clear lungs without pneumothorax or pleural effusion.",
+      "Interval performance of anterior cervical spinal fusion, XXXX intact without complicating features. There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate. No XXXX focal consolidations, pneumothorax, or pleural effusions. The visualized osseous structures demonstrate mild multilevel degenerative disc disease of the thoracolumbar spine, without acute osseous abnormality.",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view. No definite pleural effusion seen, no typical findings of pulmonary edema. Considering differences in technical factors XXXX stable cardiomediastinal silhouette with normal heart size.",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view. No definite pleural effusion seen, no typical findings of pulmonary edema. Considering differences in technical factors XXXX stable cardiomediastinal silhouette with normal heart size.",
+      "Right subclavian catheter, distal tip posterior to the head of the clavicle, the level of the subclavian vein. Low lung volumes. No pleural effusion. Left lower lobe airspace disease, XXXX atelectasis. Cardiomediastinal size is within normal limits. Pulmonary vasculature is normal . XXXX XXXX intact.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "Heart size upper limits of normal. Low lung volumes with mild bronchovascular crowding and right basilar airspace disease. No pneumothorax or effusions.",
+      "There are low lung volumes with bronchovascular crowding. There is patchy left lower lobe airspace disease. There are XXXX opacities in the right mid lung, XXXX subsegmental atelectasis. No significant pleural effusion. No pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification.",
+      "Frontal and lateral views of the chest with overlying external cardiac monitor leads show normal size and configuration of the cardiac silhouette. Normal pulmonary vasculature and central airways. There is interstitial prominence and is basilar patchy air space opacity. No focal airspace consolidation or pleural effusion.",
+      "Right dual-lumen internal jugular central venous catheter seen with tip overlying the cavoatrial junction. Heart size at the upper limits of normal. Low lung volumes with bronchovascular crowding. Patchy bibasilar air airspace opacities right greater than left. No visualized pneumothorax. Prominence of the mediastinum consistent with history of sarcoid."
+    ],
+    "retrieved_image_ids": [
+      "1205_IM-0138-1001.dcm",
+      "612_IM-2199-1001.dcm",
+      "1015_IM-0001-1001.dcm",
+      "1015_IM-0013-1001.dcm",
+      "2062_IM-0699-0001-0001.dcm",
+      "1508_IM-0330-1001.dcm",
+      "1171_IM-0116-1001.dcm",
+      "3411_IM-1649-0001-0001.dcm",
+      "2239_IM-0836-1001.dcm",
+      "601_IM-2192-1001.dcm"
+    ],
+    "findings": [
+      "Heart size upper limits of normal",
+      "There is interstitial prominence and is basilar patchy air space opacity",
+      "Prominence of the mediastinum consistent with history of sarcoid",
+      "Right dual-lumen internal jugular central venous catheter seen with tip overlying the cavoatrial junction",
+      "Considering differences in technical factors XXXX stable cardiomediastinal silhouette with normal heart size",
+      "There are low lung volumes with bronchovascular crowding",
+      "Heart size is within normal limits",
+      "No significant pleural effusion",
+      "Streaky and patchy bibasilar opacities, triangular density projected over the heart on the lateral view",
+      "Right subclavian catheter, distal tip posterior to the head of the clavicle, the level of the subclavian vein"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9013680219650269,
+      0.8985716104507446,
+      0.8969056606292725,
+      0.8969056606292725,
+      0.8957075476646423,
+      0.8948177099227905,
+      0.8893581628799438,
+      0.8892671465873718,
+      0.8858467936515808,
+      0.8851578831672668
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Interval performance of anterior cervical spinal fusion, XXXX intact without complicating features. There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate. No XXXX focal consolidations, pneumothorax, or pleural effusions. The visualized osseous structures demonstrate mild multilevel degenerative disc disease of the thoracolumbar spine, without acute osseous abnormality.",
+      "There is mild cardiomegaly. Pulmonary vasculature is normal in caliber. There are mild XXXX opacities bilaterally, favoring scar or atelectasis. The lungs are otherwise clear. There is no pneumothorax or pleural effusion. No acute, displaced rib fractures are demonstrated. Visualized vertebral body XXXX are grossly intact.",
+      "There are T-spine osteophytes. There calcified costochondral cartilages. There is loss of disc XXXX of a midthoracic vertebral body. There are streaky opacities in both lung bases which may represent atelectasis or scarring. No pneumothorax. The heart is borderline enlarged.",
+      "Cardiomegaly is present. The pulmonary vascularity appears within normal limits. Some scattered XXXX opacities are present whose appearance XXXX scarring or atelectasis. No focal airspace disease is seen. No pleural effusion is noted. No pneumothorax is identified. The left hemidiaphragm is elevated. Scoliosis is present involving the lumbar spine. There has been previous surgical resection of the left 6th rib.",
+      "XXXX XXXX and lateral chest examination was obtained. There is enlarged heart silhouette. Decreased lung volumes. Lungs demonstrate bibasilar airspace opacities better visualized on lateral view. There is no effusion or pneumothorax. Degenerative changes of the bilateral XXXX.",
+      "There are XXXX opacities within both lung bases, XXXX representing atelectasis. Heart size is upper limits of normal. No pneumothorax. No pneumothorax.",
+      "There are postoperative changes of sternotomy and CABG. There is stable mild cardiomegaly. There are scattered XXXX of subsegmental atelectasis, decreased from the prior chest radiograph. No focal airspace consolidation. No pleural effusion or pneumothorax. There are minimal degenerative changes of the spine.",
+      "There is mild cardiomegaly. The thoracic aorta is tortuous. Lung volumes are low with asymmetric elevation of the right hemidiaphragm. There is platelike atelectasis in the right midlung along with bibasilar airspace disease, either atelectasis or infiltrate. No pneumothorax.",
+      "The heart size is normal. The mediastinal contour is within normal limits. Low lung volumes and bronchovascular crowding. Mild bibasilar opacities, XXXX atelectasis. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Stable degenerative change throughout the thoracic spine. Stable thoracolumbar retrolisthesis. There is no visible free intraperitoneal air under the diaphragm.",
+      "There is stable, mild enlargement of the cardiac silhouette. Stable mediastinal silhouette. There are low lung volumes with bronchovascular crowding. Scattered XXXX opacities in the right lung base XXXX representing foci of subsegmental atelectasis with scattered airspace opacities in the medial left lower lobe. No pneumothorax. No pleural effusion. Degenerative changes of the thoracic spine possibly consistent with DISH.",
+      "Heart size moderately enlarged. Mild left costophrenic XXXX blunting. Streaky and patchy bibasilar opacities, left greater than right. Right hemidiaphragm eventration noted. No typical findings of pulmonary edema.",
+      "XXXX opacities in the lung bases are slightly worse XXXX compared to prior study. Lung volumes are low. Heart size and pulmonary XXXX are normal. There no focal airspace opacities to suggest pneumonia. The patient is status post XXXX sternotomy. There calcifications of the thoracic aorta.",
+      "Overall low lung volumes. Lungs are grossly clear. Pleural thickening along the inferior left lateral chest. This appears relatively stable compared to the prior examination. No pleural effusions or pneumothoraces. cardiomegaly. Degenerative changes in the spine.",
+      "Patchy interstitial infiltrates have developed in both lower lobes. Both costophrenic XXXX are blunted. Aorta is somewhat tortuous, with the heart size is normal. Pulmonary XXXX are normal.",
+      "There is a right PICC with tip overlying the right brachiocephalic vein. The cardiac silhouette is enlarged. No overt pulmonary edema. There are streaky bibasilar opacities. No large pleural effusion. The right hemidiaphragm is elevated. No pneumothorax is identified. There are degenerative changes of the spine. Bilateral surgical clips are noted.",
+      "Minimal patchy bibasilar airspace opacities, XXXX atelectasis or evolving pneumonia. The heart pulmonary XXXX appear normal. Is minimal blunting of the pleural spaces, XXXX XXXX effusions.",
+      "Stable enlargement of the cardiac silhouette, stable mediastinal and hilar contours, surgical clips and CABG markers. Stable XXXX densities in the left base compatible with scarring or chronic subsegmental atelectasis. No focal alveolar consolidation, no definite pleural effusion seen. Right hilar calcifications suggest a previous granulomatous process. No typical findings of pulmonary edema.",
+      "Normal heart size. Bibasilar patchy opacities, left greater than right. No pneumothorax or large pleural effusions. Left-sided subclavian central venous catheter with tip in the right atrium. No significant pulmonary edema. Low lung volumes. Exaggeration of the thoracic kyphosis with evidence of lower thoracic vertebral body the deep opacities. Multiple mild vertebral body wedge deformities in the mid thoracic spine. Moderate degenerative changes of the thoracic spine. Multiple bilateral rib fractures, some of which appear old. Interval XXXX deformity of the vertebral body XXXX XXXX the level of the two vertebroplasty XXXX.",
+      "Frontal and lateral views of the chest show an unchanged cardiomediastinal silhouette. Right-sided aortic XXXX. Normal mediastinal contour, pulmonary XXXX and vasculature, central airways and aeration of the lungs. There is right basal XXXX patchy opacity and bibasal atelectasis or scarring. There is no pleural effusion or pneumothorax. Right apical calcified granuloma noted.",
+      "There are low lung volumes with bronchovascular crowding. There is patchy left lower lobe airspace disease. There are XXXX opacities in the right mid lung, XXXX subsegmental atelectasis. No significant pleural effusion. No pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification."
+    ],
+    "reranked_reports": [
+      "Interval performance of anterior cervical spinal fusion, XXXX intact without complicating features. There is stable cardiomegaly, with persistent bibasilar opacities XXXX atelectasis and/or infiltrate. No XXXX focal consolidations, pneumothorax, or pleural effusions. The visualized osseous structures demonstrate mild multilevel degenerative disc disease of the thoracolumbar spine, without acute osseous abnormality.",
+      "The heart size is normal. The mediastinal contour is within normal limits. Low lung volumes and bronchovascular crowding. Mild bibasilar opacities, XXXX atelectasis. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Stable degenerative change throughout the thoracic spine. Stable thoracolumbar retrolisthesis. There is no visible free intraperitoneal air under the diaphragm.",
+      "Normal heart size. Bibasilar patchy opacities, left greater than right. No pneumothorax or large pleural effusions. Left-sided subclavian central venous catheter with tip in the right atrium. No significant pulmonary edema. Low lung volumes. Exaggeration of the thoracic kyphosis with evidence of lower thoracic vertebral body the deep opacities. Multiple mild vertebral body wedge deformities in the mid thoracic spine. Moderate degenerative changes of the thoracic spine. Multiple bilateral rib fractures, some of which appear old. Interval XXXX deformity of the vertebral body XXXX XXXX the level of the two vertebroplasty XXXX.",
+      "There are low lung volumes with bronchovascular crowding. There is patchy left lower lobe airspace disease. There are XXXX opacities in the right mid lung, XXXX subsegmental atelectasis. No significant pleural effusion. No pneumothorax. Heart size is within normal limits. There is aortic atherosclerotic vascular calcification.",
+      "There is mild cardiomegaly. Pulmonary vasculature is normal in caliber. There are mild XXXX opacities bilaterally, favoring scar or atelectasis. The lungs are otherwise clear. There is no pneumothorax or pleural effusion. No acute, displaced rib fractures are demonstrated. Visualized vertebral body XXXX are grossly intact."
+    ],
+    "key_findings": [
+      "No significant pulmonary edema",
+      "Interval XXXX deformity of the vertebral body XXXX XXXX the level of the two vertebroplasty XXXX",
+      "There are low lung volumes with bronchovascular crowding",
+      "Moderate degenerative changes of the thoracic spine",
+      "Heart size is within normal limits",
+      "Multiple mild vertebral body wedge deformities in the mid thoracic spine",
+      "No significant pleural effusion",
+      "The heart size is normal",
+      "Pulmonary vasculature is normal in caliber",
+      "There is no pneumothorax or pleural effusion"
+    ],
+    "reranker_scores": [
+      2.8890345096588135,
+      0.9883702993392944,
+      0.9122685790061951,
+      0.8156547546386719,
+      0.2434704303741455
+    ],
+    "note": "image_fallback"
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "heart size",
+      "normal heart size",
+      "consistent with",
+      "deformities",
+      "caliber",
+      "subclavian vein",
+      "level",
+      "streaky",
+      "head",
+      "pulmonary edema",
+      "sarcoid",
+      "basilar patchy",
+      "interstitial",
+      "vertebral body",
+      "posterior"
+    ],
+    "matched_concepts": [
+      "head artery",
+      "Bankart deformity",
+      "10-19 mm",
+      "left subclavian vein",
+      "edema",
+      "H vertebra",
+      "ventricular volume",
+      "interstitial",
+      "chest mass",
+      "basilar view",
+      "mid-level",
+      "posterior",
+      "Sarkoidose",
+      "Fatty-streak",
+      "uncertain"
+    ],
+    "related_terms": [
+      "InterpStarted",
+      "L5 vertebral body",
+      "lower",
+      "persistent",
+      "round",
+      "Posteriore Junktionslinie",
+      "basilic vein",
+      "Madelung deformity",
+      "Sulcus basilaris",
+      "Sarkom"
+    ],
+    "similarity_scores": {
+      "chest mass": 0.6114511489868164,
+      "ventricular volume": 0.5436204671859741,
+      "uncertain": 0.5093076229095459,
+      "Bankart deformity": 0.5623978972434998,
+      "10-19 mm": 0.5399792194366455,
+      "left subclavian vein": 0.9120212197303772,
+      "mid-level": 0.6970118284225464,
+      "Fatty-streak": 0.6551397442817688,
+      "head artery": 0.6171345710754395,
+      "edema": 0.7260352373123169,
+      "Sarkoidose": 0.6971704959869385,
+      "basilar view": 0.6576284766197205,
+      "interstitial": 1.0000001192092896,
+      "H vertebra": 0.8555341958999634,
+      "posterior": 1.0000001192092896
+    }
+  },
+  "run_id": "cd594a2c",
+  "time_taken": 15.7,
+  "agent_times": {
+    "agents_1_2_parallel": 3.5,
+    "agent3": 1.82,
+    "agent4": 4.33
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

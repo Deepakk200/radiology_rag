@@ -1,0 +1,143 @@
+{
+  "summary": "No focal airspace consolidation or ground-glass opacification is identified in the lungs. The heart and mediastinum appear normal. No evidence of pleural effusion or pneumothorax is seen. The detected conditions are consistent with No Finding.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation or ground-glass opacification is identified in the lungs. The heart and mediastinum appear normal. No evidence of pleural effusion or pneumothorax is seen. The detected conditions are consistent with No Finding.",
+    "plain_english": "The lungs look normal and healthy. There are no signs of pneumonia or infection in the lungs. The heart and the area in the middle of the chest (called the mediastinum) also look normal. Everything appears to be in good working order.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No ground-glass opacification",
+      "Heart and mediastinum normal"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.9345,
+    "entity_overlap_score": 0.8931,
+    "combined_score": 0.9179,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation or ground-glass opacification is identified in the lungs",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9155
+      },
+      {
+        "sentence": "The heart and mediastinum appear normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9366
+      },
+      {
+        "sentence": "No evidence of pleural effusion or pneumothorax is seen",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8385
+      },
+      {
+        "sentence": "The detected conditions are consistent with No Finding",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.9051
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Lung volumes are XXXX. XXXX opacities are present in the angulate. No focal infiltrates. Heart size normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No pleural air collections. Heart and mediastinum normal. A vague lucency is present in left rib 7 anteriorly.",
+      "Lungs are XXXX. XXXX opacities are present in the left lung base. Heart size normal. Mediastinum normal.",
+      "The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.",
+      "No change lung XXXX. XXXX opacities are present in the right lower lobe. No focal infiltrates. Heart and mediastinum are unremarkable. Aorta normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified right upper lobe nodule. Heart and mediastinum normal.",
+      "2 images. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib. Otherwise, the lungs are clear. No pleural effusion or pneumothorax. Heart size is normal. Critical result notification documented through Primordial.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum unremarkable. No change in the mediastinal surgical clips.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "reranked_reports": [
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    ],
+    "key_findings": [
+      "Heart and mediastinum normal",
+      "The heart and lungs have XXXX XXXX in the interval",
+      "Both lungs are clear and expanded"
+    ],
+    "reranker_scores": [
+      -11.228412628173828,
+      -11.228412628173828,
+      -11.228412628173828,
+      -11.228412628173828,
+      -11.228412628173828
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "lungs",
+      "xxxx xxxx",
+      "interval",
+      "heart",
+      "mediastinum normal"
+    ],
+    "matched_concepts": [
+      "white lung",
+      "continuous",
+      "Mediastinum",
+      "Xanthom",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "Mediastinum testis",
+      "left area X",
+      "Segment C1",
+      "increasing",
+      "Lungenhilus",
+      "Aorta",
+      "Lunge",
+      "Xenetix",
+      "hinteres Mediastinum",
+      "egg-on-its-side heart"
+    ],
+    "similarity_scores": {
+      "white lung": 0.7236806154251099,
+      "Xanthom": 0.47838646173477173,
+      "continuous": 0.4565761089324951,
+      "wall of heart": 0.6370670795440674,
+      "Mediastinum": 0.7641913890838623
+    }
+  },
+  "run_id": "33c8a966",
+  "time_taken": 3.76,
+  "agent_times": {
+    "agents_1_2_parallel": 0.79,
+    "agent3": 0.29,
+    "agent4": 1.12
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

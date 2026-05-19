@@ -1,0 +1,65 @@
+{
+  "summary": "No focal airspace consolidation or ground-glass opacification is identified. No evidence of pleural effusion or pneumothorax is observed. The lung fields appear normal.",
+  "structured_output": {
+    "impression": "No focal airspace consolidation or ground-glass opacification is identified. No evidence of pleural effusion or pneumothorax is observed. The lung fields appear normal.",
+    "plain_english": "There are no signs of pneumonia or infection in the lungs. We also didn't see any fluid in the space between the lungs and the chest wall, or any air leaks in the lungs. Everything looks normal in the lungs.",
+    "key_findings": [
+      "No focal airspace consolidation",
+      "No ground-glass opacification",
+      "No pleural effusion",
+      "No pneumothorax"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "DIRECT_REPORT"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.94,
+    "entity_overlap_score": 0.726,
+    "combined_score": 0.8544,
+    "sentence_results": [
+      {
+        "sentence": "No focal airspace consolidation or ground-glass opacification is identified",
+        "is_faithful": true,
+        "label": "contradiction",
+        "score": 0.8429
+      },
+      {
+        "sentence": "No evidence of pleural effusion or pneumothorax is observed",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7443
+      },
+      {
+        "sentence": "The lung fields appear normal",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9001
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": null,
+  "text": null,
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [],
+    "matched_concepts": [],
+    "related_terms": [],
+    "similarity_scores": {}
+  },
+  "run_id": "cd1fd60a",
+  "time_taken": 4.99,
+  "agent_times": {
+    "agents_1_2_parallel": 0.96,
+    "agent3": 0.01,
+    "agent4": 2.19
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

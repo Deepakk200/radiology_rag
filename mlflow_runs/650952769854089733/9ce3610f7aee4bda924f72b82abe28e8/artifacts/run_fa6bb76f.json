@@ -1,0 +1,237 @@
+{
+  "summary": "Patchy airspace disease is present in the right middle lobe and right lower lobe, consistent with emphysema. The heart size and pulmonary vascularity appear within normal limits. No pneumothorax or pleural effusion is seen. Bronchiectasis is present in the right middle lobe. There is also a 5 mm well circumscribed nodule in the right upper lung XXXX.",
+  "structured_output": {
+    "impression": "Patchy airspace disease is present in the right middle lobe and right lower lobe, consistent with emphysema. The heart size and pulmonary vascularity appear within normal limits. No pneumothorax or pleural effusion is seen. Bronchiectasis is present in the right middle lobe. There is also a 5 mm well circumscribed nodule in the right upper lung XXXX.",
+    "key_findings": [
+      "Patchy airspace disease in the right middle lobe",
+      "Patchy airspace disease in the right lower lobe",
+      "Emphysema",
+      "Bronchiectasis in the right middle lobe"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6221,
+    "entity_overlap_score": 0.9649,
+    "combined_score": 0.7592,
+    "sentence_results": [
+      {
+        "sentence": "Patchy airspace disease is present in the right middle lobe and right lower lobe, consistent with emphysema",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.4668
+      },
+      {
+        "sentence": "The heart size and pulmonary vascularity appear within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7681
+      },
+      {
+        "sentence": "No pneumothorax or pleural effusion is seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7164
+      },
+      {
+        "sentence": "Bronchiectasis is present in the right middle lobe",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8109
+      },
+      {
+        "sentence": "There is also a 5 mm well circumscribed nodule in the right upper lung XXXX",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7812
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size within normal limits. Trachea is midline. The lung volumes are is somewhat low. Both lungs are otherwise clear bilaterally. No pleural effusion. No pulmonary nodules visualized.",
+      "",
+      "Size is normal limits. Cardiomediastinal silhouette has normal contour. There is a vague opacity in the right infrahilar region. There is also a 5 mm well circumscribed nodule in the right upper lung XXXX. It is not well visualized on lateral view.",
+      "There is a left base opacity. The right lung is grossly clear. Heart size is normal. Left venous catheter with tip in the right atrium. There is no pneumothorax.",
+      "The lungs are clear. Heart size is normal. No pneumothorax.",
+      "Central venous catheter tip in the right atrium. Heart size and shape are normal. Trachea and XXXX bronchi appear normal. The lungs are reasonably well expanded. There XXXX and patchy nodular densities in both lower lung XXXX more marked on the right than the left. There is scattered areas of bronchial wall thickening, well-seen in the left upper lobe. There is loss of definition of part of the left heart XXXX. No effusions no pneumothorax.",
+      "There is bibasilar airspace disease. Cardiac silhouette is within normal limits and stable. There is blunting of the right costophrenic XXXX unchanged XXXX scarring. No pneumothorax.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal.",
+      "There is XXXX airspace disease in the right lower lobe seen behind the right hemidiaphragm on PA view. This is also well seen on lateral view. Remainder of the lungs appear clear. The heart and pulmonary XXXX appear normal. Mediastinal contours are normal.",
+      "Cardiomediastinal silhouette is normal. Pulmonary vasculature and XXXX are normal. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are unchanged."
+    ],
+    "retrieved_image_ids": [
+      "3229_IM-1526-1001.dcm",
+      "1614_IM-0397-1001.dcm",
+      "1752_IM-0494-1001.dcm",
+      "3195_IM-1506-0001-0002.dcm",
+      "3646_IM-1808-0001-0002.dcm",
+      "713_IM-2275-1001.dcm",
+      "2507_IM-1030-3001.dcm",
+      "3535_IM-1728-0001-0002.dcm",
+      "3108_IM-1457-1001.dcm",
+      "1522_IM-0338-0001-0002.dcm"
+    ],
+    "findings": [
+      "Mediastinal contours are normal",
+      "The right lung is grossly clear",
+      "This is also well seen on lateral view",
+      "Left venous catheter with tip in the right atrium",
+      "Trachea and XXXX bronchi appear normal",
+      "Heart size within normal limits",
+      "Pleural spaces are clear",
+      "Cardiomediastinal silhouette has normal contour",
+      "It is not well visualized on lateral view",
+      "Osseous structures and soft tissues are unchanged"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9352179765701294,
+      0.9336116313934326,
+      0.9275482892990112,
+      0.9267332553863525,
+      0.9252603054046631,
+      0.9251173734664917,
+      0.9240987300872803,
+      0.9210649728775024,
+      0.921064019203186,
+      0.9203286170959473
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is normal in size and contour. There is focal airspace disease in the right middle lobe. There is no pneumothorax or effusion.",
+      "Right middle lobe opacity is present. The cardiac silhouette and mediastinal contours are within normal limits. There is no pneumothorax. No large pleural effusion.",
+      "Normal heart size and mediastinal contours. Patchy right lower lobe airspace opacities. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable in appearance.",
+      "The heart size is within normal limits. Trachea is midline. No pleural effusions or pneumothorax. Cardiomediastinal contours are normal. There is focal consolidation in the posterior segment of the right lower lobe. No bony or soft tissue abnormalities.",
+      "Normal heart size and mediastinal contours. There are reticular opacities in the medial right middle lobe with tubular airway ectasia which obscures the right heart XXXX. This was present previously and is most compatible with bronchiectasis. There is no XXXX focal airspace disease. No pneumothorax or pleural effusion. Unremarkable XXXX.",
+      "The lungs are hyperexpanded consistent with emphysema. The heart size and pulmonary vascularity appear within normal limits. No pneumothorax or pleural effusion is seen. Patchy airspace disease is present in the right middle lobe. Degenerative changes are present spine.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. There is a right lower lobe pneumonia. No pleural effusion. No pneumothorax.",
+      "Right lower lobe patchy opacities noted. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "The heart is normal in size. The mediastinum is unremarkable. There is patchy infiltrate within normal right lower lobe. Mild XXXX opacities in the retrocardiac region. No large effusions or pneumothorax.",
+      "XXXX diffuse right lower lobe airspace opacity is present. There is no pleural effusion or pneumothorax. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "A patchy infiltrate has developed in the right middle lobe. Left lung is clear. Heart size normal. Aorta tortuous.",
+      "Stable, normal cardiac size, mediastinum, and central pulmonary vasculature. Interval development of mild patchy airspace opacities within the posterior aspect of the right upper lobe, concerning for underlying pneumonia. Stable mild background chronic interstitial changes. No evidence of associated pleural effusion or pneumothorax. Multilevel midthoracic degenerative changes, with prominent anterolateral marginal osteophytes.",
+      "XXXX right basal airspace opacity. The heart size and mediastinal silhouette are within normal limits for contour. No pneumothorax or pleural effusions. The XXXX are intact.",
+      "Normal cardiac contours. No pneumothorax or pleural effusions. Clear left lung XXXX. Right middle lobe with increased opacities, XXXX representative of infiltrate.",
+      "The cardiac silhouette is mildly enlarged. There are scattered bilateral XXXX opacities, most notably in the right middle lobe, XXXX XXXX of subsegmental atelectasis. No pleural effusion. No pneumothorax is identified. There are diffuse degenerative changes of the spine.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No pneumothorax or pleural effusion. Patchy right lower lung opacification is noted.",
+      "The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No pneumothorax or pleural effusion. A wedge-shaped opacity has developed in the right upper lobe. There is also XXXX patchy opacification identified in the left upper lobe. No acute bony abnormality.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is patchy airspace disease in the right lower lobe. The lungs are otherwise grossly clear. There is no pneumothorax or pleural effusion.",
+      "The heart is normal in size and contour. There is no mediastinal widening. Streaky bibasilar opacities, XXXX atelectasis. Vague opacity in the right midlung. Scattered calcified granulomas. No large pleural effusion or pneumothorax. The XXXX are intact.",
+      "Normal heart size and mediastinal contour. Right lung base airspace disease on frontal XXXX. XXXX opacities in the left lung base consistent with atelectasis. No pneumothorax. No pleural effusion. Mild wedge XXXX deformity of T12."
+    ],
+    "reranked_reports": [
+      "The lungs are hyperexpanded consistent with emphysema. The heart size and pulmonary vascularity appear within normal limits. No pneumothorax or pleural effusion is seen. Patchy airspace disease is present in the right middle lobe. Degenerative changes are present spine.",
+      "Normal heart size and mediastinal contours. There are reticular opacities in the medial right middle lobe with tubular airway ectasia which obscures the right heart XXXX. This was present previously and is most compatible with bronchiectasis. There is no XXXX focal airspace disease. No pneumothorax or pleural effusion. Unremarkable XXXX.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. There is patchy airspace disease in the right lower lobe. The lungs are otherwise grossly clear. There is no pneumothorax or pleural effusion.",
+      "Right lower lobe patchy opacities noted. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Mild degenerative changes of the thoracic spine.",
+      "Stable, normal cardiac size, mediastinum, and central pulmonary vasculature. Interval development of mild patchy airspace opacities within the posterior aspect of the right upper lobe, concerning for underlying pneumonia. Stable mild background chronic interstitial changes. No evidence of associated pleural effusion or pneumothorax. Multilevel midthoracic degenerative changes, with prominent anterolateral marginal osteophytes."
+    ],
+    "key_findings": [
+      "Degenerative changes are present spine",
+      "The heart size and pulmonary vascularity appear within normal limits",
+      "Heart size within normal limits",
+      "Patchy airspace disease is present in the right middle lobe",
+      "Multilevel midthoracic degenerative changes, with prominent anterolateral marginal osteophytes",
+      "Stable mild background chronic interstitial changes",
+      "The lungs are otherwise grossly clear",
+      "Interval development of mild patchy airspace opacities within the posterior aspect of the right upper lobe, concerning for underlying pneumonia",
+      "The lungs are hyperexpanded consistent with emphysema",
+      "Stable, normal cardiac size, mediastinum, and central pulmonary vasculature"
+    ],
+    "reranker_scores": [
+      5.224288463592529,
+      4.7030439376831055,
+      4.293872833251953,
+      3.884474754333496,
+      3.8202881813049316
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "airspace",
+      "heart size",
+      "midthoracic",
+      "right lung",
+      "trachea",
+      "right atrium heart size",
+      "right upper lobe",
+      "central pulmonary vasculature",
+      "bronchi",
+      "soft tissues",
+      "posterior",
+      "anterolateral marginal",
+      "left venous catheter",
+      "interval development"
+    ],
+    "matched_concepts": [
+      "intrathoracic",
+      "airspace",
+      "horizontal fissure of right lung",
+      "non-tunneled central venous catheter",
+      "Plateau",
+      "degenerative brain disorder",
+      "anterolateral",
+      "neural network of right atrium",
+      "left parietal lobe",
+      "chest mass",
+      "anatomical line of lung",
+      "posterior",
+      "Vena trachealis",
+      "Bronchus",
+      "breast tissue"
+    ],
+    "related_terms": [
+      "Temporalpol",
+      "Degeneration",
+      "soft",
+      "ventricular volume",
+      "tunneled central venous catheter",
+      "neural network of left atrium",
+      "Tracheostomietubus",
+      "anterolateral projection",
+      "Posteriore Junktionslinie",
+      "solid pulmonary nodule"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "airspace": 1.0,
+      "chest mass": 0.6114511489868164,
+      "intrathoracic": 0.6861994862556458,
+      "horizontal fissure of right lung": 0.7088298797607422,
+      "Vena trachealis": 0.817867636680603,
+      "neural network of right atrium": 0.6048431396484375,
+      "left parietal lobe": 0.8440501093864441,
+      "anatomical line of lung": 0.59154212474823,
+      "Bronchus": 0.8626184463500977,
+      "breast tissue": 0.7073448896408081,
+      "posterior": 1.0000001192092896,
+      "anterolateral": 0.685814619064331,
+      "non-tunneled central venous catheter": 0.7849189639091492,
+      "Plateau": 0.4296756088733673
+    }
+  },
+  "run_id": "fa6bb76f",
+  "time_taken": 10.22,
+  "agent_times": {
+    "agents_1_2_parallel": 0.25,
+    "agent3": 0.5,
+    "agent4": 9.27
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

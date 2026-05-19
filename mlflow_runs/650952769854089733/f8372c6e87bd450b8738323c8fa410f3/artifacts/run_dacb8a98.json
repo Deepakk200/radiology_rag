@@ -1,0 +1,223 @@
+{
+  "summary": "No consolidation or pneumothorax is identified on the chest X-ray. The lungs are clear and there is no pleural effusion. Atherosclerotic changes of the aorta are noted.",
+  "structured_output": {
+    "impression": "No consolidation or pneumothorax is identified on the chest X-ray. The lungs are clear and there is no pleural effusion. Atherosclerotic changes of the aorta are noted.",
+    "key_findings": [
+      "No consolidation",
+      "No pneumothorax",
+      "Clear lungs",
+      "Atherosclerotic changes of the aorta"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.803,
+    "entity_overlap_score": 0.9352,
+    "combined_score": 0.8559,
+    "sentence_results": [
+      {
+        "sentence": "No consolidation or pneumothorax is identified on the chest X-ray",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6963
+      },
+      {
+        "sentence": "The lungs are clear and there is no pleural effusion",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.91
+      },
+      {
+        "sentence": "Atherosclerotic changes of the aorta are noted",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7506
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "",
+      "AP and lateral views of the chest were obtained. The heart is normal size. Mediastinum is unremarkable. Lungs are hypoinflated but clear. No focal consolidation is seen.",
+      "",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "The cardio mediastinal silhouette, pulmonary vascular pattern are within normal limits. No pneumothorax. No pneumonia. No pleural effusion. Mild degenerative changes mid thoracic spine.",
+      "The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No interval change in the appearance of the XXXX opacities in the bilateral lower lobes. No pneumothorax. No pleural effusion. The thoracic spine appears intact.",
+      "Heart size and mediastinal contours are within normal limits given AP projection. The right lung appears clear. There is minimal patchy atelectasis or early infiltrate in left lung base. No visible pleural effusion or pneumothorax. There is a partially visualized IVC XXXX on the lateral view. There are partially visualized surgical changes the cervical spine compatible with prior fusion procedure.",
+      "Low lung volumes with bibasilar subsegmental atelectasis. No focal consolidations, pleural effusions, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. Degenerative changes of the thoracic spine.",
+      "Normal cardiomediastinal contours. No pneumothorax, pleural effusions or focal lung consolidation.",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings."
+    ],
+    "retrieved_image_ids": [
+      "1332_IM-0213-1001-0001.dcm",
+      "3956_IM-2021-1001.dcm",
+      "1031_IM-0025-4004.dcm",
+      "3041_IM-1415-1001.dcm",
+      "2320_IM-0894-1001.dcm",
+      "587_IM-2182-2001.dcm",
+      "3687_IM-1838-2001.dcm",
+      "2433_IM-0975-2001.dcm",
+      "1623_IM-0405-4004.dcm",
+      "1309_IM-0201-1001-0001.dcm"
+    ],
+    "findings": [
+      "No pneumothorax, pleural effusions or focal lung consolidation",
+      "Lungs are hypoinflated but clear",
+      "No interval change in the appearance of the XXXX opacities in the bilateral lower lobes",
+      "Degenerative changes of the thoracic spine",
+      "No focal areas of pulmonary consolidation",
+      "AP and lateral views of the chest were obtained",
+      "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+      "The thoracic spine appears intact",
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses",
+      "There is a partially visualized IVC XXXX on the lateral view"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9625926613807678,
+      0.9551799893379211,
+      0.9542787075042725,
+      0.9542771577835083,
+      0.9538429975509644,
+      0.9536541700363159,
+      0.9532415866851807,
+      0.9519277811050415,
+      0.9516329765319824,
+      0.9503464102745056
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. There is no pleural effusion or pneumothorax. There has been a XXXX XXXX sternotomy. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Sternotomy sutures and coronary bypass clips remain intact.",
+      "The lungs are clear. There is no pleural effusion. The heart is normal. There are atherosclerotic changes of the aorta. Senescent changes of the spine are seen.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. There has been XXXX XXXX sternotomy. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. The aorta is tortuous, but the heart and mediastinum otherwise normal.",
+      "Lungs are XXXX without focal airspace disease. No pleural effusions or pneumothoraces. heart size is normal status post XXXX sternotomy. Degenerative changes in the thoracic spine. incidental note is XXXX of previous left rotator XXXX repair.",
+      "The lungs are clear. No pleural effusion is identified. The heart is normal. There are calcifications of the aortic XXXX. The skeletal structures are normal.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. Note is XXXX of calcifications in the aortic XXXX. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. There is calcification of the chondral portions of the ribs.",
+      "Heart size is mildly enlarged. Tortuous aorta. Lungs are normally inflated and clear. Mild degenerative changes of the spine.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. The mediastinal contours are normal. There is calcification of the thoracic aorta.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal. Patient status post XXXX sternotomy and CABG.",
+      "The heart is normal in size. The mediastinum is stable. XXXX sternotomy changes are again noted. The lungs are clear of focal infiltrates. There is no pleural effusion.",
+      "Heart size is normal. The aorta is tortuous, and cannot exclude ascending aortic aneurysm. The pulmonary vascularity is normal. There residual to prior granulomatous infection. Lungs are otherwise clear. Degenerative change of the spine.",
+      "3 images. Heart size is normal. There is mild tortuosity of the thoracic aorta. There are costochondral calcifications. The lungs are clear of focal infiltrate. No pleural effusion or pneumothorax. Old left clavicle fracture noted.",
+      "Heart size is normal. Aorta is tortuous and ectatic. Cardiomediastinal contours are normal. Lungs are clear without evidence of fibrosis. Pleural effusions or pneumothorax. Endplate sclerotic changes are present in the thoracic spine.",
+      "The heart size is normal. There is normal cardiomediastinal silhouette. Lungs are clear bilaterally. Thoracic spine shows anterior osteophyte formation.",
+      "The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis."
+    ],
+    "reranked_reports": [
+      "The lungs are clear. There is no pleural effusion or pneumothorax. There has been a XXXX XXXX sternotomy. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. There has been XXXX XXXX sternotomy. The heart and mediastinum are normal. The skeletal structures are normal.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted."
+    ],
+    "key_findings": [
+      "The heart is not significantly enlarged",
+      "There has been XXXX XXXX sternotomy",
+      "The heart and mediastinum are normal",
+      "There are atherosclerotic changes of the aorta",
+      "There has been a XXXX XXXX sternotomy",
+      "The skeletal structures are normal",
+      "Arthritic changes of the skeletal structures are noted",
+      "There is no pleural effusion or pneumothorax"
+    ],
+    "reranker_scores": [
+      8.904354095458984,
+      8.542600631713867,
+      8.132804870605469,
+      8.132804870605469,
+      8.132804870605469
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "intact",
+      "no pneumothorax",
+      "atherosclerotic changes",
+      "opacities",
+      "focal areas",
+      "nodules",
+      "lungs",
+      "changes",
+      "no pneumonia",
+      "bilateral",
+      "heart",
+      "focal lung consolidation",
+      "no interval",
+      "mediastinum",
+      "lateral views"
+    ],
+    "matched_concepts": [
+      "lateral view",
+      "intact",
+      "nodular",
+      "Opisthion",
+      "lung imaging observation",
+      "Mediastinum",
+      "change",
+      "Pneumothorax",
+      "focal",
+      "insufficient",
+      "atherosclerotic aneurysm",
+      "white lung",
+      "viral pneumonia",
+      "bilateral",
+      "wall of heart"
+    ],
+    "related_terms": [
+      "continuous",
+      "left lateral view",
+      "contralateral",
+      "improved",
+      "Nodulus",
+      "decubitus bilateral position",
+      "thyroid nodule",
+      "Atherosklerotischer Plaque",
+      "greater than 1 hour",
+      "Operkulum"
+    ],
+    "similarity_scores": {
+      "intact": 1.0000001192092896,
+      "Pneumothorax": 0.9076151847839355,
+      "atherosclerotic aneurysm": 0.6451297998428345,
+      "Opisthion": 0.6137495040893555,
+      "focal": 0.7657748460769653,
+      "nodular": 0.7479239702224731,
+      "white lung": 0.7236806154251099,
+      "change": 0.8480120897293091,
+      "viral pneumonia": 0.7242013216018677,
+      "bilateral": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "lung imaging observation": 0.6117302179336548,
+      "insufficient": 0.4543164372444153,
+      "Mediastinum": 1.0,
+      "lateral view": 0.9709856510162354
+    }
+  },
+  "run_id": "dacb8a98",
+  "time_taken": 8.77,
+  "agent_times": {
+    "agents_1_2_parallel": 0.23,
+    "agent3": 0.42,
+    "agent4": 7.91
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

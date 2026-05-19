@@ -1,0 +1,228 @@
+{
+  "summary": "Cardiomegaly is present with the heart size at the upper limits of normal. The lungs are clear bilaterally without pleural effusion or pneumothorax. Mild tortuosity of the thoracic aorta is noted. Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3.",
+  "structured_output": {
+    "impression": "Cardiomegaly is present with the heart size at the upper limits of normal. The lungs are clear bilaterally without pleural effusion or pneumothorax. Mild tortuosity of the thoracic aorta is noted. Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3.",
+    "key_findings": [
+      "Cardiomegaly",
+      "Clear lungs bilaterally",
+      "Mild tortuosity of the thoracic aorta"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.4073,
+    "entity_overlap_score": 0.9507,
+    "combined_score": 0.6247,
+    "sentence_results": [
+      {
+        "sentence": "Cardiomegaly is present with the heart size at the upper limits of normal",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5252
+      },
+      {
+        "sentence": "The lungs are clear bilaterally without pleural effusion or pneumothorax",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.502
+      },
+      {
+        "sentence": "Mild tortuosity of the thoracic aorta is noted",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4472
+      },
+      {
+        "sentence": "Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.4887
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Cardiomegaly. No pneumothorax or pleural effusion. Clear lung XXXX bilaterally.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "Stable right upper lobe calcified granuloma. No pneumothorax, pleural effusion or airspace consolidation. Normal heart size and pulmonary vasculature. XXXX XXXX are grossly intact. No thoracic XXXX fractures.",
+      "There is moderate cardiomegaly. No interstitial edema or pleural effusion. No focal airspace consolidation. No pneumothorax. There is mild degenerative disc disease of the thoracic spine.",
+      "KUB. Centered over the mid abdomen there are multiple air-filled dilated loops of small bowel measuring the XXXX of which measure up to about 3.7 cm in diameter. There is also an extremely dilated XXXX in the same region which measures 5.9 cm in diameter. There is extensive soft tissue pannus. Prior abdominal surgery. Chest. There is XXXX left basilar opacity. No visualized pneumothorax. The heart size is normal. There is mild elevation of the left hemidiaphragm. There are no large pleural effusions. There is thickening of the fissure.",
+      "The lungs appear clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. Mediastinal contours are normal. Patient status post XXXX sternotomy and CABG.",
+      "",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. There are mild degenerative changes along the thoracic spine. No acute bony abnormality is identified.",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. Heart size is normal. The cardiomediastinal silhouette is grossly unremarkable.",
+      "Cardiac and mediastinal silhouette are unremarkable. Lungs are clear. No focal consolidation, pneumothorax, or pleural effusion identified. XXXX and soft tissue are unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "3638_IM-1804-1001.dcm",
+      "275_IM-1200-1001.dcm",
+      "1408_IM-0260-1001.dcm",
+      "1795_IM-0516-1001.dcm",
+      "688_IM-2256-1001.dcm",
+      "630_IM-2211-1001.dcm",
+      "3767_IM-1886-2001.dcm",
+      "2718_IM-1182-1001.dcm",
+      "1428_IM-0274-1001.dcm",
+      "1744_IM-0489-2001.dcm"
+    ],
+    "findings": [
+      "Mediastinal contours are normal",
+      "No large pleural effusions",
+      "Clear lung XXXX bilaterally",
+      "Patient status post XXXX sternotomy and CABG",
+      "The cardiomediastinal contours are within normal limits",
+      "Pleural spaces are clear",
+      "There is mild elevation of the left hemidiaphragm",
+      "Prior abdominal surgery",
+      "There are mild degenerative changes along the thoracic spine",
+      "No thoracic XXXX fractures"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9770696759223938,
+      0.9766378402709961,
+      0.9747494459152222,
+      0.9728327393531799,
+      0.9706183075904846,
+      0.9691051244735718,
+      0.9679175019264221,
+      0.9677088260650635,
+      0.9675219058990479,
+      0.9671871662139893
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The heart is upper limits of normal in size. Mild tortuosity of the thoracic aorta. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "The lungs are clear. There is no focal airspace consolidation.  No pleural effusion or pneumothorax. Heart size is at the upper limits of  normal. Thoracic aorta is mildly ectatic, stable. Old right clavicular fracture is again noted.",
+      "Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with ectasia of the aorta. Heart size is upper limits of normal. Degenerative changes in the spine.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The lungs are clear, and without focal air space opacity. The cardiomediastinal silhouette is at the upper limits of normal in size but stable from prior exam. There is tortuosity of the thoracic aorta, stable. There is no pneumothorax or large pleural effusion.",
+      "The heart size is mildly enlarged. There is tortuosity of the thoracic aorta. No focal airspace consolidation, pleural effusions or pneumothorax. No acute bony abnormalities.",
+      "The heart size is enlarged. Tortuous aorta. Otherwise the mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.",
+      "Heart size is within normal limits. Aorta is tortuous. Remainder of the cardiomediastinal silhouette is normal. Lungs are clear bilaterally without pleural effusion or pneumothorax. No bony abnormalities.",
+      "The heart is normal in size. The aorta is tortuous and ectatic. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+      "Mild cardiomegaly. Normal pulmonary vascularity. Tortuosity of the descending aorta. No focal infiltrate, pneumothorax or pleural effusion.",
+      "Borderline enlarged heart. Pulmonary vasculature appears within normal limits. No focal pulmonary opacity, pleural effusion or pneumothorax. No acute bony abnormality. Possible right shoulder calcific tendinitis. Calcifications of the abdominal aorta are seen.",
+      "Heart is at the upper limits of normal size. Lungs are clear without focal infiltrates. No pneumothorax or pleural effusion. Normal pulmonary vascularity.",
+      "The heart is top normal in size. The mediastinum is stable. Aorta is tortuous and atherosclerotic. Lungs are mildly hypoinflated. No acute infiltrate is seen.",
+      "The cardiac silhouette is near upper limits of normal in size. Pulmonary vasculature is normal in caliber. There is mild tortuosity of the descending thoracic aorta. The lungs are clear of focal airspace disease, pneumothorax, or pleural effusion. There are no acute bony findings. There are mild degenerative endplate changes in the thoracic spine.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size is mildly enlarged, pulmonary vascularity within normal limits. Atherosclerotic calcifications are present in the aortic XXXX.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs are clear. There is no pleural effusion or pneumothorax. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.",
+      "The lungs and pleural spaces show no acute abnormality. Stable left upper lobe calcified granuloma. Heart size is mildly enlarged, pulmonary vascularity within normal limits. Mild tortuosity of the descending thoracic aorta.",
+      "The heart size is enlarged. The aorta is tortuous. The pulmonary vasculature appears normal. Lungs are otherwise clear bilaterally. No pleural effusions or pneumothorax. No bony abnormalities."
+    ],
+    "reranked_reports": [
+      "The heart is upper limits of normal in size. Mild tortuosity of the thoracic aorta. The lungs are clear without infiltrate. There is no effusion or pneumothorax.",
+      "Heart size is within normal limits. Aorta is tortuous. Remainder of the cardiomediastinal silhouette is normal. Lungs are clear bilaterally without pleural effusion or pneumothorax. No bony abnormalities.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "The lungs are clear. There is no focal airspace consolidation.  No pleural effusion or pneumothorax. Heart size is at the upper limits of  normal. Thoracic aorta is mildly ectatic, stable. Old right clavicular fracture is again noted.",
+      "The heart size is enlarged. Tortuous aorta. Otherwise the mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm."
+    ],
+    "key_findings": [
+      "No visible pneumothorax",
+      "Osseous structures are within normal limits for patient age",
+      "The lungs are free of any focal infiltrates",
+      "Mild tortuosity of the thoracic aorta",
+      "Lungs are clear bilaterally without pleural effusion or pneumothorax",
+      "There are no nodules or masses",
+      "Heart size is at the upper limits of  normal",
+      "Remainder of the cardiomediastinal silhouette is normal",
+      "No visible pleural fluid",
+      "The lungs are clear without infiltrate"
+    ],
+    "reranker_scores": [
+      7.882237911224365,
+      7.491516590118408,
+      7.163972854614258,
+      7.143609523773193,
+      7.106226921081543
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "degenerative changes",
+      "upper",
+      "heart size",
+      "pneumothorax",
+      "nodules",
+      "no visible",
+      "masses",
+      "pleural effusion",
+      "no thoracic xxxx fractures",
+      "cardiomediastinal silhouette",
+      "cabg",
+      "focal infiltrates",
+      "cardiomediastinal contours",
+      "abdominal surgery",
+      "pleural effusions"
+    ],
+    "matched_concepts": [
+      "Talg",
+      "lower",
+      "intraarticular fracture",
+      "Pneumothorax",
+      "obscured",
+      "focal",
+      "degenerative brain disorder",
+      "segment of central retinal vein",
+      "posterior wall of cardia of stomach",
+      "gastrointestinal surgery",
+      "nodular",
+      "chest mass",
+      "Pleuritis",
+      "Masse"
+    ],
+    "related_terms": [
+      "focal enhancement",
+      "Degeneration",
+      "ventricular volume",
+      "irregular mass",
+      "Chordom",
+      "fracture nonunion",
+      "Pleuraraum",
+      "absent",
+      "Komplikation Pneumothorax",
+      "Spannungspneumothorax"
+    ],
+    "similarity_scores": {
+      "degenerative brain disorder": 0.6440116167068481,
+      "lower": 0.6409934759140015,
+      "chest mass": 0.6114511489868164,
+      "Pneumothorax": 1.0000001192092896,
+      "nodular": 0.7479239702224731,
+      "obscured": 0.547279953956604,
+      "Masse": 0.6663259267807007,
+      "Pleuritis": 0.7654919624328613,
+      "intraarticular fracture": 0.6475330591201782,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "Talg": 0.5432194471359253,
+      "focal": 0.7220609188079834,
+      "segment of central retinal vein": 0.5810155868530273,
+      "gastrointestinal surgery": 0.7435107231140137
+    }
+  },
+  "run_id": "570d9475",
+  "time_taken": 9.41,
+  "agent_times": {
+    "agents_1_2_parallel": 0.28,
+    "agent3": 0.5,
+    "agent4": 8.24
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

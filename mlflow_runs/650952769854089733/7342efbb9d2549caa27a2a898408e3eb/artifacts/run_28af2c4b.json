@@ -1,0 +1,234 @@
+{
+  "summary": "The patient has a left humeral head positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation. The cardiomediastinal silhouette is within limits. There is elevation of the left hemidiaphragm. Multiple colonic loops are demonstrated in the left upper quadrant. The heart silhouette is normal in size and contour.",
+  "structured_output": {
+    "impression": "The patient has a left humeral head positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation. The cardiomediastinal silhouette is within limits. There is elevation of the left hemidiaphragm. Multiple colonic loops are demonstrated in the left upper quadrant. The heart silhouette is normal in size and contour.",
+    "key_findings": [
+      "Anterior shoulder subluxation",
+      "Elevation of the left hemidiaphragm",
+      "Multiple colonic loops in the left upper quadrant"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.6813,
+    "entity_overlap_score": 0.948,
+    "combined_score": 0.788,
+    "sentence_results": [
+      {
+        "sentence": "The patient has a left humeral head positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7853
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is within limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9219
+      },
+      {
+        "sentence": "There is elevation of the left hemidiaphragm",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9036
+      },
+      {
+        "sentence": "Multiple colonic loops are demonstrated in the left upper quadrant",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.881
+      },
+      {
+        "sentence": "The heart silhouette is normal in size and contour",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8136
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "PA and lateral views of the chest were obtained. The cardiomediastinal silhouette is within limits. Postoperative changes from spinal rods are demonstrated. There is elevation of the left hemidiaphragm. Multiple colonic loops are demonstrated in the left upper quadrant. The lungs are clear bilaterally. Left humeral head is positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation.",
+      "",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. No focal airspace disease. No pneumothorax or effusions.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette is normal in size and contour. Aortic XXXX appear unremarkable. Lungs demonstrate no acute findings. There is no effusion or pneumothorax.",
+      "Heart size normal. No focal airspace disease. No pneumothorax or effusions.",
+      "Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. Calcified right hilar lymph XXXX noted.",
+      "There is a moderate right-sided pneumothorax measuring approximately 3.3 cm in the right apex. There is a minimally displaced right lateral 8th rib fracture and probable nondisplaced right lateral 7th rib fracture. Cardiomediastinal silhouette is within normal limits. Left lung is clear.",
+      "Heart size within normal limits, stable mediastinal and hilar contours. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema. No pneumothorax. Mild dextrocurvature of the spine again noted.",
+      "Normal cardiac size, mediastinum, and central pulmonary vasculature. Grossly clear lungs, without focal airspace consolidation, pleural effusion, or pneumothorax. No evidence of displaced rib fractures. Normal thoracic vertebral body XXXX."
+    ],
+    "retrieved_image_ids": [
+      "1587_IM-0381-1002001.dcm",
+      "3563_IM-1748-2002.dcm",
+      "204_IM-0683-1001.dcm",
+      "3359_IM-1612-3001.dcm",
+      "3321_IM-1588-1001.dcm",
+      "3359_IM-1612-4001.dcm",
+      "3371_IM-1623-1001.dcm",
+      "3378_IM-1627-1001.dcm",
+      "641_IM-2220-1001.dcm",
+      "2311_IM-0886-2001.dcm"
+    ],
+    "findings": [
+      "PA and lateral views of the chest were obtained",
+      "The lungs are clear bilaterally",
+      "Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax",
+      "Calcified right hilar lymph XXXX noted",
+      "Heart size within normal limits",
+      "Multiple colonic loops are demonstrated in the left upper quadrant",
+      "Grossly clear lungs, without focal airspace consolidation, pleural effusion, or pneumothorax",
+      "Mild dextrocurvature of the spine again noted",
+      "No focal alveolar consolidation, no definite pleural effusion seen",
+      "There is a minimally displaced right lateral 8th rib fracture and probable nondisplaced right lateral 7th rib fracture"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9554591774940491,
+      0.9517555832862854,
+      0.9446049928665161,
+      0.9443660974502563,
+      0.9437259435653687,
+      0.9429926872253418,
+      0.9425429701805115,
+      0.9416110515594482,
+      0.9397591352462769,
+      0.93736732006073
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "The heart is normal in size and contour. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion.",
+      "Normal heart size and mediastinal contours. The lungs are clear. There is no pneumothorax or pleural effusion. No acute bony abnormalities.",
+      "The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal as are the skeletal structures and soft tissues.",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation."
+    ],
+    "reranked_reports": [
+      "The cardiomediastinal silhouette is normal in size and appearance. The lung XXXX are clear. There are no soft tissue or bony abnormalities. There is no pneumothorax or pleural effusion.",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour. Lungs are clear bilaterally. There is no pleural effusion or pneumothorax. No bony or soft tissue abnormalities.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation.",
+      "The cardiomediastinal silhouette is normal size and configuration. Pulmonary vasculature within normal limits. The lungs are well-aerated. There is no pneumothorax, pleural effusion, or focal consolidation."
+    ],
+    "key_findings": [
+      "There is no pleural effusion or pneumothorax",
+      "The cardiomediastinal silhouette is normal in size and appearance",
+      "There is no pneumothorax, pleural effusion, or focal consolidation",
+      "The heart size is normal and cardiomediastinal silhouette is normal in contour",
+      "There are no soft tissue or bony abnormalities",
+      "The cardiomediastinal silhouette is normal size and configuration",
+      "The lung XXXX are clear",
+      "Pulmonary vasculature within normal limits",
+      "No bony or soft tissue abnormalities",
+      "Lungs are clear bilaterally"
+    ],
+    "reranker_scores": [
+      9.069311141967773,
+      8.14189338684082,
+      7.79485559463501,
+      7.79485559463501,
+      7.79485559463501
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "focal airspace",
+      "heart size",
+      "pneumothorax",
+      "no definite",
+      "right lateral",
+      "bony abnormalities",
+      "size",
+      "pleural effusion",
+      "focal pulmonary consolidation",
+      "cardiomediastinal silhouette",
+      "pulmonary vasculature",
+      "chest",
+      "negative",
+      "appearance",
+      "contour no bony"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "definite",
+      "Pneumothorax",
+      "irregular bone",
+      "appearance",
+      "maximum size",
+      "posterior wall of cardia of stomach",
+      "Truncus des Ramus des Nervus mandibularis zum Musculus tensor tympani",
+      "chest mass",
+      "Pleuritis",
+      "anatomical line of lung",
+      "lung clearance",
+      "lateral",
+      "negative"
+    ],
+    "related_terms": [
+      "definite",
+      "ventricular volume",
+      "left lateral view",
+      "Pleuraraum",
+      "reversed appearance sign",
+      "insignificant",
+      "impression",
+      "Komplikation Pneumothorax",
+      "incomplete",
+      "anatomical anomaly"
+    ],
+    "similarity_scores": {
+      "airspace": 0.7190420627593994,
+      "chest mass": 0.7648900151252747,
+      "Pneumothorax": 1.0000001192092896,
+      "definite": 0.8574750423431396,
+      "lateral": 0.8975744247436523,
+      "irregular bone": 0.6985049843788147,
+      "maximum size": 0.6791355013847351,
+      "Pleuritis": 0.7759748697280884,
+      "lung clearance": 0.5611348748207092,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "anatomical line of lung": 0.5925896167755127,
+      "negative": 1.0000001192092896,
+      "appearance": 1.0,
+      "Truncus des Ramus des Nervus mandibularis zum Musculus tensor tympani": 0.57814621925354
+    }
+  },
+  "run_id": "28af2c4b",
+  "time_taken": 9.35,
+  "agent_times": {
+    "agents_1_2_parallel": 0.24,
+    "agent3": 0.52,
+    "agent4": 8.38
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

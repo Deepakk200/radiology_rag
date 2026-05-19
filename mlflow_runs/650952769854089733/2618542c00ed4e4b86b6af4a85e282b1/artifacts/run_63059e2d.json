@@ -1,0 +1,213 @@
+{
+  "summary": "No pneumothorax or large pleural effusion is identified. The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable.",
+  "structured_output": {
+    "impression": "No pneumothorax or large pleural effusion is identified. The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable.",
+    "key_findings": [
+      "No pneumothorax or large pleural effusion",
+      "Lungs are clear",
+      "Cardiomediastinal silhouette is normal"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "entailment",
+    "nli_score": 0.9211,
+    "entity_overlap_score": 0.9218,
+    "combined_score": 0.9214,
+    "sentence_results": [
+      {
+        "sentence": "No pneumothorax or large pleural effusion is identified",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5568
+      },
+      {
+        "sentence": "The lungs are clear, and without focal airspace opacity",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.6216
+      },
+      {
+        "sentence": "The cardiomediastinal silhouette is normal in size and contour, and stable",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.8377
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.",
+      "The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is normal in size and contour, and stable. There is no pneumothorax or large pleural effusion.",
+      "Normal cardiac size and contour, unremarkable mediastinal silhouette. Normal pulmonary XXXX. Lungs clear, no airspace disease, pleural effusion, or pneumothorax.",
+      "The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.",
+      "The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.",
+      "The cardiomediastinal contours are within normal limits. Pulmonary vasculature is unremarkable. There is no focal airspace opacity. No pleural effusion or pneumothorax is seen. There is a stable calcified granuloma in the infrahilar right lung. There are mild degenerative changes along the thoracic spine. No acute bony abnormality is identified.",
+      "Sequelae of old granulomatous disease. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.",
+      "Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.",
+      "The lungs remain hyperexpanded. No masses or infiltrates in the lungs. No pleural or mediastinal air collections. Heart size normal.",
+      "Cardiomediastinal silhouettes are within normal limits. Lungs are clear without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable."
+    ],
+    "retrieved_image_ids": [
+      "888_IM-2401-1001.dcm",
+      "1481_IM-0312-3001.dcm",
+      "3289_IM-1570-1001.dcm",
+      "2445_IM-0981-2002.dcm",
+      "1854_IM-0555-1001.dcm",
+      "1103_IM-0070-1001.dcm",
+      "70_IM-2264-3001.dcm",
+      "999_IM-2480-1001.dcm",
+      "3492_IM-1698-1001.dcm",
+      "3904_IM-1983-1001.dcm"
+    ],
+    "findings": [
+      "The cardiomediastinal contours are within normal limits",
+      "The cardiomediastinal silhouette is normal in size and contour, and stable",
+      "There are mild degenerative changes along the thoracic spine",
+      "There is no pneumothorax or large pleural effusion",
+      "The heart is normal in size",
+      "There is a stable calcified granuloma in the infrahilar right lung",
+      "No pleural effusions or pneumothoraces",
+      "XXXX are unremarkable",
+      "There is no focal consolidation, pleural effusion, or pneumothoraces",
+      "Bony thorax is unremarkable"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9805464744567871,
+      0.971645712852478,
+      0.9702399969100952,
+      0.9688907265663147,
+      0.9686734676361084,
+      0.968509316444397,
+      0.9683353900909424,
+      0.9671725630760193,
+      0.9665452241897583,
+      0.9662284851074219
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses."
+    ],
+    "reranked_reports": [
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.",
+      "Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses."
+    ],
+    "key_findings": [
+      "No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses"
+    ],
+    "reranker_scores": [
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836,
+      8.42519760131836
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "pneumothorax",
+      "nodules",
+      "adenopathy",
+      "effusions",
+      "focal consolidation",
+      "cardiomediastinal silhouette",
+      "bony thorax",
+      "no pneumonia",
+      "calcified granuloma",
+      "edema",
+      "pneumothoraces",
+      "heart",
+      "stable",
+      "pleural effusion",
+      "masses"
+    ],
+    "matched_concepts": [
+      "Pneumothorax",
+      "Pleuritis",
+      "Kontusion",
+      "posterior wall of cardia of stomach",
+      "stable",
+      "nodular",
+      "bony structure of thorax",
+      "adenosis",
+      "focal enhancement",
+      "Masse",
+      "Granulomatose",
+      "wall of heart",
+      "edema",
+      "viral pneumonia"
+    ],
+    "related_terms": [
+      "musculature of thorax",
+      "Epithalamus",
+      "hemorrhagic",
+      "Aorta",
+      "Adenofibrom",
+      "lymphoid interstitial pneumonia",
+      "thyroid nodule",
+      "Pleurapunktion",
+      "acute interstitial pneumonia",
+      "round mass"
+    ],
+    "similarity_scores": {
+      "Pneumothorax": 0.899139404296875,
+      "nodular": 0.7479239702224731,
+      "adenosis": 0.7625417709350586,
+      "Kontusion": 0.5804893970489502,
+      "focal enhancement": 0.6507872343063354,
+      "posterior wall of cardia of stomach": 0.56367427110672,
+      "bony structure of thorax": 0.8836028575897217,
+      "viral pneumonia": 0.7242013216018677,
+      "Granulomatose": 0.6522895097732544,
+      "edema": 1.0,
+      "wall of heart": 0.6370670795440674,
+      "stable": 1.0,
+      "Pleuritis": 0.7759748697280884,
+      "Masse": 0.6663259267807007
+    }
+  },
+  "run_id": "63059e2d",
+  "time_taken": 9.42,
+  "agent_times": {
+    "agents_1_2_parallel": 0.1,
+    "agent3": 0.28,
+    "agent4": 8.94
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

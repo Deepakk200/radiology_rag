@@ -1,0 +1,232 @@
+{
+  "summary": "Pneumothorax is detected. No large pleural effusions are seen. The heart size is within normal limits. No acute focal space opacities are present.",
+  "structured_output": {
+    "impression": "Pneumothorax is detected. No large pleural effusions are seen. The heart size is within normal limits. No acute focal space opacities are present.",
+    "plain_english": "We found a small air pocket in the lung, which is called a pneumothorax. This is not a large amount of fluid in the chest, and it's not a sign of pneumonia or infection. The heart is in a normal size and position. There are no signs of any other problems in the lungs.",
+    "key_findings": [
+      "Pneumothorax",
+      "No large pleural effusions",
+      "Normal heart size",
+      "No acute focal space opacities"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "BOTH"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.8733,
+    "entity_overlap_score": 0.9247,
+    "combined_score": 0.8939,
+    "sentence_results": [
+      {
+        "sentence": "Pneumothorax is detected",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7954
+      },
+      {
+        "sentence": "No large pleural effusions are seen",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9193
+      },
+      {
+        "sentence": "The heart size is within normal limits",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.8842
+      },
+      {
+        "sentence": "No acute focal space opacities are present",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9189
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm. Surgical clips are seen the right upper quadrant.",
+      "The lungs are clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size is within normal limits.",
+      "XXXX change. Both lungs are clear and expanded. Heart and mediastinum normal.",
+      "The cardiac contours are normal. The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature. There is no focal consolidation. Thoracic spondylosis.",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. The heart size and cardiomediastinal silhouette are grossly unremarkable.",
+      "",
+      "Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. No nodules or adenopathy is identified.",
+      "Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary XXXX are normal.",
+      "The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis. Lower cervical degenerative arthritis.",
+      "Normal heart size. Normal mediastinal silhouette. No pneumothorax or pleural effusion. No suspicious focal air space opacity."
+    ],
+    "retrieved_image_ids": [
+      "2229_IM-0831-1001.dcm",
+      "367_IM-1826-1001.dcm",
+      "933_IM-2431-1001.dcm",
+      "3240_IM-1534-1001.dcm",
+      "1456_IM-0294-1001.dcm",
+      "2134_IM-0756-1001.dcm",
+      "2804_IM-1235-1001.dcm",
+      "2826_IM-1246-1001.dcm",
+      "2742_IM-1197-1001.dcm",
+      "317_IM-1493-1001.dcm"
+    ],
+    "findings": [
+      "No pleural effusion or pneumothorax",
+      "Both lungs are clear and expanded",
+      "Surgical clips are seen the right upper quadrant",
+      "Heart size and pulmonary vascularity appear within normal limits",
+      "The lungs are free of any focal infiltrates",
+      "Heart size is within normal limits",
+      "Heart and pulmonary XXXX are normal",
+      "Prominent interstitial markings in the lungs are unchanged",
+      "No focal airspace consolidation",
+      "There is no visible free intraperitoneal air under the diaphragm"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9680864810943604,
+      0.9658186435699463,
+      0.9628759026527405,
+      0.9621229767799377,
+      0.9601216316223145,
+      0.9592368006706238,
+      0.9587897062301636,
+      0.9587388038635254,
+      0.9581878781318665,
+      0.9580236077308655
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "Mediastinal contours are normal. No significant change in pneumothorax or right pleural fluid..",
+      "Interval removal of left-sided chest tube. Small residual left apical pneumothorax has increased slightly in size the prior exam, now measuring approximately 0.9 cm from the thoracic apex. Stable cardiomediastinal silhouette. No focal airspace consolidation. No pleural effusion.",
+      "The heart is normal in size. The mediastinum is unremarkable. The chest XXXX is in satisfactory position. There is no pneumothorax. The lungs are clear.",
+      "Small 3.3 mm right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear. Normal cardiac contour. No evidence of pleural effusion.",
+      "Small 3.3 mm right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear. Normal cardiac contour. No evidence of pleural effusion.",
+      "Normal cardiomediastinal contours. No pneumothorax or large pleural effusions. Small focal retrocardiac lung opacity.",
+      "No pneumothorax. No large pleural effusions. Heart size is normal. No acute focal space opacities.",
+      "Normal heart size. Clear lungs. No pneumothorax or large pleural effusion.",
+      "Minimal right-to-left cardiomediastinal shift. The cardiomediastinal silhouette is otherwise normal size and configuration. Pulmonary vasculature within normal limits. There is a moderate sized right pneumothorax. This measures 3.2 cm at the level the right apex.",
+      "Clear lungs bilaterally. No pneumothorax or large pleural effusion. Normal cardiac contour.",
+      "Redemonstration of moderate left pneumothorax which is unchanged from comparison. Left pleural catheter is again seen overlying the left upper lung at the level of the left 5th and 6th ribs. No focal consolidation. Cardiomediastinal silhouette is normal.",
+      "The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen. The lungs are otherwise clear. Heart size normal. No pneumothorax. There is a right chest XXXX with tip projecting over the lower SVC.",
+      "XXXX XXXX and lateral chest examination was obtained. The heart silhouette and mediastinal contours are not enlarged. Removal of 2 left-sided chest tubes. There is no pneumothorax. Lungs demonstrate no acute findings. There is minimal posterior pleural effusions.",
+      "No focal consolidation. No visualized pneumothorax. No large pleural effusions. Heart size normal. Cardiomediastinal silhouette is unremarkable.",
+      "XXXX XXXX right-sided chest tube tip now projects outside the thoracic cavity. No definite residual pneumothorax. Stable cardiomediastinal silhouette. There are low lung volumes. No large pleural effusion. No focal airspace consolidation. Small amount of subdiaphragmatic free air.",
+      "No focal consolidation. No visualized pneumothorax. Heart size and cardiomediastinal silhouette are grossly unremarkable. No large pleural effusions.",
+      "Clear lungs. Heart size is normal. No pneumothorax or large pleural effusion.",
+      "Normal cardiomediastinal contours. Right lower lung patchy opacities. Small right pneumothorax. Small right pleural effusion.",
+      "No focal consolidation. No visualized pneumothorax. The heart size is normal. There are no large pleural effusions.",
+      "Patchy airspace disease in the left lingula. No significant effusion. Clear right lung. Normal heart size. Granulomatous mediastinal calcifications. Right chest XXXX tip at SVC."
+    ],
+    "reranked_reports": [
+      "Small 3.3 mm right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear. Normal cardiac contour. No evidence of pleural effusion.",
+      "Small 3.3 mm right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear. Normal cardiac contour. No evidence of pleural effusion.",
+      "No pneumothorax. No large pleural effusions. Heart size is normal. No acute focal space opacities.",
+      "Interval removal of left-sided chest tube. Small residual left apical pneumothorax has increased slightly in size the prior exam, now measuring approximately 0.9 cm from the thoracic apex. Stable cardiomediastinal silhouette. No focal airspace consolidation. No pleural effusion.",
+      "Redemonstration of moderate left pneumothorax which is unchanged from comparison. Left pleural catheter is again seen overlying the left upper lung at the level of the left 5th and 6th ribs. No focal consolidation. Cardiomediastinal silhouette is normal."
+    ],
+    "key_findings": [
+      "No focal airspace consolidation",
+      "3 mm right-sided pneumothorax only visible on the left lateral decubitus film",
+      "Redemonstration of moderate left pneumothorax which is unchanged from comparison",
+      "Cardiomediastinal silhouette is normal",
+      "Normal cardiac contour",
+      "No acute focal space opacities",
+      "No large pleural effusions",
+      "Stable cardiomediastinal silhouette",
+      "Left pleural catheter is again seen overlying the left upper lung at the level of the left 5th and 6th ribs",
+      "No focal consolidation"
+    ],
+    "reranker_scores": [
+      4.605786323547363,
+      4.605786323547363,
+      3.2143988609313965,
+      3.0043444633483887,
+      2.886993408203125
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "moderate",
+      "stable cardiomediastinal silhouette",
+      "pneumothorax",
+      "lung",
+      "focal airspace",
+      "pulmonary vascularity",
+      "level",
+      "left",
+      "acute focal space",
+      "normal",
+      "interstitial markings",
+      "intraperitoneal",
+      "unchanged",
+      "pleural effusions",
+      "diaphragm"
+    ],
+    "matched_concepts": [
+      "airspace",
+      "normal",
+      "Pneumothorax",
+      "mid-level",
+      "intraperitoneal",
+      "unchanged",
+      "interstitial line sign",
+      "moderate Sedierung",
+      "posterior wall of cardia of stomach",
+      "left",
+      "white lung",
+      "focal enhancement",
+      "vascular",
+      "Pleuritis",
+      "sub-diaphragm region"
+    ],
+    "related_terms": [
+      "high",
+      "interstitial",
+      "improved",
+      "left uncus",
+      "Komplikation Pneumothorax",
+      "posterior surface of cardia of stomach",
+      "diaphragmatic peritoneum",
+      "abnormal",
+      "Pleuraraum",
+      "Lunge"
+    ],
+    "similarity_scores": {
+      "moderate Sedierung": 0.6981436014175415,
+      "posterior wall of cardia of stomach": 0.5448040962219238,
+      "Pneumothorax": 1.0000001192092896,
+      "white lung": 0.7816480398178101,
+      "airspace": 0.7190420627593994,
+      "vascular": 0.6716591119766235,
+      "mid-level": 0.6970118284225464,
+      "left": 1.0,
+      "focal enhancement": 0.6811612844467163,
+      "normal": 1.0,
+      "interstitial line sign": 0.6308390498161316,
+      "intraperitoneal": 1.0000001192092896,
+      "unchanged": 1.0000001192092896,
+      "Pleuritis": 0.7654919624328613,
+      "sub-diaphragm region": 0.7576713562011719
+    }
+  },
+  "run_id": "89a9d94c",
+  "time_taken": 3.78,
+  "agent_times": {
+    "agents_1_2_parallel": 1.25,
+    "agent3": 1.14,
+    "agent4": 1.16
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}

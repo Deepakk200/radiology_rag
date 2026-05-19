@@ -1,0 +1,221 @@
+{
+  "summary": "The clinical impression is that there is blunting of the right pleural space, suggestive of a chronic effusion or scarring. The opacity in the right lung base also appears unchanged, consistent with scarring. The heart size appears normal, improved from prior study. There is no evidence of pneumothorax, vascular congestion, or edema.",
+  "structured_output": {
+    "impression": "The clinical impression is that there is blunting of the right pleural space, suggestive of a chronic effusion or scarring. The opacity in the right lung base also appears unchanged, consistent with scarring. The heart size appears normal, improved from prior study. There is no evidence of pneumothorax, vascular congestion, or edema.",
+    "key_findings": [
+      "Blunting of the right pleural space",
+      "Chronic effusion or scarring",
+      "Opacity in the right lung base consistent with scarring",
+      "Normal heart size"
+    ],
+    "confidence": "HIGH",
+    "evidence_source": "IMAGE_RETRIEVAL"
+  },
+  "faithfulness": {
+    "is_faithful": true,
+    "nli_label": "neutral",
+    "nli_score": 0.5156,
+    "entity_overlap_score": 0.953,
+    "combined_score": 0.6906,
+    "sentence_results": [
+      {
+        "sentence": "The clinical impression is that there is blunting of the right pleural space, suggestive of a chronic effusion or scarring",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.7671
+      },
+      {
+        "sentence": "The opacity in the right lung base also appears unchanged, consistent with scarring",
+        "is_faithful": true,
+        "label": "entailment",
+        "score": 0.5587
+      },
+      {
+        "sentence": "The heart size appears normal, improved from prior study",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.9731
+      },
+      {
+        "sentence": "There is no evidence of pneumothorax, vascular congestion, or edema",
+        "is_faithful": true,
+        "label": "neutral",
+        "score": 0.918
+      }
+    ],
+    "flagged_sentences": []
+  },
+  "is_faithful": true,
+  "visual": {
+    "agent": "visual",
+    "retrieved_reports": [
+      "No evidence of airspace opacity. No effusion or noncalcified nodules. No evidence of pneumothorax. Normal heart size and mediastinum. Visualized XXXX of the chest are within normal limits.",
+      "Again noted and is blunting of the right pleural space, XXXX a XXXX effusion or scarring. Opacity in the right lung base also appears unchanged, XXXX scarring. Heart size appears normal, improved from prior study. There is no vascular congestion or edema. There's no pneumothorax.",
+      "",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear. First rib fracture not well demonstrated on XXXX study..",
+      "Heart size and mediastinal contours are within normal limits. No focal airspace consolidation. No suspicious pulmonary nodules or masses. No evidence of pleural effusion or pneumothorax. No evidence of acute osseous abnormality.",
+      "There are scattered calcified granulomas. No focal airspace consolidation. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits.",
+      "PA and lateral views the chest were obtained. Heart size is upper limits normal or mildly enlarged. The thoracic aorta is mildly tortuous. Pulmonary XXXX are within normal limits. No pneumothorax, pleural effusion, or focal air space consolidation.",
+      "The lungs and pleural spaces show no acute abnormality. Stable right lower lobe calcified granulomas. Thin XXXX lingular scar, unchanged. Heart size and pulmonary vascularity within normal limits. Surgical clips are visualized in the right upper quadrant.",
+      "The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. XXXX right lower lung opacity XXXX represents combination of soft tissue overlay and minimal atelectasis. No focal airspace consolidation, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age.",
+      "The heart size is mildly enlarged. The patient is post aortic valve replacement. The XXXX sternotomy XXXX are intact. The pulmonary XXXX and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There is no focal air space opacity to suggest a pneumonia. There mild degenerative changes of the spine."
+    ],
+    "retrieved_image_ids": [
+      "3252_IM-1542-1001.dcm",
+      "2193_IM-0803-1001.dcm",
+      "2319_IM-0892-3003.dcm",
+      "2226_IM-0830-12001.dcm",
+      "799_IM-2333-1001.dcm",
+      "763_IM-2310-1001.dcm",
+      "1204_IM-0138-1001.dcm",
+      "2048_IM-0688-1001.dcm",
+      "859_IM-2380-1001.dcm",
+      "3091_IM-1445-1001.dcm"
+    ],
+    "findings": [
+      "The heart size is mildly enlarged",
+      "Osseous structures are within normal limits for patient age",
+      "There is no pleural effusion or pneumothorax",
+      "Heart size appears normal, improved from prior study",
+      "No suspicious pulmonary nodules or masses",
+      "Thin XXXX lingular scar, unchanged",
+      "The XXXX sternotomy XXXX are intact",
+      "No effusion or noncalcified nodules",
+      "No evidence of pleural effusion or pneumothorax",
+      "No pleural effusion or pneumothorax"
+    ],
+    "embedding_dim": 512,
+    "retrieval_scores": [
+      0.9612434506416321,
+      0.9593207240104675,
+      0.9516274929046631,
+      0.9490892291069031,
+      0.9464626908302307,
+      0.945679783821106,
+      0.9442716836929321,
+      0.9438697099685669,
+      0.9433861970901489,
+      0.9427870512008667
+    ]
+  },
+  "text": {
+    "agent": "text",
+    "retrieved_reports": [
+      "The lungs are clear. The heart and pulmonary XXXX are normal. Pleural spaces are clear. The mediastinal contours are normal. There is calcification of the thoracic aorta.",
+      "The lungs are clear. No pleural effusion is identified. The heart is normal. There are calcifications of the aortic XXXX. The skeletal structures are normal.",
+      "The trachea is midline. The cardiomediastinal silhouette is normal. Note is XXXX of calcifications in the aortic XXXX. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities. There is calcification of the chondral portions of the ribs.",
+      "The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. The aorta is tortuous, but the heart and mediastinum otherwise normal.",
+      "Heart size upper limits of normal but stable. Tortuous aorta. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Osseous structures are within normal limits for patient age..",
+      "Heart size and vascularity are normal. Mild tortuosity of the aorta. No focal airspace disease or effusion. Degenerative change of the spine. No pneumothorax.",
+      "The heart size is normal. There is normal cardiomediastinal silhouette. Lungs are clear bilaterally. Thoracic spine shows anterior osteophyte formation.",
+      "Heart size is within normal limits. Aorta is tortuous. Remainder of the cardiomediastinal silhouette is normal. Lungs are clear bilaterally without pleural effusion or pneumothorax. No bony abnormalities.",
+      "Heart size and cardiomediastinal contours are normal. Aorta is mildly tortuous. Lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. Mild degenerative changes in the spine.",
+      "Heart size is normal. The aorta is tortuous, and cannot exclude ascending aortic aneurysm. The pulmonary vascularity is normal. There residual to prior granulomatous infection. Lungs are otherwise clear. Degenerative change of the spine.",
+      "The cardiomediastinal silhouette is within normal limits of size and appearance. The pulmonary vascularity is unremarkable. Lungs are expanded and clear of airspace disease. Negative for pneumothorax or pleural effusion. There is mild midthoracic dextroscoliosis, with the XXXX XXXX otherwise grossly intact.",
+      "The XXXX and soft tissue appear normal. The cardiac silhouette and mediastinum size are normal. The aortic XXXX is on the left. The trachea is well seen and appears normal. The lungs are clear.",
+      "Heart size and mediastinal contour are normal. Mild tortuosity of the aorta. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.",
+      "The lungs are clear. Heart and pulmonary XXXX appear normal. The pleural spaces are clear and mediastinal contours are normal. Nodular density overlying the anterior left 4th rib XXXX represents a healing rib fracture.",
+      "The heart is normal in size and contour. There is mild calcification of the transverse XXXX. The lungs are clear, without evidence of infiltrate. There is no pneumothorax or effusion. Degenerative changes of the midthoracic spine are noted.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits."
+    ],
+    "reranked_reports": [
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.",
+      "The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits."
+    ],
+    "key_findings": [
+      "Heart size and pulmonary vascularity within normal limits",
+      "The lungs and pleural spaces show no acute abnormality"
+    ],
+    "reranker_scores": [
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668,
+      8.00739860534668
+    ],
+    "note": null
+  },
+  "knowledge": {
+    "agent": "knowledge",
+    "extracted_entities": [
+      "study",
+      "pneumothorax",
+      "evidence",
+      "lungs",
+      "patient age",
+      "acute abnormality",
+      "pulmonary nodules",
+      "mildly",
+      "unchanged",
+      "intact",
+      "osseous structures",
+      "lingular scar",
+      "xxxx sternotomy",
+      "xxxx",
+      "pleural effusion"
+    ],
+    "matched_concepts": [
+      "Patient",
+      "pulmonary nodule",
+      "Pneumothorax",
+      "osseous",
+      "test",
+      "unchanged",
+      "mild",
+      "intact",
+      "white lung",
+      "surgical scar",
+      "Sternum",
+      "abnormal",
+      "Xanthom",
+      "Pleuritis"
+    ],
+    "related_terms": [
+      "change",
+      "Training",
+      "Lungenhilus",
+      "Xenetix",
+      "lingual nerve",
+      "Patientenposition",
+      "acute",
+      "SampleSent",
+      "central scar",
+      "sternal part of chest"
+    ],
+    "similarity_scores": {
+      "test": 0.5190060138702393,
+      "Pneumothorax": 1.0000001192092896,
+      "white lung": 0.7236806154251099,
+      "Patient": 0.6203694343566895,
+      "abnormal": 0.6981486082077026,
+      "pulmonary nodule": 0.9541321992874146,
+      "mild": 0.6894307136535645,
+      "unchanged": 1.0000001192092896,
+      "intact": 1.0000001192092896,
+      "osseous": 0.6697268486022949,
+      "surgical scar": 0.6735616326332092,
+      "Sternum": 0.6908025145530701,
+      "Xanthom": 0.47614017128944397,
+      "Pleuritis": 0.7759748697280884
+    }
+  },
+  "run_id": "0a2b2f15",
+  "time_taken": 9.13,
+  "agent_times": {
+    "agents_1_2_parallel": 0.2,
+    "agent3": 0.46,
+    "agent4": 8.07
+  },
+  "model_versions": {
+    "agent1": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "agent2": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "agent4": "llama-3.1-8b-instant"
+  }
+}
