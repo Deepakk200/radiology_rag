@@ -115,10 +115,12 @@ class Pipeline:
         return v, t
 
     def run(self, image_path=None, report_text=None) -> PipelineResult:
+        self.last_stage = "data_loading"
         if not image_path and not report_text:
             raise ValueError("Need image_path or report_text")
 
         # ── LAYER 1: Input guard ──────────────────────────────────────────── #
+        self.last_stage = "input_validation"
         if report_text:
             validate_medical_input(report_text)
 
@@ -135,6 +137,7 @@ class Pipeline:
             mlflow.log_param("agent2_model", config.TEXT_MODEL)
             mlflow.log_param("agent4_model", config.GROQ_MODEL_PRIMARY)
 
+            self.last_stage = "retrieval"
             t1 = time.time()
             loop = asyncio.new_event_loop()
             asyncio.set_event_loop(loop)
@@ -147,6 +150,7 @@ class Pipeline:
             # ── Collect and CLEAN findings before Agent 3 ─────────────────── #
             # The IU dataset anonymizes PHI with 'xxxx'. Clean it here so
             # Agent 3 never extracts "pulmonary xxxx" as an entity.
+            self.last_stage = "knowledge"
             t3 = time.time()
             raw_findings = []
             if v:
@@ -154,8 +158,9 @@ class Pipeline:
             if t:
                 raw_findings.extend(t.key_findings)
 
-            # Deduplicate then clean xxxx tokens from every finding string
-            all_findings = clean_findings_list(list(set(raw_findings)))
+            # Deduplicate (order-preserving: set() order is per-process random)
+            # then clean xxxx tokens from every finding string
+            all_findings = clean_findings_list(list(dict.fromkeys(raw_findings)))
 
             k = self.a3.run(all_findings) if self.a3 else None
 
@@ -167,6 +172,7 @@ class Pipeline:
 
             agent_times["agent3"] = round(time.time() - t3, 2)
 
+            self.last_stage = "generation"
             t4 = time.time()
             structured, faith = self.a4.run(v, t, k) if self.a4 else (None, None)
             agent_times["agent4"] = round(time.time() - t4, 2)
@@ -177,13 +183,15 @@ class Pipeline:
             )
 
             # ── LAYER 2: Output guard ─────────────────────────────────────── #
+            self.last_stage = "output_validation"
             if summary and summary != "GENERATION_FAILED":
                 validate_medical_output(summary)
 
+            self.last_stage = "logging"
             if faith:
-                mlflow.log_metric("nli_score", faith.nli_score)
-                mlflow.log_metric("entity_overlap", faith.entity_overlap_score)
-                mlflow.log_metric("combined_faithfulness", faith.combined_score)
+                mlflow.log_metric("faithfulness_support_rate", faith.support_rate)
+                mlflow.log_metric("contradiction_rate", faith.contradiction_rate)
+                mlflow.log_metric("evidence_similarity", faith.evidence_similarity)
             mlflow.log_metric("total_time_sec", total)
             mlflow.log_metric("num_entities", len(k.extracted_entities) if k else 0)
 
@@ -211,4 +219,5 @@ class Pipeline:
                 json.dump(result.to_dict(), f, indent=2, default=str)
             mlflow.log_artifact(out_path)
 
+            self.last_stage = "done"
             return result

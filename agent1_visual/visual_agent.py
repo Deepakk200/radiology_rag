@@ -86,7 +86,9 @@ class VisualAgent:
                 for s in r.split("."):
                     if len(s.strip()) > 20:
                         findings.append(s.strip())
-        findings = list(set(findings))[:10]
+        # dict.fromkeys: dedupe in retrieval order. list(set()) order depends
+        # on PYTHONHASHSEED, so [:10] picked different findings each process.
+        findings = list(dict.fromkeys(findings))[:10]
 
         for i, (img_id, score) in enumerate(zip(image_ids, retrieval_scores)):
             print(f"  Rank {i + 1}: {img_id} (score={score:.4f})")

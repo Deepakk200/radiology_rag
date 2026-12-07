@@ -80,7 +80,7 @@ class TextAgent:
             sentences.extend(
                 [s.strip() for s in str(r).split(".") if len(s.strip()) > 20]
             )
-        return list(set(sentences))[:10]
+        return list(dict.fromkeys(sentences))[:10]  # ordered dedupe; set() order is per-process random
 
     def run(
         self,

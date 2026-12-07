@@ -1291,7 +1291,7 @@ def analyze():
             "key_findings":  structured.get("key_findings", []),
             "confidence":    structured.get("confidence", ""),
             "is_faithful":   result.is_faithful,
-            "faith_score":   f"{faith.combined_score:.3f}" if faith else None,
+            "faith_score":   f"{faith.support_rate:.3f}" if faith else None,
             "entities":      result.knowledge.extracted_entities[:8] if result.knowledge else [],
             "concepts":      result.knowledge.matched_concepts[:10]  if result.knowledge else [],
             "time_taken":    result.time_taken,

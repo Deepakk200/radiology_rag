@@ -41,12 +41,20 @@ class KnowledgeOutput:
 
 @dataclass
 class FaithfulnessResult:
-    """Combined NLI + entity overlap faithfulness check."""
-    is_faithful: bool = True
-    nli_label: str = ""
-    nli_score: float = 0.0
-    entity_overlap_score: float = 0.0
-    combined_score: float = 0.0
+    """
+    Evidence support of the generated impression, judged by NLI.
+
+    support_rate is the faithfulness score: the fraction of impression
+    sentences entailed by at least one retrieved report. It measures support
+    by retrieved evidence, NOT agreement with the reference impression and
+    NOT diagnostic accuracy. evidence_similarity is an embedding cosine and
+    is reported separately because similarity is not support.
+    """
+    is_faithful: bool = False
+    status: str = "OK"                 # OK | EMPTY_PREDICTION | EMPTY_EVIDENCE
+    support_rate: float = 0.0
+    contradiction_rate: float = 0.0
+    evidence_similarity: float = 0.0
     sentence_results: List[dict] = field(default_factory=list)
     flagged_sentences: List[str] = field(default_factory=list)
 
@@ -57,7 +65,7 @@ class PipelineResult:
     summary: str = ""
     structured_output: Optional[Dict] = None
     faithfulness: Optional["FaithfulnessResult"] = None
-    is_faithful: bool = True
+    is_faithful: bool = False
     visual: Optional[VisualOutput] = None
     text: Optional[TextOutput] = None
     knowledge: Optional[KnowledgeOutput] = None
@@ -82,7 +90,7 @@ class PipelineResult:
         )
         faith = "YES" if self.is_faithful else "NO"
         combined = (
-            self.faithfulness.combined_score
+            self.faithfulness.support_rate
             if self.faithfulness
             else 0.0
         )
@@ -118,10 +126,9 @@ if __name__ == "__main__":
     )
     f = FaithfulnessResult(
         is_faithful=True,
-        nli_label="ENTAILMENT",
-        nli_score=0.92,
-        entity_overlap_score=0.88,
-        combined_score=0.90,
+        support_rate=1.0,
+        contradiction_rate=0.0,
+        evidence_similarity=0.88,
         sentence_results=[],
         flagged_sentences=[],
     )

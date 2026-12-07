@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-06T05:34:09+00:00",
+  "method": "StratifiedGroupKFold, one fold held out as test",
+  "group_column": "uid (study id)",
+  "strata": "is_normal (Problems == 'normal')",
+  "seed": 42,
+  "test_size": 0.2,
+  "index": {
+    "images": 3036,
+    "studies": 2933,
+    "is_normal_fraction": 0.3547
+  },
+  "test": {
+    "images": 758,
+    "studies": 733,
+    "is_normal_fraction": 0.3773
+  },
+  "image_overlap": 0,
+  "study_overlap": 0,
+  "patient_overlap": "unavailable: the IU X-ray dataset has no patient identifier, so patient-level overlap cannot be measured or ruled out",
+  "index_image_ids_sha256": "361c2675691be348a23828e45ee9f0c31f7833a2ee29db5ca03773e7d686749a",
+  "test_image_ids_sha256": "efb41ee1a03e1ffd53ff78bad4c9a45f6575543071d5f0faa23d35bfaa5ccde1"
+}

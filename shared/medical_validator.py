@@ -145,14 +145,22 @@ _MEDICAL_KEYWORDS = {
 
 _NON_MEDICAL_SIGNALS = {
     "poem", "poetry", "write me", "essay", "story", "recipe",
-    "capital of", "president of", "weather", "sports", "movie", "film",
+    # "film" and "history of" removed: radiology wording ("prior film",
+    # "history of pneumonia"); they rejected 9 of 3,307 IU X-ray reports.
+    "capital of", "president of", "weather", "sports", "movie",
     "song", "lyrics", "joke", "funny", "hello", "hi there", "how are you",
     "translate", "javascript", "html", "css", "stock", "bitcoin", "crypto",
     "investment", "politics", "election", "celebrity", "actor", "music",
     "game", "gaming", "news", "headline", "tweet", "social media",
     "tell me about", "what is", "who is", "where is", "explain to me",
-    "country", "city", "geography", "history of", "culture", "religion",
+    "country", "city", "geography", "culture", "religion",
 }
+
+# Whole words/phrases only. Substring matching rejected real reports:
+# "opacity" contains "city", "history" contains "story", "films" -> "film".
+_NON_MEDICAL_RE = re.compile(
+    r"\b(?:" + "|".join(re.escape(s) for s in sorted(_NON_MEDICAL_SIGNALS)) + r")\b"
+)
 
 _MIN_MEDICAL_WORD_RATIO = 0.05
 _MIN_TEXT_LENGTH = 5
@@ -168,9 +176,9 @@ def _keyword_is_medical(text: str) -> Tuple[bool, str]:
 
     text_lower = text.lower()
 
-    for signal in _NON_MEDICAL_SIGNALS:
-        if signal in text_lower:
-            return False, f"detected non-medical phrase: '{signal}'"
+    m = _NON_MEDICAL_RE.search(text_lower)
+    if m:
+        return False, f"detected non-medical phrase: '{m.group(0)}'"
 
     words = re.findall(r"[a-z]+", text_lower)
     if len(words) < _MIN_TEXT_LENGTH:
@@ -221,7 +229,8 @@ def validate_medical_input(text: str) -> None:
     print(f"  [validator] {reason}")
     is_medical_kw, kw_reason = _keyword_is_medical(text)
     if not is_medical_kw:
-        raise NonMedicalInputError(kw_reason)
+        # Say which guard refused, so failure logs show a degraded guard.
+        raise NonMedicalInputError(f"{kw_reason} (keyword fallback; {reason})")
 
 
 def validate_medical_output(impression: str) -> None:

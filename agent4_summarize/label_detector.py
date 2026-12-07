@@ -17,6 +17,11 @@ WHY IT HAPPENED IN THE ORIGINAL CODE:
     And borderline text like "possible opacity" flipped between
     detected/not detected on different runs.
 
+STEP-1 EVALUATION FIX (see _score_one_label): scores are now per mention
+(strongest mention wins) instead of 1/len(keywords) per keyword, negation is
+scoped to the mention's own sentence, keywords match on word boundaries, and
+No Finding follows the CheXpert rule.
+
 WHAT THIS VERSION ADDS (5 fixes):
     Fix 1 → Negation detection
              "no consolidation" → NOT detected
@@ -210,53 +215,72 @@ def _hash_text(text: str) -> str:
 # CORE SCORER  (Fixes 1 + 2)
 # ═══════════════════════════════════════════════════════════════
 
+# Phrases AFTER a mention, within the same sentence.
+# Borderline is checked first so "not ruled out" is not read as "ruled out".
+POST_BORDERLINE_PHRASES: List[str] = [
+    "cannot be excluded",
+    "cannot be ruled out",
+    "not excluded",
+    "not ruled out",
+]
+POST_NEGATION_PATTERNS: List[str] = [
+    "not seen",
+    "not identified",
+    "not present",
+    "not visualized",
+    "not evident",
+    "unlikely",
+    "ruled out",
+    "resolved",
+]
+
+
+def _phrase_re(phrases: List[str]) -> "re.Pattern":
+    return re.compile(r"\b(?:" + "|".join(re.escape(p.strip()) for p in phrases) + r")\b")
+
+
+_NEGATION_RE        = _phrase_re(NEGATION_PATTERNS)
+_BORDERLINE_RE      = _phrase_re(BORDERLINE_PHRASES)
+_POST_BORDERLINE_RE = _phrase_re(POST_BORDERLINE_PHRASES)
+_POST_NEGATION_RE   = _phrase_re(POST_NEGATION_PATTERNS)
+_SENTENCE_BREAK     = re.compile(r"[.;\n]")
+
+CONFIRMED_SCORE  = 1.0
+BORDERLINE_SCORE = 0.45   # lands in the dead-zone (ABSENT_THRESHOLD..CONFIRMED_THRESHOLD)
+
+
+def _mention_score(text_lower: str, start: int, end: int) -> float:
+    """Score one keyword mention using only its own sentence as negation scope."""
+    pre  = _SENTENCE_BREAK.split(text_lower[max(0, start - 80):start])[-1]
+    post = _SENTENCE_BREAK.split(text_lower[end:end + 40])[0]
+    if _NEGATION_RE.search(pre):
+        return 0.0
+    if _BORDERLINE_RE.search(pre) or _POST_BORDERLINE_RE.search(post):
+        return BORDERLINE_SCORE
+    if _POST_NEGATION_RE.search(post):
+        return 0.0
+    return CONFIRMED_SCORE
+
+
 def _score_one_label(text_lower: str, keywords: List[str]) -> float:
     """
-    Score a single CheXpert label against lowercased text.
-    Returns float 0.0–1.0.
+    Score a single CheXpert label against lowercased text: the strongest
+    mention wins (1.0 confirmed, 0.45 borderline, 0.0 negated/absent).
 
-    For each keyword hit:
-      - Check 80-char window BEFORE the keyword for negation/borderline
-      - Negated    → skip (no score contribution)
-      - Borderline → score += 0.45 * per_hit  (lands in dead-zone)
-      - Confirmed  → score += 1.0  * per_hit  (full contribution)
-
-    per_hit = 1.0 / number_of_keywords_for_this_label
-    Final score is clamped to [0.0, 1.0]
+    STEP-1 FIX: the previous version added 1/len(keywords) per keyword, so a
+    single clear mention ("Cardiomegaly noted.") scored 0.25 → ABSENT and the
+    prompt said "No Finding". It also let negation leak across sentences
+    ("No pneumothorax. Cardiomegaly." negated cardiomegaly), matched inside
+    words ("abnormal" → "normal", "midline" → "line"), and only looked at the
+    first occurrence of each keyword.
     """
-    if not keywords:
-        return 0.0
-
-    score        = 0.0
-    per_hit_base = 1.0 / len(keywords)
-
+    score = 0.0
     for kw in keywords:
-        idx = text_lower.find(kw)
-        if idx == -1:
-            continue   # keyword not present
-
-        # 80-char window before the keyword match
-        window = text_lower[max(0, idx - 80): idx]
-
-        # Fix 1: negation check
-        # Note: "cannot exclude" is NOT a negation — skip it here
-        is_negated = any(
-            neg in window
-            for neg in NEGATION_PATTERNS
-        )
-        if is_negated:
-            continue   # negated → zero contribution
-
-        # Fix 2: borderline phrase check
-        is_borderline = any(bp in window for bp in BORDERLINE_PHRASES)
-        if is_borderline:
-            # 0.45 per hit lands score in dead-zone (0.35–0.55)
-            score += 0.45 * per_hit_base
-        else:
-            # Confirmed presence → full contribution
-            score += per_hit_base
-
-    return min(1.0, max(0.0, score))
+        for m in re.finditer(r"\b" + re.escape(kw) + r"\b", text_lower):
+            score = max(score, _mention_score(text_lower, m.start(), m.end()))
+            if score == CONFIRMED_SCORE:
+                return score
+    return score
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -346,15 +370,20 @@ def detect_labels(text: str) -> Dict[str, dict]:
             "severity": severity,
         }
 
-    # If nothing confirmed or borderline → force No Finding
+    # CheXpert rule: No Finding is positive only when no pathology is
+    # confirmed or possible (Support Devices do not count). Its own keyword
+    # score is ignored — otherwise "No acute disease. Mild cardiomegaly."
+    # would list both No Finding and Cardiomegaly as CONFIRMED.
     any_signal = any(
         v["detected"] or v["possible"]
         for k, v in results.items()
-        if k != "No Finding"
+        if k not in ("No Finding", "Support Devices")
     )
-    if not any_signal:
-        results["No Finding"]["status"]   = "CONFIRMED"
-        results["No Finding"]["detected"] = True
+    results["No Finding"].update(
+        status="ABSENT" if any_signal else "CONFIRMED",
+        detected=not any_signal,
+        possible=False,
+    )
 
     # Fix 5: cache result
     _score_cache[cache_key] = results

@@ -1,10 +1,21 @@
 """
 Prepare Indiana chest X-ray data for RAG pipeline.
-Creates index_set.csv (80%) and test_set.csv (20%) — zero overlap.
+Creates index_set.csv (~80%) and test_set.csv (~20%), split by STUDY (uid):
+every frontal image of a study lands on the same side. Stratified by
+normal/abnormal ('Problems' == 'normal'). Writes data/split_info.json.
+
+The dataset has no patient identifier, so patient-level leakage (one patient,
+two different studies) cannot be ruled out. See shared/split_integrity.py.
+
+Previous version split per image, which put 38 studies (sibling frontal
+images) in both the index and the test set.
+
 Run: python scripts/prepare_indiana_data.py
 """
+import json
 import os
 import sys
+from datetime import datetime, timezone
 
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 _PROJECT_ROOT = os.path.dirname(_SCRIPT_DIR)
@@ -13,9 +24,15 @@ if _PROJECT_ROOT not in sys.path:
     sys.path.insert(0, _PROJECT_ROOT)
 
 import pandas as pd
-from sklearn.model_selection import train_test_split
 
 import config
+from shared.split_integrity import (
+    PATIENT_ID_NOTE,
+    assert_disjoint,
+    describe_split,
+    grouped_split,
+    ids_sha256,
+)
 
 
 def main():
@@ -66,43 +83,64 @@ def main():
         both_empty = (merged[config.COL_FINDINGS] == "") & (merged[config.COL_IMPRESSION] == "")
         merged = merged[~both_empty]
 
-        # 6. 80/20 stratified split
-        index_df, test_df = train_test_split(
+        # 6. Study-grouped, normal/abnormal-stratified split (deterministic seed)
+        merged["is_normal"] = (
+            merged["Problems"].fillna("").str.strip().str.lower().eq("normal")
+        )
+        index_df, test_df = grouped_split(
             merged,
-            test_size=0.20,
-            random_state=42,
-            shuffle=True,
+            group_col=config.COL_UID,
+            strata_col="is_normal",
+            test_size=1 - config.TRAIN_RATIO,
+            seed=config.SEED,
         )
         print(f"index set size: {len(index_df)}")
         print(f"test set size: {len(test_df)}")
 
-        # 7. Save files
-        out_cols = ["image_id", config.COL_FINDINGS, config.COL_IMPRESSION]
+        # 7. Verify zero overlap BEFORE writing anything
+        assert_disjoint(index_df["image_id"], test_df["image_id"], "image_id")
+        assert_disjoint(index_df[config.COL_UID], test_df[config.COL_UID], "study uid")
+
+        # 8. Save files (uid appended last so existing column positions hold)
+        out_cols = ["image_id", config.COL_FINDINGS, config.COL_IMPRESSION, config.COL_UID]
         index_df[out_cols].to_csv(config.INDEX_CSV, index=False)
         index_df[out_cols].to_csv(config.REPORTS_CSV, index=False)
 
-        test_out = test_df.copy()
-        test_out = test_out.rename(columns={config.COL_FINDINGS: "report_text"})
-        test_out = test_out[["image_id", "report_text", config.COL_IMPRESSION]]
-        test_out.columns = ["image_id", "report_text", "impression"]
+        test_out = test_df[["image_id", config.COL_FINDINGS, config.COL_IMPRESSION, config.COL_UID]].copy()
+        test_out.columns = ["image_id", "report_text", "impression", "uid"]
         test_out.to_csv(config.TEST_CSV, index=False)
 
         # Also save to test_cases.csv for backward compatibility
         test_cases_path = os.path.join(config.DATA_DIR, "test_cases.csv")
         test_out.to_csv(test_cases_path, index=False)
 
-        # 8. Verify zero overlap
-        index_ids = set(index_df["image_id"])
-        test_ids = set(test_df["image_id"])
-        overlap = index_ids & test_ids
-        assert len(overlap) == 0, f"LEAKAGE: {len(overlap)} overlapping IDs"
-        print("Zero data leakage confirmed.")
+        # 9. Provenance record
+        info = {
+            "created_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "method": "StratifiedGroupKFold, one fold held out as test",
+            "group_column": f"{config.COL_UID} (study id)",
+            "strata": "is_normal (Problems == 'normal')",
+            "seed": config.SEED,
+            "test_size": round(1 - config.TRAIN_RATIO, 4),
+            "index": describe_split(index_df, config.COL_UID, "is_normal"),
+            "test": describe_split(test_df, config.COL_UID, "is_normal"),
+            "image_overlap": 0,
+            "study_overlap": 0,
+            "patient_overlap": PATIENT_ID_NOTE,
+            "index_image_ids_sha256": ids_sha256(index_df["image_id"]),
+            "test_image_ids_sha256": ids_sha256(test_df["image_id"]),
+        }
+        with open(config.SPLIT_INFO_JSON, "w") as f:
+            json.dump(info, f, indent=2)
 
-        # 9. Summary
+        # 10. Summary
         print(f"\nTotal usable cases: {len(merged)}")
-        print(f"Index set (80%): {len(index_df)} rows -> {config.INDEX_CSV}")
-        print(f"Test set  (20%): {len(test_df)} rows -> {config.TEST_CSV}")
-        print("Data leakage: NONE")
+        print(f"Index set: {info['index']} -> {config.INDEX_CSV}")
+        print(f"Test set : {info['test']} -> {config.TEST_CSV}")
+        print("Image overlap: 0 | Study overlap: 0 (asserted)")
+        print(f"Patient overlap: {PATIENT_ID_NOTE}")
+        print(f"Split info -> {config.SPLIT_INFO_JSON}")
+        print("Rebuild the image and text indexes before evaluating.")
 
     except Exception as e:
         print(f"Error: {e}")

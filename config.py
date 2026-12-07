@@ -36,7 +36,12 @@ TEST_CSV            = os.path.join(DATA_DIR, "test_set.csv")
 INDIANA_REPORTS_CSV = os.path.join(DATA_DIR, "indiana_reports.csv")
 INDIANA_PROJ_CSV    = os.path.join(DATA_DIR, "indiana_projections.csv")
 RADLEX_CSV          = os.path.join(DATA_DIR, "radlex_terms.csv")
+SPLIT_INFO_JSON     = os.path.join(DATA_DIR, "split_info.json")
 MLFLOW_DIR          = os.path.join("mlflow_runs")
+
+# ── Reproducibility ───────────────────────────────────────────────────────────
+# Single seed for the data split and LLM sampling.
+SEED = 42
 
 # ── Agent 1 — BiomedCLIP ──────────────────────────────────────────────────────
 # BiomedCLIP: pretrained on 15M biomedical image-text pairs
@@ -79,11 +84,19 @@ GROQ_MAX_TOKENS = 1024
 # NEW: seed for reproducibility
 # Pass this to ChatGroq: ChatGroq(..., model_kwargs={"seed": GROQ_SEED})
 # Same seed + temperature=0 = identical output for identical input.
-GROQ_SEED = 42
+GROQ_SEED = SEED
 
 # ── NLI Faithfulness ──────────────────────────────────────────────────────────
 NLI_MODEL           = "cross-encoder/nli-MiniLM2-L6-H768"
 CLINICALBERT_MODEL  = "emilyalsentzer/Bio_ClinicalBERT"
+
+# A sentence is SUPPORTED if any retrieved report entails it with P >= this,
+# CONTRADICTED if not supported and any report contradicts it with P >= this.
+NLI_SUPPORT_THRESHOLD       = 0.5
+NLI_CONTRADICTION_THRESHOLD = 0.5
+# A case is faithful only if no sentence is contradicted and this fraction of
+# sentences is supported (1.0 = every sentence must be supported).
+FAITHFULNESS_MIN_SUPPORT    = 1.0
 
 # ── Retrieval settings ────────────────────────────────────────────────────────
 TOP_K_VISUAL        = 10

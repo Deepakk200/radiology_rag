@@ -142,7 +142,7 @@ def _print_result(result):
     # ── Faithfulness ─────────────────────────────────────────────────────── #
     faith_label = "YES" if result.is_faithful else "NO"
     faith_score = (
-        f"{result.faithfulness.combined_score:.3f}"
+        f"{result.faithfulness.support_rate:.3f}"
         if result.faithfulness
         else "N/A"
     )

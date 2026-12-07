@@ -80,11 +80,13 @@ class SummarizeAgent:
             model=config.GROQ_MODEL_PRIMARY,
             temperature=config.GROQ_TEMPERATURE,
             max_tokens=config.GROQ_MAX_TOKENS,
+            model_kwargs={"seed": config.GROQ_SEED},
         )
         self.llm_fallback = ChatGroq(
             model=config.GROQ_MODEL_FALLBACK,
             temperature=config.GROQ_TEMPERATURE,
             max_tokens=config.GROQ_MAX_TOKENS,
+            model_kwargs={"seed": config.GROQ_SEED},
         )
         self.parser = JsonOutputParser(pydantic_object=RadiologyImpression)
         self.prompt = PromptTemplate(
@@ -108,15 +110,19 @@ class SummarizeAgent:
         t: Optional[TextOutput] = None,
         k: Optional[KnowledgeOutput] = None,
     ) -> tuple:
-        """Build evidence block + entity string + CheXpert labels."""
+        """Build evidence block + entity string + CheXpert labels + the report
+        texts shown to the LLM (the premises for the faithfulness check)."""
         sections = []
+        reports = []
         if v:
             sections.append("VISUAL: Similar X-ray findings:")
             sections.extend(v.retrieved_reports[:2])
+            reports.extend(v.retrieved_reports[:2])
         if t:
             top_reports = t.reranked_reports or t.retrieved_reports
             sections.append("TEXT: Reranked similar reports:")
             sections.extend(top_reports[:3])
+            reports.extend(top_reports[:3])
         if k:
             sections.append("RADLEX CONCEPTS:")
             sections.append(", ".join(k.matched_concepts))
@@ -126,11 +132,14 @@ class SummarizeAgent:
             ", ".join(k.extracted_entities[:10]) if k else "N/A"
         )
 
-        all_text = evidence + " " + entities
-        chexpert_labels = detect_labels(all_text)
+        # Labels come from report sentences only. The RadLex concept and entity
+        # lists are bare terms with negation stripped ("pleural effusion" from
+        # "no pleural effusion"), so scanning them confirmed findings the
+        # reports deny: Pleural Effusion in 155/165 historical eval cases.
+        chexpert_labels = detect_labels("\n".join(reports))
         label_str = format_labels_for_prompt(chexpert_labels)
 
-        return evidence, entities, label_str
+        return evidence, entities, label_str, reports
 
     def run(
         self,
@@ -146,7 +155,7 @@ class SummarizeAgent:
             else ""
         )
 
-        evidence, entities, labels = self._build_evidence(v, t, k)
+        evidence, entities, labels, reports = self._build_evidence(v, t, k)
 
         invoke_args = {
             "evidence": evidence,
@@ -169,8 +178,11 @@ class SummarizeAgent:
                 if not isinstance(result, dict) and hasattr(result, "model_dump"):
                     result = result.model_dump()
 
-                if "impression" not in result:
-                    raise ValueError("Missing impression field")
+                if not isinstance(result, dict):
+                    raise ValueError(f"Model output is {type(result).__name__}, not a JSON object")
+                imp = result.get("impression")
+                if not isinstance(imp, str) or not imp.strip():
+                    raise ValueError("Missing or invalid impression field")
 
                 # Ensure plain_english field always exists (safety fallback)
                 if "plain_english" not in result or not result["plain_english"]:
@@ -179,13 +191,11 @@ class SummarizeAgent:
                         "Please ask your doctor to explain the findings in more detail."
                     )
 
-                faith = self.checker.check(result["impression"], evidence)
-                return result, faith
-
             except Exception as e:
                 if attempt == 0:
                     print(f"  {model_name} failed: {e}. Trying fallback...")
                     time.sleep(1)
+                    continue
                 else:
                     print(f"  Both models failed: {e}")
                     return {
@@ -197,7 +207,21 @@ class SummarizeAgent:
                         "key_findings": [],
                         "confidence": "LOW",
                         "evidence_source": "ERROR",
+                        # Kept so evaluation failure records carry the cause.
+                        "error_type": type(e).__name__,
+                        "error": f"primary and fallback failed; last error: {e}"[:300],
                     }, None
+
+            # Outside the model try-block: a checker error is not a model
+            # failure, so it must not trigger the fallback model or turn into
+            # GENERATION_FAILED. Faithfulness is judged against the retrieved
+            # reports only, not the headers or RadLex term list in the prompt.
+            try:
+                faith = self.checker.check(result["impression"], reports)
+            except Exception as e:
+                e.pipeline_stage = "faithfulness"  # read by evaluation/failures.py
+                raise
+            return result, faith
 
 
 if __name__ == "__main__":

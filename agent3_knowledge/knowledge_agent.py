@@ -57,13 +57,13 @@ class KnowledgeAgent:
             for abbr in doc._.abbreviations:
                 long_form = getattr(abbr._.long_form, "text", str(abbr._.long_form))
                 entities.append(long_form.lower().strip())
-        return list(set(entities))
+        return list(dict.fromkeys(entities))  # ordered dedupe; set() order is per-process random
 
     def _extract_entities_fallback(self, text: str) -> List[str]:
         """Fallback: split by period and filter long phrases."""
-        return list(
-            {s.strip().lower() for s in text.split(".") if len(s.strip()) > 20}
-        )[:10]
+        return list(dict.fromkeys(
+            s.strip().lower() for s in text.split(".") if len(s.strip()) > 20
+        ))[:10]
 
     def _match_to_radlex(self, entity: str) -> dict:
         """Match a single entity to closest RadLex term."""
@@ -106,8 +106,8 @@ class KnowledgeAgent:
 
         return KnowledgeOutput(
             extracted_entities=entities[:15],
-            matched_concepts=list(set(matched_concepts)),
-            related_terms=list(set(related_terms))[:10],
+            matched_concepts=list(dict.fromkeys(matched_concepts)),
+            related_terms=list(dict.fromkeys(related_terms))[:10],
             similarity_scores=sim_scores,
         )
 
